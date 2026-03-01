@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Coin
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Ground
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 756768201
+    locked: 0
+  - name: LastBackground
+    uniqueID: 1252608437
+    locked: 0
+  - name: Decoration
+    uniqueID: 3538123015
+    locked: 0
+  - name: Detail
+    uniqueID: 2976967459
+    locked: 0
+  - name: Ground
+    uniqueID: 1719163283
+    locked: 0
+  - name: ForeGround
+    uniqueID: 514652067
+    locked: 0
+  - name: Coin
+    uniqueID: 1607903811
+    locked: 0
+  - name: HealthBar
+    uniqueID: 4145012499
+    locked: 0
+  - name: Player
+    uniqueID: 1950612479
+    locked: 0
+  m_RenderingLayers:
+  - Default
