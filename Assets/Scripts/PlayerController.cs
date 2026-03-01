@@ -42,6 +42,7 @@ public class PlayerController : MonoBehaviour
         HandleMove();
         HanldeJump();
         UpdateAnimation();
+        AttackAndKickPC();
     }
 
     public void JumpMobile()
@@ -101,4 +102,19 @@ public class PlayerController : MonoBehaviour
         animator.SetBool("isFllaingDown", isFallingDown);
         animator.SetBool("isRunning", isRunning);
     }
+
+    private void AttackAndKickPC()
+    {
+        if (Input.GetKey(KeyCode.Alpha1))
+        {
+            animator.SetTrigger("isAttacking");
+        }
+
+        if (Input.GetKey(KeyCode.Alpha2))
+        {
+            animator.SetTrigger("isKicking");
+        }
+    }
+    
+    
 }
