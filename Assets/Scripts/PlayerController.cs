@@ -31,7 +31,7 @@ public class PlayerController : MonoBehaviour
 
         animator = GetComponent<Animator>();
         rb = GetComponent<Rigidbody2D>();
-        
+
         playerHealth = GetComponent<PlayerHealth>();
     }
 
@@ -43,6 +43,8 @@ public class PlayerController : MonoBehaviour
         HanldeJump();
         UpdateAnimation();
         AttackAndKickPC();
+        // Demo 
+        Demo1();
     }
 
     public void JumpMobile()
@@ -115,6 +117,14 @@ public class PlayerController : MonoBehaviour
             animator.SetTrigger("isKicking");
         }
     }
-    
-    
+
+    private void Demo1()
+    {
+        int a = 1;
+        int b = 9;
+        if (Input.GetKey(KeyCode.F))
+        {
+            Debug.Log("a+b = " + (a + b));
+        }
+    }
 }
