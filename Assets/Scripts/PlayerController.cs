@@ -124,7 +124,7 @@ public class PlayerController : MonoBehaviour
         int b = 9;
         if (Input.GetKey(KeyCode.F))
         {
-            Debug.Log("a+b = " + (a + b));
+            Debug.Log("a+b = thay đổi" + (a + b));
         }
     }
 }
