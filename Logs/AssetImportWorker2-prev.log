@@ -1,11 +1,11 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Admin" at "2026-03-01T08:44:38.2779525Z"
 Built from '6000.3/staging' branch; Version is '6000.3.7f1 (696ec25a53d1) revision 6909634'; Using compiler version '194234433'; Build Type 'Release'
-OS: 'Windows 11  (10.0.26100) Professional' Language: 'en' Physical Memory: 32485 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Admin" at "2026-03-01T10:31:59.5124076Z"
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'en' Physical Memory: 32485 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-03-01T08:44:38Z
+Date: 2026-03-01T10:31:59Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.3.7f1\Editor\Unity.exe
@@ -15,11 +15,11 @@ C:\Program Files\Unity\Hub\Editor\6000.3.7f1\Editor\Unity.exe
 -name
 AssetImportWorker2
 -projectPath
-D:/Unity/2D/Surviver
+C:/Users/Admin/Documents/GitHub/Dark-Elf
 -logFile
 Logs/AssetImportWorker2.log
 -srvPort
-59357
+62638
 -licensingIpc
 LicenseClient-Admin
 -job-worker-count
@@ -30,8 +30,8 @@ LicenseClient-Admin
 1
 -name
 AssetImport
-Successfully changed project path to: D:/Unity/2D/Surviver
-D:/Unity/2D/Surviver
+Successfully changed project path to: C:/Users/Admin/Documents/GitHub/Dark-Elf
+C:/Users/Admin/Documents/GitHub/Dark-Elf
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
     "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
     "memorysetup-temp-allocator-size-audio-worker=65536"
@@ -67,12 +67,12 @@ D:/Unity/2D/Surviver
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
     "memorysetup-temp-allocator-size-cloud-worker=32768"
-Player connection [40952]  Target information:
+Player connection [40652]  Target information:
 
-Player connection [40952]  * "[IP] 192.168.1.116 [Port] 0 [Flags] 2 [Guid] 679315224 [EditorId] 679315224 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-2FP5J3V) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [40652]  * "[IP] 192.168.1.116 [Port] 0 [Flags] 2 [Guid] 92111235 [EditorId] 92111235 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-2FP5J3V) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [40952] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [40952] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [40652] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [40652] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 13
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -84,11 +84,11 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 1.28 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 2.47 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 6000.3.7f1 (696ec25a53d1)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.7f1/Editor/Data/Resources/UnitySubsystems
-[Subsystems] Discovering subsystems at path D:/Unity/2D/Surviver/Assets
+[Subsystems] Discovering subsystems at path C:/Users/Admin/Documents/GitHub/Dark-Elf/Assets
 GfxDevice: creating device client; kGfxThreadingModeNonThreaded
 Direct3D:
     Version:  Direct3D 11.0 [level 11.1]
@@ -100,7 +100,7 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.7f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.7f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.7f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56556
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56300
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.7f1/Editor/Data/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll
@@ -108,14 +108,14 @@ Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.7f1/E
 [Licensing::Module] Licensing is not yet initialized.
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.17.4+4293ba1
-  Session Id:              d8561998ed3b4e8f984d382a0acd38d0
-  Correlation Id:          b003124f4bae05d26e6a169673d49042
-  External correlation Id: 5130334620418339081
+  Session Id:              ed0e916ac8c948348564bba38002b088
+  Correlation Id:          26e56cbdf9d0971f2dc702aa2883d481
+  External correlation Id: 2364551106911257732
   Machine Id:              dzxMvPBbCPhpkSIM+nm6Z2vP0QE=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Admin" (connect: 0.00s, validation: 0.00s, handshake: 1.66s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Admin-notifications" at "2026-03-01T08:44:39.9393166Z"
-[Licensing::Module] Licensing Background thread has ended after 1.66s
-[Licensing::Module] Licensing is initialized (took 0.81s).
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Admin" (connect: 0.00s, validation: 0.00s, handshake: 1.62s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Admin-notifications" at "2026-03-01T10:32:01.135391Z"
+[Licensing::Module] Licensing Background thread has ended after 1.62s
+[Licensing::Module] Licensing is initialized (took 0.66s).
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
   Id: 18968276354253-UnityPersXXXX
@@ -125,46 +125,46 @@ Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.7f1/E
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.7f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
 [Licensing::Client] Successfully resolved entitlement details
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.7f1/Editor/Data/PlaybackEngines/iOSSupport/UnityEditor.iOS.Extensions.dll
-Registered in 0.820890 seconds.
-- Loaded All Assemblies, in  1.182 seconds
+Registered in 0.663660 seconds.
+- Loaded All Assemblies, in  1.003 seconds
 [usbmuxd] Start listen thread
 [usbmuxd] Listen thread started
 Native extension for iOS target not found
 Native extension for Android target not found
-Android Extension - Scanning For ADB Devices 258 ms
+Android Extension - Scanning For ADB Devices 211 ms
 Native extension for WindowsStandalone target not found
 Native extension for OSXStandalone target not found
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.653 seconds
-Domain Reload Profiling: 1834ms
-	BeginReloadAssembly (130ms)
+- Finished resetting the current domain, in  0.582 seconds
+Domain Reload Profiling: 1584ms
+	BeginReloadAssembly (134ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (1ms)
-	RebuildCommonClasses (42ms)
-	RebuildNativeTypeToScriptingClass (12ms)
-	initialDomainReloadingComplete (856ms)
-	LoadAllAssembliesAndSetupDomain (141ms)
-		LoadAssemblies (129ms)
+	RebuildCommonClasses (26ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (698ms)
+	LoadAllAssembliesAndSetupDomain (136ms)
+		LoadAssemblies (131ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (138ms)
-			TypeCache.Refresh (137ms)
-				TypeCache.ScanAssembly (124ms)
+		AnalyzeDomain (134ms)
+			TypeCache.Refresh (132ms)
+				TypeCache.ScanAssembly (123ms)
 			BuildScriptInfoCaches (0ms)
 			ResolveRequiredComponents (0ms)
-	FinalizeReload (653ms)
+	FinalizeReload (582ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (618ms)
+		SetupLoadedEditorAssemblies (556ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (372ms)
-			SetLoadedEditorAssemblies (5ms)
-			BeforeProcessingInitializeOnLoad (84ms)
-			ProcessInitializeOnLoadAttributes (120ms)
-			ProcessInitializeOnLoadMethodAttributes (36ms)
+			InitializePlatformSupportModulesInManaged (306ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (82ms)
+			ProcessInitializeOnLoadAttributes (121ms)
+			ProcessInitializeOnLoadMethodAttributes (44ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -177,11 +177,11 @@ Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInter
 Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
 Begin MonoManager ReloadAssembly
 [Licensing::Client] Successfully resolved entitlement details
-- Loaded All Assemblies, in  0.781 seconds
+- Loaded All Assemblies, in  0.733 seconds
 Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
 'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 0.94 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 1.06 ms, found 4 plugins.
 Native extension for iOS target not found
 Native extension for Android target not found
 Native extension for WindowsStandalone target not found
@@ -196,1236 +196,378 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.814 seconds
-Domain Reload Profiling: 1592ms
-	BeginReloadAssembly (152ms)
+- Finished resetting the current domain, in  0.771 seconds
+Domain Reload Profiling: 1501ms
+	BeginReloadAssembly (145ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (4ms)
+		DisableScriptedObjects (5ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (32ms)
-	RebuildCommonClasses (32ms)
-	RebuildNativeTypeToScriptingClass (12ms)
-	initialDomainReloadingComplete (33ms)
-	LoadAllAssembliesAndSetupDomain (549ms)
-		LoadAssemblies (357ms)
+		CreateAndSetChildDomain (29ms)
+	RebuildCommonClasses (31ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (26ms)
+	LoadAllAssembliesAndSetupDomain (518ms)
+		LoadAssemblies (333ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (273ms)
-			TypeCache.Refresh (198ms)
-				TypeCache.ScanAssembly (177ms)
-			BuildScriptInfoCaches (62ms)
-			ResolveRequiredComponents (9ms)
-	FinalizeReload (814ms)
+		AnalyzeDomain (261ms)
+			TypeCache.Refresh (182ms)
+				TypeCache.ScanAssembly (168ms)
+			BuildScriptInfoCaches (65ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (772ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (694ms)
+		SetupLoadedEditorAssemblies (654ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (15ms)
+			InitializePlatformSupportModulesInManaged (18ms)
 			SetLoadedEditorAssemblies (6ms)
-			BeforeProcessingInitializeOnLoad (222ms)
-			ProcessInitializeOnLoadAttributes (334ms)
-			ProcessInitializeOnLoadMethodAttributes (114ms)
-			AfterProcessingInitializeOnLoad (2ms)
+			BeforeProcessingInitializeOnLoad (209ms)
+			ProcessInitializeOnLoadAttributes (314ms)
+			ProcessInitializeOnLoadMethodAttributes (104ms)
+			AfterProcessingInitializeOnLoad (3ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
 		AwakeInstancesAfterBackupRestoration (4ms)
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
-Refreshing native plugins compatible for Editor in 0.95 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 1.10 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7317 unused Assets / (4.2 MB). Loaded Objects now: 8169.
-Memory consumption went from 167.4 MB to 163.2 MB.
-Total: 9.598200 ms (FindLiveObjects: 0.705300 ms CreateObjectMapping: 0.543800 ms MarkObjects: 6.135700 ms  DeleteObjects: 2.211700 ms)
+Unloading 7317 unused Assets / (4.0 MB). Loaded Objects now: 8169.
+Memory consumption went from 165.3 MB to 161.3 MB.
+Total: 8.594900 ms (FindLiveObjects: 0.597400 ms CreateObjectMapping: 0.431700 ms MarkObjects: 5.357000 ms  DeleteObjects: 2.207600 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 20235.082119 seconds.
-  path: Assets/Joystick Pack/Sprites/All Axis Backgrounds/AllAxis_Plain_Arrows.png
-  artifactKey: Guid(2a1f3cba20f3e11498474a705db12fde) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Joystick Pack/Sprites/All Axis Backgrounds/AllAxis_Plain_Arrows.png using Guid(2a1f3cba20f3e11498474a705db12fde) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ad0df1a04dbbd857df30aad38261bf16') in 0.1218838 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs
-  artifactKey: Guid(42844a4fccbd54746b90cade4ff70f73) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs using Guid(42844a4fccbd54746b90cade4ff70f73) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '206c577bdc21b21d28a94225a8f495b2') in 0.0113508 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_3/Run Throwing/0_Magician_Run Throwing_005.png
-  artifactKey: Guid(efc5d605ebb10514baf90de9119f1f8b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_3/Run Throwing/0_Magician_Run Throwing_005.png using Guid(efc5d605ebb10514baf90de9119f1f8b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd7a78fbe51ac58235b8939ab843ed5dc') in 0.0157209 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Joystick Pack/Sprites/All Axis Backgrounds
-  artifactKey: Guid(8ca78f589dc53fd419c85dd20ea22ade) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Joystick Pack/Sprites/All Axis Backgrounds using Guid(8ca78f589dc53fd419c85dd20ea22ade) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a7a05ef4f2b482898e4c18c6ad88bfe7') in 0.0093568 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000020 seconds.
-  path: Assets/Joystick Pack/Sprites
-  artifactKey: Guid(f36f8459cb8c3fd44ba4390ba9652af8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Joystick Pack/Sprites using Guid(f36f8459cb8c3fd44ba4390ba9652af8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'decc7a6fac8fb51e7e3f32bdc92c66e2') in 0.0086714 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000013 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_1/Slashing/0_Demons_of_Darkness_Slashing_003.png
-  artifactKey: Guid(0cb7060a59aaf324fa5dc24007639213) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_1/Slashing/0_Demons_of_Darkness_Slashing_003.png using Guid(0cb7060a59aaf324fa5dc24007639213) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5e25ae8aff953ad661fb360820723370') in 0.019444 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000016 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_2/Kicking/0_Magician_Kicking_003.png
-  artifactKey: Guid(fd50bd5511a25444ca48116273914858) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_2/Kicking/0_Magician_Kicking_003.png using Guid(fd50bd5511a25444ca48116273914858) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f3e4d7bbe383d0691d6a58f1a0aad93f') in 0.0152619 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Joystick Pack/Examples/Example Scene.unity
-  artifactKey: Guid(414bddd31c5ea4f4c9f5d1452e5bbb41) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Joystick Pack/Examples/Example Scene.unity using Guid(414bddd31c5ea4f4c9f5d1452e5bbb41) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c2bb5b7590c315b51d5695da7e625694') in 0.0118782 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000020 seconds.
-  path: Assets/Joystick Pack/Sprites/Vertical Backgrounds/Vertical_Outline_Arrows.png
-  artifactKey: Guid(c615706690ca87043ad593475e6db7ec) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Joystick Pack/Sprites/Vertical Backgrounds/Vertical_Outline_Arrows.png using Guid(c615706690ca87043ad593475e6db7ec) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '309f374a225d94d9ba6efaed5e6f78c4') in 0.0186414 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_1/Idle Blinking/0_Demons_of_Darkness_Idle Blinking_011.png
-  artifactKey: Guid(fbae5703f4bd5504cbbdfeb3aee01e0c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_1/Idle Blinking/0_Demons_of_Darkness_Idle Blinking_011.png using Guid(fbae5703f4bd5504cbbdfeb3aee01e0c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '13f1075db136cb1fad02201fdab92ab5') in 0.0191558 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Joystick Pack/Sprites/Vertical Backgrounds/Vertical_Plain.png
-  artifactKey: Guid(ab6db91373811284caeba2e9472fa9c2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Joystick Pack/Sprites/Vertical Backgrounds/Vertical_Plain.png using Guid(ab6db91373811284caeba2e9472fa9c2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3985ff0bd38f50dfc2034f753cb0f880') in 0.0158756 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Slashing in The Air/0_Demons_of_Darkness_Slashing in The Air_011.png
-  artifactKey: Guid(5c184e673d52d6e4eadf290ea874fe2c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Slashing in The Air/0_Demons_of_Darkness_Slashing in The Air_011.png using Guid(5c184e673d52d6e4eadf290ea874fe2c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '638321cf057b4d674bf7868135345b19') in 0.0172098 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000028 seconds.
-  path: Assets/Resources/Enemies/Devil/Run Throwing/0_Zombie_Run Throwing_003.png
-  artifactKey: Guid(9ede53fd30ca5b648bc0514f448c4f0a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Devil/Run Throwing/0_Zombie_Run Throwing_003.png using Guid(9ede53fd30ca5b648bc0514f448c4f0a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd3355d62c61e007b55c7054ec230f0cd') in 0.0163768 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_3/Run Shooting/0_Archer_Run Shooting_009.png
-  artifactKey: Guid(2b21b8d409123da4da84b451b943a58c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_3/Run Shooting/0_Archer_Run Shooting_009.png using Guid(2b21b8d409123da4da84b451b943a58c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ac8556a9421338e45feeebba8d10bfb1') in 0.0161804 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Joystick Pack/Scripts/Base
-  artifactKey: Guid(04bf1fec540b6ee4987dc6524756477c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Joystick Pack/Scripts/Base using Guid(04bf1fec540b6ee4987dc6524756477c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a37361463ba94b9e607632168701fd13') in 0.0090587 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.525666 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_1/Hurt/0_Magician_Hurt_000.png
-  artifactKey: Guid(dfccb45d29dffc549a8bc284042b67ac) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_1/Hurt/0_Magician_Hurt_000.png using Guid(dfccb45d29dffc549a8bc284042b67ac) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b3fa6ec9765ecff8d9c690330d79efd4') in 0.016168 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Resources/Enemies/Hell_Knight/Slashing in The Air/0_Hell_Knight_Slashing in The Air_004.png
-  artifactKey: Guid(fa6fcc5de9cbc6c45ac07c6056aed33b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Hell_Knight/Slashing in The Air/0_Hell_Knight_Slashing in The Air_004.png using Guid(fa6fcc5de9cbc6c45ac07c6056aed33b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ef047896190e3f345bd2e0ac1e6704ac') in 0.017234 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000010 seconds.
-  path: Assets/Resources/Enemies/Devil/Jump Start/0_Zombie_Jump Start_005.png
-  artifactKey: Guid(ca589b60c6fc7eb4eb05539436fcf78e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Devil/Jump Start/0_Zombie_Jump Start_005.png using Guid(ca589b60c6fc7eb4eb05539436fcf78e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4c883a09028051f911e852ab02a0cc18') in 0.0154418 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Throwing/0_Demons_of_Darkness_Throwing_004.png
-  artifactKey: Guid(ad9a8ae18a509af42b5d26563e1c7e96) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Throwing/0_Demons_of_Darkness_Throwing_004.png using Guid(ad9a8ae18a509af42b5d26563e1c7e96) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6ea08cf892fcb8db7975022b40af35a5') in 0.01635 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000010 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_3/Run Throwing/0_Archer_Run Throwing_000.png
-  artifactKey: Guid(f8f55fc9f8ee01d4b96ffe53209cecdb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_3/Run Throwing/0_Archer_Run Throwing_000.png using Guid(f8f55fc9f8ee01d4b96ffe53209cecdb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7893a6413353f62ee5039d6693c0739c') in 0.0156533 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_2/Throwing in The Air/0_Archer_Throwing in The Air_010.png
-  artifactKey: Guid(66923bad523b5d046be0778d6884e53f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_2/Throwing in The Air/0_Archer_Throwing in The Air_010.png using Guid(66923bad523b5d046be0778d6884e53f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9234f3e084615c338f696b113df5ecfa') in 0.0161316 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000013 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Throwing in The Air/0_Demons_of_Darkness_Throwing in The Air_000.png
-  artifactKey: Guid(ae8748835a77c574f8a57b85764f08f9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Throwing in The Air/0_Demons_of_Darkness_Throwing in The Air_000.png using Guid(ae8748835a77c574f8a57b85764f08f9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '69adff2754aa8f8cd2481993e8a86405') in 0.0179824 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000028 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Jump Loop/0_Demons_of_Darkness_Jump Loop_005.png
-  artifactKey: Guid(dbc38edfbd7d96d4d891457c4535603d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Jump Loop/0_Demons_of_Darkness_Jump Loop_005.png using Guid(dbc38edfbd7d96d4d891457c4535603d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e2b6c10df0bbd69136e724598a09e9aa') in 0.0166261 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Resources/Enemies/Devil/Throwing in The Air/0_Zombie_Throwing in The Air_007.png
-  artifactKey: Guid(09c1c24066678cc48bb7ccfae1e53da3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Devil/Throwing in The Air/0_Zombie_Throwing in The Air_007.png using Guid(09c1c24066678cc48bb7ccfae1e53da3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4f5a708f2987cc6c9b42ce217e91feca') in 0.0173563 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_3/Run Shooting/0_Archer_Run Shooting_005.png
-  artifactKey: Guid(eccbf4787582e4f4d8b751a6496b52a2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_3/Run Shooting/0_Archer_Run Shooting_005.png using Guid(eccbf4787582e4f4d8b751a6496b52a2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '128bb3239452d5ffeb273cd6d9624267') in 0.0175258 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_3/Run Shooting/0_Archer_Run Shooting_000.png
-  artifactKey: Guid(67c1dc9874193cc41925d41fe103ea01) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_3/Run Shooting/0_Archer_Run Shooting_000.png using Guid(67c1dc9874193cc41925d41fe103ea01) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '396ac4fab5bc4343fb12d84e79f83fe9') in 0.0193698 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_3/Run Shooting/0_Archer_Run Shooting_002.png
-  artifactKey: Guid(76f58745df3621f45908653529691cc5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_3/Run Shooting/0_Archer_Run Shooting_002.png using Guid(76f58745df3621f45908653529691cc5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1c38acb807ea7ddf5bf4194e90408f2a') in 0.0161426 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000013 seconds.
-  path: Assets/Resources/Enemies/Devil/Jump Loop/0_Zombie_Jump Loop_003.png
-  artifactKey: Guid(a957d8c5e7de2ba45a2dd6793038f530) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Devil/Jump Loop/0_Zombie_Jump Loop_003.png using Guid(a957d8c5e7de2ba45a2dd6793038f530) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '04b8a7068bf0cb20c2c083c1b80bf738') in 0.0162074 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_1/Running/0_Demons_of_Darkness_Running_005.png
-  artifactKey: Guid(4b5d6333558a3df479df23a0357b598d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_1/Running/0_Demons_of_Darkness_Running_005.png using Guid(4b5d6333558a3df479df23a0357b598d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5c16575aa963f26bb29efb647d76fb56') in 0.0163204 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 3.844205 seconds.
-  path: Assets/Resources/Enemies/Succubus/Falling Down/0_Banshee_Falling Down_001.png
-  artifactKey: Guid(3bc32eb497efe1a469dd42fa5cf8e52a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Succubus/Falling Down/0_Banshee_Falling Down_001.png using Guid(3bc32eb497efe1a469dd42fa5cf8e52a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '98a8318dbf93f00ad3231ae807dc80b8') in 0.0166392 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_2/Death/0_Archer_Dying_013.png
-  artifactKey: Guid(6b5d99224451fc1499e5771e91a07bef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_2/Death/0_Archer_Dying_013.png using Guid(6b5d99224451fc1499e5771e91a07bef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7890b7c0b0cf7519dca7335e0d4a7939') in 0.0151524 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Resources/Enemies/Devil/Idle Blinking/0_Zombie_Idle Blinking_007.png
-  artifactKey: Guid(f65978062ca64654e9a23e62bbbf4f5f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Devil/Idle Blinking/0_Zombie_Idle Blinking_007.png using Guid(f65978062ca64654e9a23e62bbbf4f5f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a2965cebadfa0a859f1df9a9b46daed6') in 0.0147799 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Resources/Enemies/Hell_Knight/Run Slashing/0_Hell_Knight_Run Slashing_006.png
-  artifactKey: Guid(e644ceb48889a16489159e5f4de224dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Hell_Knight/Run Slashing/0_Hell_Knight_Run Slashing_006.png using Guid(e644ceb48889a16489159e5f4de224dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '06b41b951a8386bd06fd1e3aba6536e8') in 0.0153163 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_1/Death/0_Demons_of_Darkness_Dying_009.png
-  artifactKey: Guid(87a00003eb51a3d49b197d8fa1f756e8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_1/Death/0_Demons_of_Darkness_Dying_009.png using Guid(87a00003eb51a3d49b197d8fa1f756e8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9431946337fba87c8ea7899b2cb93c10') in 0.0148179 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_2/Jump Loop/0_Archer_Jump Loop_001.png
-  artifactKey: Guid(689512a35b0a8b54089cbc5e86336233) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_2/Jump Loop/0_Archer_Jump Loop_001.png using Guid(689512a35b0a8b54089cbc5e86336233) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3bf035237456a4fca2175fe6846957e3') in 0.0162102 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Resources/Enemies/Succubus/Kicking/0_Banshee_Kicking_009.png
-  artifactKey: Guid(7b23e1539e07b2e47a5b40da1b1a8737) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Succubus/Kicking/0_Banshee_Kicking_009.png using Guid(7b23e1539e07b2e47a5b40da1b1a8737) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0c7701134ba6acb92d462291d6e14a9f') in 0.0153243 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_1/Throwing in The Air/0_Magician_Throwing in The Air_000.png
-  artifactKey: Guid(49f74918e74915d4e93f825d27a136fa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_1/Throwing in The Air/0_Magician_Throwing in The Air_000.png using Guid(49f74918e74915d4e93f825d27a136fa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '90c0d0679df57b38ebbc105f9539bb13') in 0.015413 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_2/Sliding/0_Magician_Sliding_003.png
-  artifactKey: Guid(da5bafc67dbfd4345add39f42fd37080) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_2/Sliding/0_Magician_Sliding_003.png using Guid(da5bafc67dbfd4345add39f42fd37080) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5c063296f174c423dfa219fe13e2c1ad') in 0.0142016 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_2/Death/0_Archer_Dying_012.png
-  artifactKey: Guid(2becbef7d61952e4f88a9a1edf22bef1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_2/Death/0_Archer_Dying_012.png using Guid(2becbef7d61952e4f88a9a1edf22bef1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7eba3852aa43fd38ad3f6657ea3055c3') in 0.0158467 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000020 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_1/Run Throwing/0_Archer_Run Throwing_000.png
-  artifactKey: Guid(cbb3135d4aedb8144ab9b43b32c8d595) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_1/Run Throwing/0_Archer_Run Throwing_000.png using Guid(cbb3135d4aedb8144ab9b43b32c8d595) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9c450b2cc9b28fcb36600a35c359bb21') in 0.0146157 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000010 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Slashing/0_Demons_of_Darkness_Slashing_006.png
-  artifactKey: Guid(1cbf86d222afe54498b535bab0b7a6b2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Slashing/0_Demons_of_Darkness_Slashing_006.png using Guid(1cbf86d222afe54498b535bab0b7a6b2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '01b39ec4510bbb468778155b68d69548') in 0.013544 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000013 seconds.
-  path: Assets/Resources/Enemies/Hell_Knight/Death/0_Hell_Knight_Dying_010.png
-  artifactKey: Guid(bf92dca876848fa4e92c79f6670691cc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Hell_Knight/Death/0_Hell_Knight_Dying_010.png using Guid(bf92dca876848fa4e92c79f6670691cc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '079e25979be863dd63afabb1a16574fe') in 0.0160309 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_2/Jump Start/0_Archer_Jump Start_002.png
-  artifactKey: Guid(c72ed3e0a160ea245a58be4bdc0c3d3c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_2/Jump Start/0_Archer_Jump Start_002.png using Guid(c72ed3e0a160ea245a58be4bdc0c3d3c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'bf81a7f74991f39c87e4ed243125ccf5') in 0.0145871 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000010 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_3/Idle/0_Magician_Idle Blinking_005.png
-  artifactKey: Guid(b9ef6b52f4da33046b11b4098598e1dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_3/Idle/0_Magician_Idle Blinking_005.png using Guid(b9ef6b52f4da33046b11b4098598e1dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8139b4923ec8ede1c9d45d3e8dc49809') in 0.0146057 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_1/Jump Loop/0_Demons_of_Darkness_Jump Loop_002.png
-  artifactKey: Guid(372d205dc553b124dbb0db5d604e9a8d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_1/Jump Loop/0_Demons_of_Darkness_Jump Loop_002.png using Guid(372d205dc553b124dbb0db5d604e9a8d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd02322efa984743db763d9a1ec0ab839') in 0.0136633 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_1/Falling Down/0_Magician_Falling Down_005.png
-  artifactKey: Guid(ea5a177e657ad2941ad3da14be607ac8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_1/Falling Down/0_Magician_Falling Down_005.png using Guid(ea5a177e657ad2941ad3da14be607ac8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a7ff6274d18bddf3e4e12c327e10a984') in 0.0123911 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Run Throwing/0_Demons_of_Darkness_Run Throwing_004.png
-  artifactKey: Guid(5c059ad15ed409647a5301c83b6d07ad) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Run Throwing/0_Demons_of_Darkness_Run Throwing_004.png using Guid(5c059ad15ed409647a5301c83b6d07ad) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7f229499aada9256a8eb3aaf8750a9bd') in 0.0182898 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000027 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_3/Throwing in The Air/0_Archer_Throwing in The Air_011.png
-  artifactKey: Guid(6c5639a16b89be0459c4bf4a8c61eb81) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_3/Throwing in The Air/0_Archer_Throwing in The Air_011.png using Guid(6c5639a16b89be0459c4bf4a8c61eb81) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e6f833706c8c32cab60e30896a5f46e1') in 0.0150936 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000011 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_3/Hurt/0_Demons_of_Darkness_Hurt_001.png
-  artifactKey: Guid(7716a0378f481d242a9a6c26d8828d20) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_3/Hurt/0_Demons_of_Darkness_Hurt_001.png using Guid(7716a0378f481d242a9a6c26d8828d20) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'fe6ab1b889dc3fc62015e72fc6fb7678') in 0.0158829 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Resources/Enemies/Devil/Throwing in The Air/0_Zombie_Throwing in The Air_006.png
-  artifactKey: Guid(dc425dd50b333a84384f35a06f8e420c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Devil/Throwing in The Air/0_Zombie_Throwing in The Air_006.png using Guid(dc425dd50b333a84384f35a06f8e420c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2811c1375c84ce20b24eb295bf74e159') in 0.0184156 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_1/Running/0_Magician_Running_006.png
-  artifactKey: Guid(fb932a68146b9634ca61617b9858c50c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_1/Running/0_Magician_Running_006.png using Guid(fb932a68146b9634ca61617b9858c50c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '99372dac2fdf32c5b8989f25edb2c638') in 0.0164479 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.307790 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_3/Falling Down/0_Demons_of_Darkness_Falling Down_002.png
-  artifactKey: Guid(4a632f0148de10943b9d4de6cfdb4b36) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_3/Falling Down/0_Demons_of_Darkness_Falling Down_002.png using Guid(4a632f0148de10943b9d4de6cfdb4b36) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5a000376497fc8c2824df95f7072910c') in 0.0155683 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Resources/Enemies/Hell_Knight/Idle/0_Hell_Knight_Idle Blinking_015.png
-  artifactKey: Guid(e85c3eaa467872c4f871620d0a066a47) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Hell_Knight/Idle/0_Hell_Knight_Idle Blinking_015.png using Guid(e85c3eaa467872c4f871620d0a066a47) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '110864588dfa38ca971ea5ff74a474a7') in 0.0137967 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000010 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_3/Jump Start/0_Magician_Jump Start_005.png
-  artifactKey: Guid(6b2927f7c9e4dc141bc3aa9b15f96eca) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_3/Jump Start/0_Magician_Jump Start_005.png using Guid(6b2927f7c9e4dc141bc3aa9b15f96eca) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3e31f874a3cdf1196750ac1afa16d321') in 0.0161547 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000010 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_1/Jump Start/0_Magician_Jump Start_004.png
-  artifactKey: Guid(1f97583e1f34e5849914906be359376b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_1/Jump Start/0_Magician_Jump Start_004.png using Guid(1f97583e1f34e5849914906be359376b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '08a0b88ea8da12d4517678861f3355f5') in 0.0156855 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000010 seconds.
-  path: Assets/Resources/Enemies/Succubus/Kicking/0_Banshee_Kicking_003.png
-  artifactKey: Guid(766863be426bc664790e9e4a07d02c49) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Succubus/Kicking/0_Banshee_Kicking_003.png using Guid(766863be426bc664790e9e4a07d02c49) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd00acdca7f6f6715ad10a50daff5f311') in 0.0152987 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Resources/Enemies/Hell_Knight/Slashing in The Air/0_Hell_Knight_Slashing in The Air_003.png
-  artifactKey: Guid(6e9f1cc502052ff428dda31788a72c1c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Hell_Knight/Slashing in The Air/0_Hell_Knight_Slashing in The Air_003.png using Guid(6e9f1cc502052ff428dda31788a72c1c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '28a3fb6405a310513a642e19b86aaf4b') in 0.0164541 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000030 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_3/Jump Start/0_Archer_Jump Start_002.png
-  artifactKey: Guid(277b7f5e31ca6354284bc68ef6747c3c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_3/Jump Start/0_Archer_Jump Start_002.png using Guid(277b7f5e31ca6354284bc68ef6747c3c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e2365e2ee3dfd099267392f9649a1115') in 0.015365 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Death/0_Demons_of_Darkness_Dying_004.png
-  artifactKey: Guid(2e23dd36d5822b643adce7b2778e2d9d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Death/0_Demons_of_Darkness_Dying_004.png using Guid(2e23dd36d5822b643adce7b2778e2d9d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6a34971b7be78cb142121c220e589324') in 0.0166049 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000011 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_1/Falling Down/0_Archer_Falling Down_001.png
-  artifactKey: Guid(8b13a2f781c816c47842fc2ad52d6b07) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_1/Falling Down/0_Archer_Falling Down_001.png using Guid(8b13a2f781c816c47842fc2ad52d6b07) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'af78e45151156ed5dfce129148161eea') in 0.0150822 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000011 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_2/Sliding/0_Magician_Sliding_005.png
-  artifactKey: Guid(3a854b08d496c144fb85b29b1f0e2cdc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_2/Sliding/0_Magician_Sliding_005.png using Guid(3a854b08d496c144fb85b29b1f0e2cdc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9f89a2add23ba5f84ef6826e593cb36a') in 0.016099 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000011 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_1/Run Throwing/0_Demons_of_Darkness_Run Throwing_002.png
-  artifactKey: Guid(96de9ea28f7135f4abd04cc79e81fcc6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_1/Run Throwing/0_Demons_of_Darkness_Run Throwing_002.png using Guid(96de9ea28f7135f4abd04cc79e81fcc6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3022623cd07edc0a28ccaddf2dcb9d10') in 0.015871 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_3/Run Shooting/0_Archer_Run Shooting_010.png
-  artifactKey: Guid(db88c7fde7a95924b90b97c2b68e4738) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_3/Run Shooting/0_Archer_Run Shooting_010.png using Guid(db88c7fde7a95924b90b97c2b68e4738) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '080bd2a291a53e8aa6e3da52aa39f499') in 0.0167552 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_2/Slashing/0_Magician_Slashing_002.png
-  artifactKey: Guid(9eaeb0e7117a9ab4dbe4ad260f4fde76) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_2/Slashing/0_Magician_Slashing_002.png using Guid(9eaeb0e7117a9ab4dbe4ad260f4fde76) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '235d4ade79aaf05278892ffccc8fa1f8') in 0.0180415 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000013 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_3/Death/0_Demons_of_Darkness_Dying_006.png
-  artifactKey: Guid(7a2c4c11fba1277439d44490b96637da) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_3/Death/0_Demons_of_Darkness_Dying_006.png using Guid(7a2c4c11fba1277439d44490b96637da) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'bdda7175d0c00ab1a091e820454f2c99') in 0.0172981 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000027 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Throwing/0_Demons_of_Darkness_Throwing_008.png
-  artifactKey: Guid(77777168caf1a33488e0cd42c1f57385) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Throwing/0_Demons_of_Darkness_Throwing_008.png using Guid(77777168caf1a33488e0cd42c1f57385) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '94d8d59140a6844d5a06931bc18fd96e') in 0.0179473 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_3/Jump Loop/0_Magician_Jump Loop_004.png
-  artifactKey: Guid(6fcea1c490fbcfb479125f22eb4d7500) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_3/Jump Loop/0_Magician_Jump Loop_004.png using Guid(6fcea1c490fbcfb479125f22eb4d7500) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9eca96e57525383e9f32b75e0df30fdd') in 0.0166763 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_3/Sliding/0_Archer_Sliding_004.png
-  artifactKey: Guid(b903008cbb7c10c438bee27d623d7532) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_3/Sliding/0_Archer_Sliding_004.png using Guid(b903008cbb7c10c438bee27d623d7532) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '46a4efc5251bc60dad5a12aee944b10d') in 0.0165905 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Death/0_Demons_of_Darkness_Dying_009.png
-  artifactKey: Guid(bc5ac1374691ed4488d2b37cceb0d123) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Death/0_Demons_of_Darkness_Dying_009.png using Guid(bc5ac1374691ed4488d2b37cceb0d123) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b7467406cc64f328251e8351692fa6f6') in 0.0168853 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000013 seconds.
-  path: Assets/Resources/Enemies/Hell_Knight/Run Slashing/0_Hell_Knight_Run Slashing_000.png
-  artifactKey: Guid(386949a4231dc854888d4237fb8f1168) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Hell_Knight/Run Slashing/0_Hell_Knight_Run Slashing_000.png using Guid(386949a4231dc854888d4237fb8f1168) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'aed5f078bccd5eeb974b937cf19e08ac') in 0.015827 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Resources/Enemies/Hell_Knight/Throwing in The Air/0_Hell_Knight_Throwing in The Air_007.png
-  artifactKey: Guid(6c305525137cadd40b23a8cf769a7899) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Hell_Knight/Throwing in The Air/0_Hell_Knight_Throwing in The Air_007.png using Guid(6c305525137cadd40b23a8cf769a7899) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f5e935cc95b8f8b6bbc9c964f1614cf1') in 0.0159002 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_3/Shooting in The Air/0_Archer_Shooting in The Air_001.png
-  artifactKey: Guid(189827006f7a7dd4088fcd027f258c90) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_3/Shooting in The Air/0_Archer_Shooting in The Air_001.png using Guid(189827006f7a7dd4088fcd027f258c90) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'dc9a4bc1edd8baa00442c1ddda3c3812') in 0.0176188 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000030 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_3/Death/0_Magician_Dying_006.png
-  artifactKey: Guid(4f36b2869966a9243a89add83b825f89) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_3/Death/0_Magician_Dying_006.png using Guid(4f36b2869966a9243a89add83b825f89) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'bdc4695edf99018d7f6fac238add843f') in 0.0135453 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.138923 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_2/Falling Down/0_Magician_Falling Down_005.png
-  artifactKey: Guid(671259c0dd19a34498347e7c540d3bb7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_2/Falling Down/0_Magician_Falling Down_005.png using Guid(671259c0dd19a34498347e7c540d3bb7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6cab0c05a6d631f69f0d75dc62b2d084') in 0.0180638 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000016 seconds.
-  path: Assets/Resources/Enemies/Devil/Hurt/0_Zombie_Hurt_005.png
-  artifactKey: Guid(a832887357a7c1f4b841fe9baac6264d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Devil/Hurt/0_Zombie_Hurt_005.png using Guid(a832887357a7c1f4b841fe9baac6264d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'bf2cb90d7c63b3a601c863be0cd81c52') in 0.0146827 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_3/Run Throwing/0_Magician_Run Throwing_010.png
-  artifactKey: Guid(8c288ff5c1d1cab47afb1f1a636202f9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_3/Run Throwing/0_Magician_Run Throwing_010.png using Guid(8c288ff5c1d1cab47afb1f1a636202f9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '28aaf0538e7a4830c80948aa825a9eda') in 0.0176543 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_1/Throwing/0_Magician_Throwing_003.png
-  artifactKey: Guid(3aad9389b90d1d5438c70fe36fbe73ac) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_1/Throwing/0_Magician_Throwing_003.png using Guid(3aad9389b90d1d5438c70fe36fbe73ac) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'febf899520e927bf651a84d5488ff5e3') in 0.015528 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000016 seconds.
-  path: Assets/Resources/Enemies/Devil/Slashing/0_Zombie_Slashing_001.png
-  artifactKey: Guid(e632d3efb39a51d4bbfce1a35bfc50fe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Devil/Slashing/0_Zombie_Slashing_001.png using Guid(e632d3efb39a51d4bbfce1a35bfc50fe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0ed9af9d361d5189843e6646869585ae') in 0.0150262 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_2/Falling Down/0_Archer_Falling Down_004.png
-  artifactKey: Guid(270706c4754a7834bba9355ec45d6388) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_2/Falling Down/0_Archer_Falling Down_004.png using Guid(270706c4754a7834bba9355ec45d6388) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '636d2a786e2eb65dce76836e8a6832a9') in 0.0152406 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Resources/Enemies/Succubus/Kicking/0_Banshee_Kicking_008.png
-  artifactKey: Guid(f88bdfea9b4299b4aa81a7dd29f45b38) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Succubus/Kicking/0_Banshee_Kicking_008.png using Guid(f88bdfea9b4299b4aa81a7dd29f45b38) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e0cec0e2010df9abb1e8d0db176078e7') in 0.0215042 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_3/Throwing/0_Magician_Throwing_000.png
-  artifactKey: Guid(5c24e2a71b1f3bd4f95102398463f037) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_3/Throwing/0_Magician_Throwing_000.png using Guid(5c24e2a71b1f3bd4f95102398463f037) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '85bf0a784dd7fd1c09ae7a1187a48954') in 0.0159278 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Resources/Enemies/Hell_Knight/Jump Start/0_Hell_Knight_Jump Start_003.png
-  artifactKey: Guid(1755874b764316b4ebd19c71c4dbc5cf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Hell_Knight/Jump Start/0_Hell_Knight_Jump Start_003.png using Guid(1755874b764316b4ebd19c71c4dbc5cf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'bc67fd7abc5f505fc9e8ea95a4a0b050') in 0.0128432 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_2/Death/0_Archer_Dying_002.png
-  artifactKey: Guid(be7ecc6ca088cf64ea469591a7a22bf5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_2/Death/0_Archer_Dying_002.png using Guid(be7ecc6ca088cf64ea469591a7a22bf5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '71723e1a757e2ecd98bc6ace38bbace0') in 0.0142504 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000028 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_1/Slashing in The Air/0_Demons_of_Darkness_Slashing in The Air_010.png
-  artifactKey: Guid(a6731d1c0f3d8f44e93b3f976ee89764) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_1/Slashing in The Air/0_Demons_of_Darkness_Slashing in The Air_010.png using Guid(a6731d1c0f3d8f44e93b3f976ee89764) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '714f0b130e792d898f2b0c8af855c6db') in 0.0150788 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000009 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_3/Kicking/0_Demons_of_Darkness_Kicking_003.png
-  artifactKey: Guid(88b3a12a7e030ce43bd455f812673388) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_3/Kicking/0_Demons_of_Darkness_Kicking_003.png using Guid(88b3a12a7e030ce43bd455f812673388) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '728a233d9f517028902d46ceb5f3dee5') in 0.0127046 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_3/Idle Blinking/0_Archer_Idle Blinking_007.png
-  artifactKey: Guid(97e143d020ddbe04a8ad234dd7b81867) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_3/Idle Blinking/0_Archer_Idle Blinking_007.png using Guid(97e143d020ddbe04a8ad234dd7b81867) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6d42b9169542a7ed4e8e27d49b9460f1') in 0.0164855 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000010 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Death/0_Demons_of_Darkness_Dying_010.png
-  artifactKey: Guid(ab888f72348ef134ab589f8a50bfb15f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Death/0_Demons_of_Darkness_Dying_010.png using Guid(ab888f72348ef134ab589f8a50bfb15f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ee4b884a142b0e2753ea36aaeb0965e1') in 0.0131748 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_3/Running/0_Archer_Running_003.png
-  artifactKey: Guid(ae3846d4c5f5b844a9e5afe90cfe3243) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_3/Running/0_Archer_Running_003.png using Guid(ae3846d4c5f5b844a9e5afe90cfe3243) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c5a1241a968be7b86f9a85b47fc0a0b0') in 0.0164588 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_3/Death/0_Magician_Dying_013.png
-  artifactKey: Guid(479e4fa3a54840e4e85ea8b7a5575bf9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_3/Death/0_Magician_Dying_013.png using Guid(479e4fa3a54840e4e85ea8b7a5575bf9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '079efe2d6f5316c798bc8b0dfda68881') in 0.0148162 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Resources/Enemies/Succubus/Hurt/0_Banshee_Hurt_007.png
-  artifactKey: Guid(3fa1bc620499e79409d26067848b6ddf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Succubus/Hurt/0_Banshee_Hurt_007.png using Guid(3fa1bc620499e79409d26067848b6ddf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f0230afab44baabd909dec3568676c90') in 0.014724 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Resources/Enemies/Hell_Knight/Sliding/0_Hell_Knight_Sliding_000.png
-  artifactKey: Guid(7b0ae6b054c05ff4da554fa0987eecd2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Hell_Knight/Sliding/0_Hell_Knight_Sliding_000.png using Guid(7b0ae6b054c05ff4da554fa0987eecd2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '598aa0e75ba037eb513a5ce1f941bef1') in 0.0160941 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000026 seconds.
-  path: Assets/Resources/Enemies/Devil/Throwing in The Air/0_Zombie_Throwing in The Air_001.png
-  artifactKey: Guid(f92de1cd8c45b2e4c81d7d24fabd49bf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Devil/Throwing in The Air/0_Zombie_Throwing in The Air_001.png using Guid(f92de1cd8c45b2e4c81d7d24fabd49bf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '219d6dc7be4dad605b99ea9e7c1ad6f4') in 0.0158987 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000010 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_1/Run Slashing/0_Magician_Run Slashing_002.png
-  artifactKey: Guid(be0a6ac7ebcc9f84a853a6936a191996) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_1/Run Slashing/0_Magician_Run Slashing_002.png using Guid(be0a6ac7ebcc9f84a853a6936a191996) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '14ecd91697dd8d028294401e3fd3d030') in 0.0157645 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000011 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_3/Jump Start/0_Magician_Jump Start_003.png
-  artifactKey: Guid(5e3774e557baaf544af8c80e20827cff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_3/Jump Start/0_Magician_Jump Start_003.png using Guid(5e3774e557baaf544af8c80e20827cff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'fa204d70c9b888b0d81ddd0c6413093c') in 0.0168707 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000013 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_2/Running/0_Archer_Running_009.png
-  artifactKey: Guid(dfb3412a68f93fe488aaa5e8422c358f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_2/Running/0_Archer_Running_009.png using Guid(dfb3412a68f93fe488aaa5e8422c358f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '70af3d7a2cdb1c42f993556147386c8c') in 0.0176374 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_3/Hurt/0_Magician_Hurt_009.png
-  artifactKey: Guid(5dcf09b1301df334491b8442d30f69d0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_3/Hurt/0_Magician_Hurt_009.png using Guid(5dcf09b1301df334491b8442d30f69d0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6dfd905030f84165865e8eb452bb194e') in 0.015013 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_3/Shooting in The Air/0_Archer_Shooting in The Air_008.png
-  artifactKey: Guid(c6e3238c344b9a049b4cc080d4de27e0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_3/Shooting in The Air/0_Archer_Shooting in The Air_008.png using Guid(c6e3238c344b9a049b4cc080d4de27e0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b399c9379b0f1a4b87ea5e7bbe7b2697') in 0.0163388 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000013 seconds.
-  path: Assets/Resources/Enemies/Devil/Running/0_Zombie_Running_005.png
-  artifactKey: Guid(17df00c6569db914981a10ebf07b68bc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Devil/Running/0_Zombie_Running_005.png using Guid(17df00c6569db914981a10ebf07b68bc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '50c1191603422893a55e991e2dde21ac') in 0.0135496 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000013 seconds.
-  path: Assets/Resources/Enemies/Hell_Knight/Throwing in The Air/0_Hell_Knight_Throwing in The Air_008.png
-  artifactKey: Guid(cd73fa75ec5ba464891d8f5756b0fabd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Hell_Knight/Throwing in The Air/0_Hell_Knight_Throwing in The Air_008.png using Guid(cd73fa75ec5ba464891d8f5756b0fabd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b164175d522399e0c2651a6c99e6b42f') in 0.0150805 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000024 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_2/Death/0_Archer_Dying_009.png
-  artifactKey: Guid(b8c56084331e0f3418e97f788e856b37) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_2/Death/0_Archer_Dying_009.png using Guid(b8c56084331e0f3418e97f788e856b37) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd727d643ff017c7a002431313eb371df') in 0.0164004 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000010 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_1/Slashing in The Air/0_Magician_Slashing in The Air_009.png
-  artifactKey: Guid(aa3c5afbac945c3449d430f06b32d398) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_1/Slashing in The Air/0_Magician_Slashing in The Air_009.png using Guid(aa3c5afbac945c3449d430f06b32d398) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'fa4f2409d52c8c669e7bb6a262f120b7') in 0.0164012 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000125 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_3/Death/0_Demons_of_Darkness_Dying_009.png
-  artifactKey: Guid(9f08b0855c41be847a5b6ce192b89161) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_3/Death/0_Demons_of_Darkness_Dying_009.png using Guid(9f08b0855c41be847a5b6ce192b89161) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '500347ca8a6569d76a55c5052341d0ad') in 0.017068 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000011 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_3/Throwing/0_Demons_of_Darkness_Throwing_006.png
-  artifactKey: Guid(a9ccb5c2906871045951045aa1d2489b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_3/Throwing/0_Demons_of_Darkness_Throwing_006.png using Guid(a9ccb5c2906871045951045aa1d2489b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '310569ebb95eb21b1b9defc10c74e720') in 0.0154463 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Resources/Enemies/Succubus/Kicking/0_Banshee_Kicking_010.png
-  artifactKey: Guid(f769fec1e8abf684380414361d8a3b85) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Succubus/Kicking/0_Banshee_Kicking_010.png using Guid(f769fec1e8abf684380414361d8a3b85) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'bb54f794a7a6e2ba428c6623dced9b6b') in 0.0169756 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000013 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Throwing/0_Demons_of_Darkness_Throwing_007.png
-  artifactKey: Guid(cdf9680af51ec9e40a2879fb515164f3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Throwing/0_Demons_of_Darkness_Throwing_007.png using Guid(cdf9680af51ec9e40a2879fb515164f3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '240d7c17a05e6e0cc2128b09bc769864') in 0.0145706 seconds
+  Time since last request: 5675.097032 seconds.
+  path: Assets/Resources/Enemies/Demon Archer/Archer_1/Idle Blinking/0_Archer_Idle Blinking_002.png
+  artifactKey: Guid(ae446b65df52dfd4ca4d159d2ef04db5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Demon Archer/Archer_1/Idle Blinking/0_Archer_Idle Blinking_002.png using Guid(ae446b65df52dfd4ca4d159d2ef04db5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '690531ad611e99aacecb4a3c11a25ffb') in 0.1443826 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000022 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_2/Run Throwing/0_Archer_Run Throwing_005.png
-  artifactKey: Guid(c94a7ea9b13ddc4489eeab48a86896dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_2/Run Throwing/0_Archer_Run Throwing_005.png using Guid(c94a7ea9b13ddc4489eeab48a86896dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ce14cf7cb6b7dbac145e36ac750303eb') in 0.0165681 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_3/Kicking/0_Archer_Kicking_009.png
-  artifactKey: Guid(961324cae916b3548a808640aad46218) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_3/Kicking/0_Archer_Kicking_009.png using Guid(961324cae916b3548a808640aad46218) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e026952ffe6a74925b1bff0d3b98a7f7') in 0.015076 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000013 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_1/Run Slashing/0_Demons_of_Darkness_Run Slashing_010.png
-  artifactKey: Guid(f6270069243783f4aaa6bfaf8175a855) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_1/Run Slashing/0_Demons_of_Darkness_Run Slashing_010.png using Guid(f6270069243783f4aaa6bfaf8175a855) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '70912fcc2df77e1ed3f6af537fc09357') in 0.0151125 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Resources/Enemies/Succubus/Running/0_Banshee_Running_011.png
-  artifactKey: Guid(8af2103a640111d41becd0443b9f6f08) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Succubus/Running/0_Banshee_Running_011.png using Guid(8af2103a640111d41becd0443b9f6f08) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3d27f759f9c49c3aef03aac8d17f048c') in 0.016606 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Resources/Enemies/Succubus/Throwing/0_Banshee_Throwing_011.png
-  artifactKey: Guid(c618704b99a5fc0419be36e7e5c41b14) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Succubus/Throwing/0_Banshee_Throwing_011.png using Guid(c618704b99a5fc0419be36e7e5c41b14) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'efc2af236e17cb8e01a0ef76fff7c2f4') in 0.0165306 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Jump Loop/0_Demons_of_Darkness_Jump Loop_000.png
-  artifactKey: Guid(9df163f2a762d9c488991f8217013a53) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Jump Loop/0_Demons_of_Darkness_Jump Loop_000.png using Guid(9df163f2a762d9c488991f8217013a53) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a663d6bd7731313407ecf44f53ae3d70') in 0.01751 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Resources/Enemies/Devil/Death/0_Zombie_Dying_010.png
-  artifactKey: Guid(7879ccb85ae9c24448772218946553bf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Devil/Death/0_Zombie_Dying_010.png using Guid(7879ccb85ae9c24448772218946553bf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '41ade26732825467b97597268c041149') in 0.0150466 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_2/Jump Start/0_Magician_Jump Start_000.png
-  artifactKey: Guid(283eecb0e9f203b47bcbeb804aaad87f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_2/Jump Start/0_Magician_Jump Start_000.png using Guid(283eecb0e9f203b47bcbeb804aaad87f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b1a6ad0b51f71c8d00c66f73e554e159') in 0.0167456 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000025 seconds.
-  path: Assets/Resources/Enemies/Succubus/Slashing in The Air/0_Banshee_Slashing in The Air_003.png
-  artifactKey: Guid(4dc48b00ee64cf74d8d6a81f6af339b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Succubus/Slashing in The Air/0_Banshee_Slashing in The Air_003.png using Guid(4dc48b00ee64cf74d8d6a81f6af339b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'aba855f8de458905dffe805dbd007c66') in 0.0158636 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_2/Jump Loop/0_Archer_Jump Loop_003.png
-  artifactKey: Guid(7bc00488a354e234c950ecab130fe066) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_2/Jump Loop/0_Archer_Jump Loop_003.png using Guid(7bc00488a354e234c950ecab130fe066) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2a4c9182e597caae29954ac3773c1e52') in 0.0142078 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_1/Throwing in The Air/0_Demons_of_Darkness_Throwing in The Air_011.png
-  artifactKey: Guid(4a17105beaaf9b64e943124164fa37d7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_1/Throwing in The Air/0_Demons_of_Darkness_Throwing in The Air_011.png using Guid(4a17105beaaf9b64e943124164fa37d7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '61f4a727ac1bf9573227d688fa93663f') in 0.0182679 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Resources/Enemies/Devil/Death/0_Zombie_Dying_005.png
-  artifactKey: Guid(1be630c05caab3040b5ddb601ad67058) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Devil/Death/0_Zombie_Dying_005.png using Guid(1be630c05caab3040b5ddb601ad67058) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9b895575771f771625945dc5639cfe90') in 0.0156786 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_2/Jump Loop/0_Archer_Jump Loop_002.png
-  artifactKey: Guid(469c49092a0ab9c4f990cfb6bd1cfed9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_2/Jump Loop/0_Archer_Jump Loop_002.png using Guid(469c49092a0ab9c4f990cfb6bd1cfed9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9fd693b00b20484c4cdeb5a0d0b9742f') in 0.0176776 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000013 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_1/Run Throwing/0_Archer_Run Throwing_005.png
-  artifactKey: Guid(ed824dd6f6ecdd64f8d473e6a57c659c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_1/Run Throwing/0_Archer_Run Throwing_005.png using Guid(ed824dd6f6ecdd64f8d473e6a57c659c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'caff3c8fac535d1c13cd2c89b0e35021') in 0.0138422 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Resources/Enemies/Hell_Knight/Run Slashing/0_Hell_Knight_Run Slashing_007.png
-  artifactKey: Guid(7a4598bca38bf8e4897fd1f6672c1052) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Hell_Knight/Run Slashing/0_Hell_Knight_Run Slashing_007.png using Guid(7a4598bca38bf8e4897fd1f6672c1052) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f9df43f6a9e7caec81b6ae850bc6620e') in 0.0148258 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000016 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_1/Death/0_Demons_of_Darkness_Dying_007.png
-  artifactKey: Guid(d9b885268c470f749a61442a96cdf52e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_1/Death/0_Demons_of_Darkness_Dying_007.png using Guid(d9b885268c470f749a61442a96cdf52e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a5a118190ad262249fa4d39afd9ee73f') in 0.0190629 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_1/Kicking/0_Magician_Kicking_011.png
-  artifactKey: Guid(ccaa221c3c9744245bc4d57dac3e32f1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_1/Kicking/0_Magician_Kicking_011.png using Guid(ccaa221c3c9744245bc4d57dac3e32f1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3d9f8352b7fe2d479c847c15d55432d3') in 0.0152121 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_3/Sliding/0_Magician_Sliding_001.png
-  artifactKey: Guid(fee4938b4e33cce4a9da5938da6b1756) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_3/Sliding/0_Magician_Sliding_001.png using Guid(fee4938b4e33cce4a9da5938da6b1756) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c226e376f62808ecb553e8ceb4addfaa') in 0.0141559 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Resources/Enemies/Succubus/Falling Down/0_Banshee_Falling Down_002.png
-  artifactKey: Guid(89a79107eb1d39d438db926362a50297) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Succubus/Falling Down/0_Banshee_Falling Down_002.png using Guid(89a79107eb1d39d438db926362a50297) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0d58d8ab01b6f8fc2779235736ad1a5b') in 0.0154472 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000013 seconds.
-  path: Assets/Resources/Enemies/Hell_Knight/Sliding/0_Hell_Knight_Sliding_004.png
-  artifactKey: Guid(47bf01cd94c9c834694e8ba64df966b5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Hell_Knight/Sliding/0_Hell_Knight_Sliding_004.png using Guid(47bf01cd94c9c834694e8ba64df966b5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '36e32a3b444094e3b286ce7e906fd9fa') in 0.0177043 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000011 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_2/Throwing/0_Magician_Throwing_006.png
-  artifactKey: Guid(89f180b622a59c741925316d82795278) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_2/Throwing/0_Magician_Throwing_006.png using Guid(89f180b622a59c741925316d82795278) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'eb8480ff16a73471d722eecd4b6bf219') in 0.0157722 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000016 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_1/Hurt/0_Archer_Hurt_005.png
-  artifactKey: Guid(09876b09d91f7b34e962dc5cad9d613c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_1/Hurt/0_Archer_Hurt_005.png using Guid(09876b09d91f7b34e962dc5cad9d613c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '69f97739f99d2503497b85622d060da5') in 0.0165454 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_1/Slashing/0_Demons_of_Darkness_Slashing_005.png
-  artifactKey: Guid(2c6bf42bf123e514b8d864d56b22589a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_1/Slashing/0_Demons_of_Darkness_Slashing_005.png using Guid(2c6bf42bf123e514b8d864d56b22589a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8d005ba0ed14e6dd7d1e3937ecb33011') in 0.0161969 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_1/Idle/0_Magician_Idle Blinking_002.png
-  artifactKey: Guid(086e76c3a78364e459cc9f80c34218d8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_1/Idle/0_Magician_Idle Blinking_002.png using Guid(086e76c3a78364e459cc9f80c34218d8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9ee404c9d21c5df7a95b624ea9b8ab36') in 0.0146791 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_1/Death/0_Magician_Dying_000.png
-  artifactKey: Guid(6bfd86feb2f20584abae74f49a830076) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_1/Death/0_Magician_Dying_000.png using Guid(6bfd86feb2f20584abae74f49a830076) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '17429abaddd52d941a87368c600d3250') in 0.0158946 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000010 seconds.
-  path: Assets/Resources/Enemies/Hell_Knight/Running/0_Hell_Knight_Running_002.png
-  artifactKey: Guid(785e015bca3c2344f86a07f2ca7687c8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Hell_Knight/Running/0_Hell_Knight_Running_002.png using Guid(785e015bca3c2344f86a07f2ca7687c8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'bea07c8796ee47e3a8d93990290438b8') in 0.0153423 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Running/0_Demons_of_Darkness_Running_010.png
-  artifactKey: Guid(478fd2ec3ad8e5848957f22f76778581) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Running/0_Demons_of_Darkness_Running_010.png using Guid(478fd2ec3ad8e5848957f22f76778581) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'fe6e6434a83da3c6551d7ec2fe8d302f') in 0.0127387 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000011 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_1/Idle Blinking/0_Archer_Idle Blinking_014.png
-  artifactKey: Guid(9e578513842bff144bdffb58f894183e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_1/Idle Blinking/0_Archer_Idle Blinking_014.png using Guid(9e578513842bff144bdffb58f894183e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f356097e1908b10767b2fedeffa1b534') in 0.0123497 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000010 seconds.
-  path: Assets/Resources/Enemies/Succubus/Death/0_Banshee_Dying_004.png
-  artifactKey: Guid(97330b1e2094af243a1e17a8ce2c1513) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Succubus/Death/0_Banshee_Dying_004.png using Guid(97330b1e2094af243a1e17a8ce2c1513) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'dd4203774bb5e7e7838c850c4ee3c8d2') in 0.0139108 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_3/Shooting/0_Archer_Shooting_002.png
-  artifactKey: Guid(0f86649eed1971041bb0280cdaecc5f9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_3/Shooting/0_Archer_Shooting_002.png using Guid(0f86649eed1971041bb0280cdaecc5f9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '61403b844329884f790c7dbf78572126') in 0.0151452 seconds
+  path: Assets/Resources/Enemies/Magician_Demon/Magician_3/Hurt/0_Magician_Hurt_005.png
+  artifactKey: Guid(2e51292ba228d2244aebc9717daf5458) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Magician_Demon/Magician_3/Hurt/0_Magician_Hurt_005.png using Guid(2e51292ba228d2244aebc9717daf5458) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2086de286fb1b34b92b493bd945e8fcd') in 0.0282538 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000020 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_1/Idle Blinking/0_Archer_Idle Blinking_008.png
-  artifactKey: Guid(9f6592e59ef40c247a7f1fe829ab3d98) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_1/Idle Blinking/0_Archer_Idle Blinking_008.png using Guid(9f6592e59ef40c247a7f1fe829ab3d98) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'db93730a7df6928e27c2a89ca1d115e6') in 0.01432 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_3/Hurt/0_Demons_of_Darkness_Hurt_011.png
-  artifactKey: Guid(f71609afb0de2ea418e0c7ea392e4812) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_3/Hurt/0_Demons_of_Darkness_Hurt_011.png using Guid(f71609afb0de2ea418e0c7ea392e4812) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '30c1a16bee53ec6d8d4501d4e8c3dd16') in 0.0140018 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000011 seconds.
-  path: Assets/Resources/Enemies/Demon Archer/Archer_2/Idle Blinking/0_Archer_Idle Blinking_016.png
-  artifactKey: Guid(56979fc22b0a26a44a7b13e867ce9e11) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demon Archer/Archer_2/Idle Blinking/0_Archer_Idle Blinking_016.png using Guid(56979fc22b0a26a44a7b13e867ce9e11) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3f342eeaf1beefd11138c85ce7143801') in 0.0150971 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_1/Slashing/0_Magician_Slashing_010.png
-  artifactKey: Guid(e80452341333dfe4bae99a34c7e97ff9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_1/Slashing/0_Magician_Slashing_010.png using Guid(e80452341333dfe4bae99a34c7e97ff9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '216a528e7c126f6c267092d285563b5e') in 0.0149553 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000013 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_3/Death/0_Demons_of_Darkness_Dying_011.png
-  artifactKey: Guid(cba968ee9ced14847a8dea5cd93e2af9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_3/Death/0_Demons_of_Darkness_Dying_011.png using Guid(cba968ee9ced14847a8dea5cd93e2af9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cd5d8d40977d4e14ad320f1804cba3c2') in 0.0145733 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000010 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_1/Slashing in The Air/0_Magician_Slashing in The Air_010.png
-  artifactKey: Guid(9e8cdbcbcf6540343be5a0f32fc64438) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_1/Slashing in The Air/0_Magician_Slashing in The Air_010.png using Guid(9e8cdbcbcf6540343be5a0f32fc64438) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'da13034a8372b8570010101c033d54f9') in 0.0134332 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000010 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_1/Kicking/0_Demons_of_Darkness_Kicking_007.png
-  artifactKey: Guid(5e14b1c3512142942975559fdad8aebb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_1/Kicking/0_Demons_of_Darkness_Kicking_007.png using Guid(5e14b1c3512142942975559fdad8aebb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3272d2121afe837328a57c25dc5b219f') in 0.0135472 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000009 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Idle/0_Demons_of_Darkness_Idle_011.png
-  artifactKey: Guid(49b44991aee11c1468f6d8b41a68a69f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Idle/0_Demons_of_Darkness_Idle_011.png using Guid(49b44991aee11c1468f6d8b41a68a69f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '98c62fc9c392acbec001fa6235182aee') in 0.0153073 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_3/Run Slashing/0_Magician_Run Slashing_007.png
-  artifactKey: Guid(bbb43827db148204f967a8f957f48d59) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_3/Run Slashing/0_Magician_Run Slashing_007.png using Guid(bbb43827db148204f967a8f957f48d59) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4cc01218b590f1d5cb77899df8a4968b') in 0.0130486 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Resources/Enemies/Hell_Knight/Run Throwing/0_Hell_Knight_Run Throwing_007.png
-  artifactKey: Guid(669d12e1592348d46abeb804bf83955a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Hell_Knight/Run Throwing/0_Hell_Knight_Run Throwing_007.png using Guid(669d12e1592348d46abeb804bf83955a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f358e5a262f0bcaf0169557eb62654e6') in 0.0150343 seconds
+  path: Assets/Resources/Enemies/Magician_Demon/Magician_1/Run Throwing/0_Magician_Run Throwing_003.png
+  artifactKey: Guid(f891a51751e6a4a4e906fbb08d6030f5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Magician_Demon/Magician_1/Run Throwing/0_Magician_Run Throwing_003.png using Guid(f891a51751e6a4a4e906fbb08d6030f5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '548a5bf9c11c11ee675ec8a89e28f0ce') in 0.0242445 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000016 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_2/Idle/0_Magician_Idle Blinking_009.png
-  artifactKey: Guid(bb46232eefae8804a9815a86fe0bdd9d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_2/Idle/0_Magician_Idle Blinking_009.png using Guid(bb46232eefae8804a9815a86fe0bdd9d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e121b7988a57b04a99b740b80ce47f56') in 0.0149909 seconds
+  path: Assets/Resources/Enemies/Magician_Demon/Magician_1/Running/0_Magician_Running_008.png
+  artifactKey: Guid(87fb3aa56ea4e464f8c8cb4fb04bca54) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Magician_Demon/Magician_1/Running/0_Magician_Running_008.png using Guid(87fb3aa56ea4e464f8c8cb4fb04bca54) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2a87504c38707147f514bc9a56c689bc') in 0.0222724 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Resources/Enemies/Succubus/Death/0_Banshee_Dying_005.png
+  artifactKey: Guid(cbaaa77ffaa26c24795cea793a0302fa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Succubus/Death/0_Banshee_Dying_005.png using Guid(cbaaa77ffaa26c24795cea793a0302fa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ac57b472514f74ef02c52c4c510f05b1') in 0.0226044 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_3/Death/0_Demons_of_Darkness_Dying_002.png
+  artifactKey: Guid(48bf8401d2a21514c83b48764867c7ef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_3/Death/0_Demons_of_Darkness_Dying_002.png using Guid(48bf8401d2a21514c83b48764867c7ef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c05b1c3c9e387e0789921b6795c674ee') in 0.0222914 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Resources/Enemies/Hell_Knight/Idle/0_Hell_Knight_Idle Blinking_016.png
+  artifactKey: Guid(46303fa811081ce408346945c07c5771) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Hell_Knight/Idle/0_Hell_Knight_Idle Blinking_016.png using Guid(46303fa811081ce408346945c07c5771) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5fd2152c3b60d2c214cbdad8cc8d0ac7') in 0.0233189 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Resources/Enemies/Magician_Demon/Magician_3/Idle/0_Magician_Idle Blinking_016.png
+  artifactKey: Guid(c8a99b05f5946084daad7fbfe6d474a3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Magician_Demon/Magician_3/Idle/0_Magician_Idle Blinking_016.png using Guid(c8a99b05f5946084daad7fbfe6d474a3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b325956006804cc85a01e1f0aa4f92b4') in 0.0229327 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_3/Throwing in The Air/0_Demons_of_Darkness_Throwing in The Air_011.png
+  artifactKey: Guid(07d5dc00b16562346852b79fa9657e48) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_3/Throwing in The Air/0_Demons_of_Darkness_Throwing in The Air_011.png using Guid(07d5dc00b16562346852b79fa9657e48) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '356f690288c695f1039796aac4ad8474') in 0.0233629 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Resources/Enemies/Magician_Demon/Magician_1/Death/0_Magician_Dying_012.png
+  artifactKey: Guid(4ea61f7c33eb7134a8690e25745763fe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Magician_Demon/Magician_1/Death/0_Magician_Dying_012.png using Guid(4ea61f7c33eb7134a8690e25745763fe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cfb140c7e8b4a1158fafe83bd7c93b40') in 0.0248071 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Resources/Enemies/Demon Archer/Archer_3/Run Shooting/0_Archer_Run Shooting_011.png
+  artifactKey: Guid(a9f8978277f82e3408c714c431918f9d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Demon Archer/Archer_3/Run Shooting/0_Archer_Run Shooting_011.png using Guid(a9f8978277f82e3408c714c431918f9d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e0a55c3669d6f560380ea40d2242977b') in 0.0215102 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Resources/Enemies/Demon Archer/Archer_2/Death/0_Archer_Dying_006.png
+  artifactKey: Guid(29d7d45af05e5a94fa7760afa9a010c6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Demon Archer/Archer_2/Death/0_Archer_Dying_006.png using Guid(29d7d45af05e5a94fa7760afa9a010c6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'aef57de0b0c62e70ae8ea978843cdd21') in 0.0226004 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Resources/Enemies/Magician_Demon/Magician_2/Death/0_Magician_Dying_007.png
+  artifactKey: Guid(49c68f4f5b865534fbc9a3ca486b4d60) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Magician_Demon/Magician_2/Death/0_Magician_Dying_007.png using Guid(49c68f4f5b865534fbc9a3ca486b4d60) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9cf178cae4166800507394e3fd272f54') in 0.0216578 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Slashing/0_Demons_of_Darkness_Slashing_008.png
+  artifactKey: Guid(7aa76aa55a9e3af4da9e667d5c2d4b5c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Slashing/0_Demons_of_Darkness_Slashing_008.png using Guid(7aa76aa55a9e3af4da9e667d5c2d4b5c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'db0823c4755c5a3764346a71cb2a0e68') in 0.0215551 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Resources/Enemies/Succubus/Idle/0_Banshee_Idle Blinking_010.png
+  artifactKey: Guid(21a3e686375777545b92710a9787a3f1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Succubus/Idle/0_Banshee_Idle Blinking_010.png using Guid(21a3e686375777545b92710a9787a3f1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0358d3291c025891424952750fdf4a41') in 0.0222173 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Resources/Enemies/Succubus/Idle/0_Banshee_Idle Blinking_013.png
+  artifactKey: Guid(d1809ca9c0a20a04290dc805ad9f8ffb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Succubus/Idle/0_Banshee_Idle Blinking_013.png using Guid(d1809ca9c0a20a04290dc805ad9f8ffb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '485fe8c071c9ad6ec353025a2d5b4155') in 0.021366 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Resources/Enemies/Devil/Kicking/0_Zombie_Kicking_006.png
+  artifactKey: Guid(799f4fa5720769d42b67d819559787a9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Devil/Kicking/0_Zombie_Kicking_006.png using Guid(799f4fa5720769d42b67d819559787a9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '142287b24e5cbd5c0cbd806c598ef175') in 0.0325512 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Resources/Enemies/Demon Archer/Archer_1/Falling Down/0_Archer_Falling Down_004.png
+  artifactKey: Guid(0e512c7f844a8eb4fa5a232920544764) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Demon Archer/Archer_1/Falling Down/0_Archer_Falling Down_004.png using Guid(0e512c7f844a8eb4fa5a232920544764) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '88a25a417cb48cfff4da4da01234eb01') in 0.0242127 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000010 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_3/Idle/0_Demons_of_Darkness_Idle Blinking_007.png
-  artifactKey: Guid(9daecee16b6839949be80b8ddec03d20) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_3/Idle/0_Demons_of_Darkness_Idle Blinking_007.png using Guid(9daecee16b6839949be80b8ddec03d20) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3b827ae831e91d0f4544e866dcd61fb6') in 0.0151303 seconds
+  path: Assets/Resources/Enemies/Hell_Knight/Kicking/0_Hell_Knight_Kicking_008.png
+  artifactKey: Guid(efbc0078da5eeba45b42ac63ccd1cef2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Hell_Knight/Kicking/0_Hell_Knight_Kicking_008.png using Guid(efbc0078da5eeba45b42ac63ccd1cef2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e49e56b1e7cbb728bec6c757797fda29') in 0.0241568 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000010 seconds.
-  path: Assets/Resources/Enemies/Magician_Demon/Magician_1/Kicking/0_Magician_Kicking_010.png
-  artifactKey: Guid(df57a347bd405024cbbee607fbda58f8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Magician_Demon/Magician_1/Kicking/0_Magician_Kicking_010.png using Guid(df57a347bd405024cbbee607fbda58f8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'eab80c3cf80998e867a3015ece9bbe5e') in 0.0155944 seconds
+  Time since last request: 0.000015 seconds.
+  path: Assets/Resources/Enemies/Hell_Knight/Death/0_Hell_Knight_Dying_014.png
+  artifactKey: Guid(084ec341192fd7848bb4b95ca287cdc7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Hell_Knight/Death/0_Hell_Knight_Dying_014.png using Guid(084ec341192fd7848bb4b95ca287cdc7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '72c350c8d751ef57be2ba797c2543ad6') in 0.0249851 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Slashing/0_Demons_of_Darkness_Slashing_000.png
-  artifactKey: Guid(cd59bfced8d8b944f83f06d10045fa9a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Slashing/0_Demons_of_Darkness_Slashing_000.png using Guid(cd59bfced8d8b944f83f06d10045fa9a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e49e3741ca2ac29f29d3c7f5de8f9f30') in 0.0125603 seconds
+  Time since last request: 0.000019 seconds.
+  path: Assets/Resources/Enemies/Magician_Demon/Magician_2/Hurt/0_Magician_Hurt_005.png
+  artifactKey: Guid(66139ef6379d7f249bbf5aabbe588a11) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Magician_Demon/Magician_2/Hurt/0_Magician_Hurt_005.png using Guid(66139ef6379d7f249bbf5aabbe588a11) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3f18d129a47ae03de4df4ab385fdbc43') in 0.0225311 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Resources/Enemies/Magician_Demon/Magician_2/Throwing/0_Magician_Throwing_002.png
+  artifactKey: Guid(88945aafa06141b4baafc81d53adb875) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Magician_Demon/Magician_2/Throwing/0_Magician_Throwing_002.png using Guid(88945aafa06141b4baafc81d53adb875) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '429abef3e297b91c0386672ae24a8785') in 0.0240339 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Resources/Enemies/Devil/Death/0_Zombie_Dying_013.png
+  artifactKey: Guid(7dcabb014c742634aae7f720327feb50) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Devil/Death/0_Zombie_Dying_013.png using Guid(7dcabb014c742634aae7f720327feb50) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '195053b5119abb8ba9f09ed02546837e') in 0.0220552 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Resources/Enemies/Devil/Throwing in The Air/0_Zombie_Throwing in The Air_010.png
+  artifactKey: Guid(1bffa9319db48694a9e182764f8991bc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Devil/Throwing in The Air/0_Zombie_Throwing in The Air_010.png using Guid(1bffa9319db48694a9e182764f8991bc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1584d95f84beddf2b3aa6e39b76aec3f') in 0.0411484 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Resources/Enemies/Hell_Knight/Death/0_Hell_Knight_Dying_012.png
+  artifactKey: Guid(0a5f3187e077aa949ab55b4dbca524be) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Hell_Knight/Death/0_Hell_Knight_Dying_012.png using Guid(0a5f3187e077aa949ab55b4dbca524be) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '08f8ea88a90cc7b64be6d7ffbca19313') in 0.0230598 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_3/Running/0_Demons_of_Darkness_Running_000.png
+  artifactKey: Guid(dc982c85eb5b7fc42a2488afac2d7751) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_3/Running/0_Demons_of_Darkness_Running_000.png using Guid(dc982c85eb5b7fc42a2488afac2d7751) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'baa20c470cd9a37a6cf8d6ebea989b5f') in 0.0233681 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Resources/Enemies/Hell_Knight/Jump Start/0_Hell_Knight_Jump Start_004.png
+  artifactKey: Guid(4d18eca7744024645a7a5abd0dabc4bd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Hell_Knight/Jump Start/0_Hell_Knight_Jump Start_004.png using Guid(4d18eca7744024645a7a5abd0dabc4bd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e1388cb89ac0e492a8841ae5f7ba66ba') in 0.0204369 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Hurt/0_Demons_of_Darkness_Hurt_009.png
+  artifactKey: Guid(77662fe4fdebf004a98b8649be8a7ce8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_2/Hurt/0_Demons_of_Darkness_Hurt_009.png using Guid(77662fe4fdebf004a98b8649be8a7ce8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '20149246c2e948d1edb910dc014c0dcf') in 0.0255458 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_3/Jump Loop/0_Demons_of_Darkness_Jump Loop_003.png
+  artifactKey: Guid(fa20cce41dbc6944a831137c71a944f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Demons_of_Darkness/Demons_of_Darkness_3/Jump Loop/0_Demons_of_Darkness_Jump Loop_003.png using Guid(fa20cce41dbc6944a831137c71a944f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '200508e7ce2ec5855d1c81e69253ace2') in 0.0228979 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Resources/Enemies/Succubus/Idle/0_Banshee_Idle Blinking_015.png
+  artifactKey: Guid(67461f048d6217145b6c8ff421c81ba9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Succubus/Idle/0_Banshee_Idle Blinking_015.png using Guid(67461f048d6217145b6c8ff421c81ba9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6d8490028ef9f16e8f2aaf7168241c29') in 0.0239945 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Resources/Enemies/Succubus/Run Slashing/0_Banshee_Run Slashing_001.png
+  artifactKey: Guid(3f7c69128df766546bb46ed02ae5661c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Succubus/Run Slashing/0_Banshee_Run Slashing_001.png using Guid(3f7c69128df766546bb46ed02ae5661c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e5dae3ad06e55382677719a11c89380d') in 0.0243072 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Resources/Enemies/Magician_Demon/Magician_1/Idle/0_Magician_Idle Blinking_005.png
+  artifactKey: Guid(4640763e958783f4492d1dc6ffc923e6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/Enemies/Magician_Demon/Magician_1/Idle/0_Magician_Idle Blinking_005.png using Guid(4640763e958783f4492d1dc6ffc923e6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a22764348d0b6a3e4d988f5c60afb44c') in 0.0224664 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.12 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 17 unused Assets / (1.7 MB). Loaded Objects now: 8171.
+Memory consumption went from 158.6 MB to 156.8 MB.
+Total: 8.049000 ms (FindLiveObjects: 0.457800 ms CreateObjectMapping: 0.176600 ms MarkObjects: 7.087800 ms  DeleteObjects: 0.325600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.635 seconds
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 0.63 ms, found 4 plugins.
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.752 seconds
+Domain Reload Profiling: 1387ms
+	BeginReloadAssembly (164ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (8ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (44ms)
+	RebuildCommonClasses (27ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (18ms)
+	LoadAllAssembliesAndSetupDomain (415ms)
+		LoadAssemblies (320ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (164ms)
+			TypeCache.Refresh (7ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (144ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (752ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (621ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (19ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (207ms)
+			ProcessInitializeOnLoadAttributes (328ms)
+			ProcessInitializeOnLoadMethodAttributes (60ms)
+			AfterProcessingInitializeOnLoad (2ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
+Refreshing native plugins compatible for Editor in 1.21 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7315 unused Assets / (4.2 MB). Loaded Objects now: 8175.
+Memory consumption went from 166.9 MB to 162.7 MB.
+Total: 6.951500 ms (FindLiveObjects: 0.481800 ms CreateObjectMapping: 0.289700 ms MarkObjects: 4.549100 ms  DeleteObjects: 1.629800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
