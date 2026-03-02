@@ -101,5 +101,10 @@ public class PlayerController : MonoBehaviour
         animator.SetBool("isFllaingDown", isFallingDown);
         animator.SetBool("isRunning", isRunning);
     }
+
+    private void Demo()
+    {
+        
+    }
     
 }
