@@ -73,7 +73,6 @@ public class PlayerHealth : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.Y))
         {
-            TakeDame(10);
             if (currentHealthHP > 0)
             {
                 anim.SetTrigger("isHurt");
