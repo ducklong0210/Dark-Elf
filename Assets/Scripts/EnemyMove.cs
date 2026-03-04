@@ -81,7 +81,7 @@ public class EnemyMove : MonoBehaviour
     {
         if (playerHealth != null)
         {
-            playerHealth.TakeDame(10);
+            playerHealth.AttackPlayer(10);
         }
 
         animator.SetTrigger("isAttacking");

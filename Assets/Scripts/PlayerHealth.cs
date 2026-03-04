@@ -47,7 +47,7 @@ public class PlayerHealth : MonoBehaviour
         playerStats.UpdateBarHP(currentHealthMP, maxHealthMP);
     }
 
-    public void TakeDame(int damage)
+    public void AttackPlayer(int damage)
     {
         currentHealthHP -= damage;
         if (currentHealthHP <= 0)
