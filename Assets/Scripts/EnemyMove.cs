@@ -6,7 +6,7 @@ public class EnemyMove : MonoBehaviour
     [SerializeField] private float speed = 2f; // tốc độ di chuyển của quái
     [SerializeField] private float distance = 5f; // khoảng cách của quái di chuyển
     [SerializeField] private float attackCooldown = 1.5f; // Thời gian chờ giữa 2 lần tấn công
-    private float nextAttackTime = 0f;
+    private float nextAttackTime;
     private Vector3 startPos; // vị trí ban đầu
     private bool movingRight = true; // kiểm tra quái đang di chuyển qua bên phải hay trái
     private float moveAttackPlayer = 2f;
@@ -87,27 +87,25 @@ public class EnemyMove : MonoBehaviour
         animator.SetTrigger("isAttacking");
     }
 
+    // hàm này cho quái quay mặt sang trái hoặc phải
     void Flip()
     {
         Vector3 theScale = transform.localScale;
         theScale.x *= -1;
         transform.localScale = theScale;
     }
-    
+    // hàm này cho quái xác định player bên nào và quay mặt sang
     private void LookAtPlayer()
     {
-        // So sánh trục X của Player và Quái để biết Player đang ở bên nào
-        // Nếu Player ở bên phải quái VÀ quái đang quay mặt sang trái (!movingRight)
         if (player.position.x > transform.position.x && !movingRight)
         {
             movingRight = true;
-            Flip(); // Quay mặt sang phải
+            Flip(); 
         }
-        // Nếu Player ở bên trái quái VÀ quái đang quay mặt sang phải (movingRight)
         else if (player.position.x < transform.position.x && movingRight)
         {
             movingRight = false;
-            Flip(); // Quay mặt sang trái
+            Flip();
         }
     }
 }
