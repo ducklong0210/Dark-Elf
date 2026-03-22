@@ -5,27 +5,50 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="5b41b6d3-b63f-4b13-9316-6ab335583a42" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Core/Component.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Generics.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Player/Coin.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerFiniteStateMachine.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerStats.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.Dark-Elf/.idea/shelf/Uncommitted_changes_before_Checkout_at_3_2_2026_4_32_PM_[Changes]/shelved.patch" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.Dark-Elf/.idea/shelf/Uncommitted_changes_before_Checkout_at_3_2_2026_4_32_PM__Changes_.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Dark-Elf/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Dark-Elf/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/Attack.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/Attack.anim" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/FallingDown.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/FallingDown.anim" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/Hurt.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/Hurt.anim" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/Idle.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/Idle.anim" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/JumpStart.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/JumpStart.anim" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/Kicking.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/Kicking.anim" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/Player.controller" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/Player.controller" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/Run.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/Run.anim" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/RunAttack.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/RunAttack.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Attack.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Attack.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Attack.anim.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Attack.anim.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Death.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Death.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Death.anim.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Death.anim.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Hurt.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Hurt.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Hurt.anim.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Hurt.anim.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Idle.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Idle.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Idle.anim.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Idle.anim.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Run.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Run.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Run.anim.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Run.anim.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Attack.anim" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Attack.anim.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Death.anim" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Death.anim.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Hurt.anim" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Hurt.anim.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Idle.anim" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Idle.anim.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Run.anim" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Run.anim.meta" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Succubus.controller" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Succubus.controller" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Succubus.controller.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Succubus.controller.meta" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scenes/MapMain.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/MapMain.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/EnemyMove.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/EnemyMove.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/EnemyMove.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemyMove.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/EnemyMove.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemyMove.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/GameManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Manager/GameManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/GameManager.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Manager/GameManager.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/PlayerCollision.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Player/Coin/PlayerCollision.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/PlayerCollision.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Player/Coin/PlayerCollision.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/PlayerController.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/PlayerController.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/PlayerHealth.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerStats/PlayerHealth.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/PlayerHealth.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerStats/PlayerHealth.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/PlayerStats.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerStats/PlayerStats.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/PlayerStats.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerStats/PlayerStats.cs.meta" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/CurrentMaximizeLayout.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/CurrentMaximizeLayout.dwlt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -58,8 +81,24 @@
   }
 }</component>
   <component name="HighlightingSettingsPerFile">
-    <setting file="file://$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Attack.anim" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Assets/Scripts/PlayerController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/InputSystem_Actions.inputactions" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Core/Component/CoreComponent.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Core/Component/Movement.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Core/IState.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Core/StateMachine.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Enemies/EnemyMove.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Succubus/Succubus_PlayerDetectedState.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Manager/GameManager.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Player/Coin/PlayerCollision.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Player/PlayerStats/PlayerHealth.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Player/PlayerStats/PlayerStats.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Player/SubStates/PlayerAttackState.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Player/SubStates/PlayerDeathState.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Player/SubStates/PlayerHurtState.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Player/SubStates/PlayerIdleState.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Player/SubStates/PlayerJumpState.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Player/SubStates/PlayerKickState.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Player/SubStates/PlayerRunState.cs" root0="FORCE_HIGHLIGHTING" />
   </component>
   <component name="McpProjectServerCommands">
     <commands />
@@ -153,7 +192,17 @@
       <workItem from="1772443918130" duration="3538000" />
       <workItem from="1772508073144" duration="3067000" />
       <workItem from="1772594089062" duration="8451000" />
-      <workItem from="1772692511134" duration="1093000" />
+      <workItem from="1772692511134" duration="10116000" />
+      <workItem from="1772978731885" duration="396000" />
+      <workItem from="1773030845118" duration="2627000" />
+      <workItem from="1773124720921" duration="23000" />
+      <workItem from="1773148717608" duration="9160000" />
+      <workItem from="1773458768189" duration="3699000" />
+      <workItem from="1773571437181" duration="599000" />
+      <workItem from="1773800052687" duration="20915000" />
+      <workItem from="1773987196378" duration="21975000" />
+      <workItem from="1774057380849" duration="12613000" />
+      <workItem from="1774163324738" duration="2921000" />
     </task>
     <task id="LOCAL-00001" summary="Commit thử">
       <option name="closed" value="true" />

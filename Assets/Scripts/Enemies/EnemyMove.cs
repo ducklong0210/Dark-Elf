@@ -21,12 +21,18 @@ public class EnemyMove : MonoBehaviour
     {
         startPos = transform.position;
         animator = GetComponent<Animator>();
-        player = GameObject.FindGameObjectWithTag("Player").transform;
-        playerHealth = player.GetComponent<PlayerHealth>();
+        GameObject playerObject = GameObject.FindGameObjectWithTag("Player");
+        if (playerObject != null)
+        {
+            player = playerObject.transform;
+            playerHealth = playerObject.GetComponent<PlayerHealth>();
+        }
     }
 
     private void Update()
     {
+        if (player == null || !player.gameObject.activeInHierarchy) return;
+        
         float playerDistance = Vector3.Distance(player.position, transform.position);
         if (playerDistance < moveAttackPlayer)
         {
