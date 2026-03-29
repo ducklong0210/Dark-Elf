@@ -1,0 +1,51 @@
+using System;
+using UnityEngine;
+
+public class PlayerJumpState : PlayerState
+{
+    public PlayerJumpState(Player player) : base(player)
+    {
+    }
+
+    public override void Enter()
+    {
+        base.Enter();
+        anim.SetBool("isJumping", true);
+        core.Movement.SetVelocityY(player.jumpForce);
+        JumpPressed = false;
+        JumpReleased = false;
+    }
+
+    public override void Update()
+    {
+        base.Update();
+        int xInput = Mathf.RoundToInt(player.moveInput.x);
+        core.Movement.CheckIfShouldFlip(xInput);
+
+        if (core.CollisionSenses.Ground && core.Movement.CurrentVelocity.y < 0.1f)
+        {
+            stateMachine.ChangeState(player.idleState);
+        }
+    }
+
+    public override void FixedUpdate()
+    {
+        base.FixedUpdate();
+        player.ApplyVariableGravity();
+
+        if (JumpReleased && core.Movement.CurrentVelocity.y > 0.1f)
+        {
+            core.Movement.SetVelocityY(core.Movement.CurrentVelocity.y * player.jumpCutMultiplier);
+            JumpReleased = false;
+        }
+
+        float speed = Mathf.Abs(player.moveInput.x) * player.runSpeed;
+        core.Movement.SetVelocityX(speed * core.Movement.FacingDirection);
+    }
+
+    public override void Exit()
+    {
+        base.Exit();
+        anim.SetBool("isJumping", false);
+    }
+}
