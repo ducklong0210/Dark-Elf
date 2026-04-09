@@ -20,15 +20,15 @@ public class PlayerRunState : PlayerState
         core.Movement.CheckIfShouldFlip(xInput);
         if (AttackPressed)
         {
+            AttackPressed = false; 
             stateMachine.ChangeState(player.attackState);
-            // player.attackPressed = false;
             return;
         }
         
         if (KickPressed)
         {
+            KickPressed = false; 
             stateMachine.ChangeState(player.kickState);
-            // player.kickPressed = false;
             return;
         }
         if (JumpPressed && core.CollisionSenses.Ground)

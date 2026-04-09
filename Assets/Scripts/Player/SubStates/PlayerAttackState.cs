@@ -9,7 +9,7 @@ public class PlayerAttackState : PlayerState
     private bool setVelocity;
     private bool shouldCheckFlip;
 
-    public PlayerAttackState(Player player,Weapon weapon) : base(player)
+    public PlayerAttackState(Player player, Weapon weapon) : base(player)
     {
         this.weapon = weapon;
         // khởi tạo weapon
@@ -21,46 +21,55 @@ public class PlayerAttackState : PlayerState
         base.Enter();
         isAbilityDone = false;
         setVelocity = false;
-        shouldCheckFlip = true; 
+        shouldCheckFlip = true;
         AttackPressed = false;
-        weapon.EnterWeapon(); // Kích hoạt vũ khí
+
+        // Kích hoạt vũ khí
+        weapon.EnterWeapon();
+
+        // Tắt animation chạy (nếu đang bật từ RunState)
         anim.SetBool("isRunning", false);
         // Kiểm tra đầu vào di chuyển 
         if (Mathf.Abs(player.moveInput.x) > 0.1f)
         {
             //di chuyển ->  tấn công dạng chạy tấn công
             isRunningAttack = true;
-            anim.SetBool("isRunningAttack",true); // Gọi animation chạy tấn công trong Animator
+            anim.SetBool("isAttacking", false);
+            anim.SetBool("isRunningAttack", true);
         }
         else
         {
-            //không di chuyển -> tấn công thường
+            // Đứng yên → Normal Attack
             isRunningAttack = false;
-            anim.SetBool("isAttacking",true); // Gọi animation tấn công thường trong Animator
+            anim.SetBool("isRunningAttack", false);
+            anim.SetBool("isAttacking", true);
         }
     }
 
     public override void Update()
     {
         base.Update();
-        
-        // quay mặt
+
+        // Kiểm tra flip hướng trong lúc attack 
         if (shouldCheckFlip)
         {
             int xInput = Mathf.RoundToInt(player.moveInput.x);
             core.Movement.CheckIfShouldFlip(xInput);
         }
-        
+
+        // Chỉ cho phép chuyển state sau khi animation attack kết thúc
         if (isAbilityDone)
         {
             if (AttackPressed)
             {
+                AttackPressed = false;
                 stateMachine.ChangeState(player.attackState);
                 return;
             }
-            
+
             if (KickPressed)
             {
+                KickPressed = false;
                 stateMachine.ChangeState(player.kickState);
                 return;
             }
@@ -79,22 +88,20 @@ public class PlayerAttackState : PlayerState
     public override void FixedUpdate()
     {
         base.FixedUpdate();
-        float facingDirection = player.transform.localScale.x > 0 ? 1 : -1;
         if (setVelocity)
         {
-            // rb.linearVelocity = new Vector2(velocityToSet * facingDirection, rb.linearVelocity.y);
+            // Velocity được set bởi Animation Event (AnimationStartMovementTrigger)
             core.Movement.SetVelocityX(velocityToSet * core.Movement.FacingDirection);
         }
         else if (isRunningAttack)
         {
-            // Giữ cho nhân vật trượt đi một đoạn theo hướng mặt 
-            // float speed = player.runSpeed * player.transform.localScale.x * 0.8f;
-            // rb.linearVelocity = new Vector2(speed, rb.linearVelocity.y);
+            // Running Attack: nhân vật trượt nhẹ về phía trước (80% run speed)
             float speed = player.runSpeed * 0.8f;
             core.Movement.SetVelocityX(speed * core.Movement.FacingDirection);
         }
         else
         {
+            // Normal Attack: đứng yên
             core.Movement.SetVelocityX(0f);
         }
     }
@@ -102,20 +109,32 @@ public class PlayerAttackState : PlayerState
     public override void Exit()
     {
         base.Exit();
-        anim.SetBool("isAttacking",false);
-        anim.SetBool("isRunningAttack",false);
+        // Reset cả 2 animation bool khi thoát
+        anim.SetBool("isAttacking", false);
+        anim.SetBool("isRunningAttack", false);
         weapon.ExitWeapon();
     }
-    
+
+    // Được gọi từ WeaponAnimationToWeapon → Weapon → đây
+    // Đánh dấu animation đã xong → cho phép chuyển state
     public override void AnimationFinishTrigger()
     {
-        base.AnimationFinishTrigger();
+        base.AnimationFinishTrigger(); // isAbilityDone = true
     }
 
+    // Được gọi từ Animation Event qua WeaponAnimationToWeapon
+    // để đẩy nhân vật theo đòn (AnimationStartMovementTrigger)
     public void SetPlayerVelocity(float velocity)
     {
         velocityToSet = velocity;
         setVelocity = true;
+    }
+
+    // Gọi khi AnimationStopMovementTrigger
+    // Reset velocity về 0 (hoặc running speed nếu running attack)
+    public void StopPlayerVelocity()
+    {
+        setVelocity = false;
     }
 
     public void SetFlipCheck(bool value)

@@ -13,6 +13,9 @@ public class LookForPlayerState : EnemyState
     public override void Enter()
     {
         base.Enter();
+        
+        
+        core.Movement.SetVelocityX(0f);
     }
 
     public override void Exit()
@@ -24,7 +27,6 @@ public class LookForPlayerState : EnemyState
     {
         base.Update();
         
-        core.Movement.SetVelocityX(0f); 
     }
 
     public override void FixedUpdate()
