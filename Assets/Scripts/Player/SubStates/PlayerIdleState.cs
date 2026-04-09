@@ -16,19 +16,19 @@ public class PlayerIdleState : PlayerState
     {
         base.Update();
 
-        // if (player.attackPressed)
-        // {
-        //     stateMachine.ChangeState(player.attackState);
-        //     player.attackPressed = false;
-        //     return;
-        // }
-        //
-        // if (player.kickPressed)
-        // {
-        //     stateMachine.ChangeState(player.kickState);
-        //     player.kickPressed = false;
-        //     return;
-        // }
+        if (AttackPressed)
+        {
+            AttackPressed = false;
+            stateMachine.ChangeState(player.attackState);
+            return;
+        }
+
+        if (KickPressed)
+        {
+            KickPressed = false;
+            stateMachine.ChangeState(player.kickState);
+            return;
+        }
 
         if (JumpPressed && core.CollisionSenses.Ground)
         {

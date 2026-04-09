@@ -3,27 +3,46 @@ public class WeaponAnimationToWeapon : MonoBehaviour
 {
     private Weapon weapon;
 
-    private void Start()
+    private void Awake()
     {
         weapon = GetComponentInChildren<Weapon>(true);
         if (weapon == null)
         {
-            Debug.LogError("WeaponAnimationToWeapon: Không tìm thấy Weapon trên parent GameObject!");
+            Debug.LogError("WeaponAnimationToWeapon: Không tìm thấy Weapon trên GameObject này hoặc children!");
         }
     }
 
     // gắn vào frame CHÉM CHẠM gây dame
-    public void AnimationActionTrigger() { weapon.AnimationActionTrigger(); }
+    public void AnimationActionTrigger()
+    {
+        if (weapon != null) weapon.AnimationActionTrigger();
+    }
 
     //gắn vào frame CUỐI CLIP báo AttackState animation đã xong
-    public void AnimationFinishTrigger() { weapon.AnimationFinishTrigger(); }
+    public void AnimationFinishTrigger()
+    {
+        if (weapon != null) weapon.AnimationFinishTrigger();
+    }
+
     //  bắt đầu di chuyển theo đòn đánh
-    
-    public void AnimationStartMovementTrigger() { weapon.AnimationStartMovementTrigger(); }
+    public void AnimationStartMovementTrigger()
+    {
+        if (weapon != null) weapon.AnimationStartMovementTrigger();
+    }
     
     //  dừng di chuyển
-    public void AnimationStopMovementTrigger() { weapon.AnimationStopMovementTrigger(); }
+    public void AnimationStopMovementTrigger()
+    {
+        if (weapon != null) weapon.AnimationStopMovementTrigger();
+    }
     
-    public void AnimationTurnOffFlipTrigger() { weapon.AnimationTurnOffFlipTrigger(); }
-    public void AnimationTurnOnFlipTigger() { weapon.AnimationTurnOnFlipTigger(); }
+    public void AnimationTurnOffFlipTrigger()
+    {
+        if (weapon != null) weapon.AnimationTurnOffFlipTrigger();
+    }
+
+    public void AnimationTurnOnFlipTigger()
+    {
+        if (weapon != null) weapon.AnimationTurnOnFlipTigger();
+    }
 }

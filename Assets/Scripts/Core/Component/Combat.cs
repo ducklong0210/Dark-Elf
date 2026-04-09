@@ -31,7 +31,7 @@ public class Combat : CoreComponent,IDamageable ,IKnockbackable
     
     private void CheckKnokback()
     {
-        if(isKnokbackActive && core.Movement.CurrentVelocity.y <= 0.01f && core.CollisionSenses)
+        if(isKnokbackActive && core.Movement.CurrentVelocity.y <= 0.01f && core.CollisionSenses.Ground)
         {
             isKnokbackActive = false;
             core.Movement.CanSetVelocity = true;

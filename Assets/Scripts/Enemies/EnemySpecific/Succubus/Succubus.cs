@@ -41,6 +41,5 @@ public class Succubus : Enemy
     {
         base.OnDrawGizmos();
     
-        // Gizmos.DrawWireSphere(meleeAttackPosition.position, meleeAttackStateData.attackRadius);
     }
 }

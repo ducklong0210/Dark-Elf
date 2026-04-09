@@ -8,25 +8,29 @@ public class PlayerKickState : PlayerState
 
     public override void Enter()
     {
+        base.Enter();
         KickPressed = false;
+        isAbilityDone = false;
         if (player != null)
         {
-            // KickPressed = true;
             anim.SetTrigger("isKicking");
         }
-        base.Enter();
     }
 
     public override void Update()
     {
         base.Update();
+
+        if (!isAbilityDone) return;
         if (KickPressed)
         {
+            KickPressed = false;
             stateMachine.ChangeState(player.kickState);
             return;
         }
         if (AttackPressed)
         {
+            AttackPressed = false;
             stateMachine.ChangeState(player.attackState);
             return;
         }
@@ -44,10 +48,16 @@ public class PlayerKickState : PlayerState
     public override void FixedUpdate()
     {
         base.FixedUpdate();
+        core.Movement.SetVelocityX(0f); 
     }
 
     public override void Exit()
     {
         base.Exit();
+    }
+
+    public override void AnimationFinishTrigger()
+    {
+        base.AnimationFinishTrigger();
     }
 }

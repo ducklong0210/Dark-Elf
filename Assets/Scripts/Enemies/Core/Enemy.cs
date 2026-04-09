@@ -5,15 +5,13 @@ using UnityEngine;
 public class Enemy : MonoBehaviour, IDamageable
 {
     [Header("State Machine")] 
-    public EnemyStateMachine enemyStateMachine;
-    public AnimationToStateMachine animationToStateMachine;
+    public EnemyStateMachine enemyStateMachine { get; private set; }
+    public AnimationToStateMachine animationToStateMachine { get; private set; }
     [Header("Core")] 
-    public Core core;
+    public Core core { get; private set; }
     public D_Enemy enemyData;
-    public Player player;
     [Header("Components")] 
-    public CapsuleCollider2D playerCollider;
-    public Animator anim;
+    public Animator anim { get; private set; }
     public IdleState enemyIdleState;
     public MoveState enemyMoveState;
     public Vector3 startPos; // vị trí ban đầu
@@ -37,7 +35,6 @@ public class Enemy : MonoBehaviour, IDamageable
         animationToStateMachine = GetComponent<AnimationToStateMachine>();
         core = GetComponentInChildren<Core>();
         enemyStateMachine = new EnemyStateMachine();
-        // player = GameObject.FindGameObjectsWithTag("Player")[0].GetComponent<Player>();
         
     }
     protected virtual void Start()
@@ -68,7 +65,7 @@ public class Enemy : MonoBehaviour, IDamageable
         }
     }
 
-    // ✅ Implement IDamageable.Die() — trigger animation chết và xoá Enemy sau 1 giây
+    //  Implement IDamageable.Die() — trigger animation chết và xoá Enemy sau 1 giây
     public void Die()
     {
         anim.SetTrigger("isDeath");
