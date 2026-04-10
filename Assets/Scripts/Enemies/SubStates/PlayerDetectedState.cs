@@ -9,6 +9,7 @@ public class PlayerDetectedState : EnemyState
     protected bool performLongRangeAction; // tấn công tầm xa
     protected bool performCloseRangeAction; // tấn công cận chiến
     protected bool isDetectingLedge;
+    
     public PlayerDetectedState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName, D_PlayerDetectedState stateData) : base(
         enemy, enemyStateMachine, animBoolName)
     {
@@ -19,7 +20,7 @@ public class PlayerDetectedState : EnemyState
     {
         base.Enter();
         
-        performCloseRangeAction = false;
+        performLongRangeAction = false;
         core.Movement.SetVelocityX(0f);
     }
     
@@ -31,6 +32,13 @@ public class PlayerDetectedState : EnemyState
     public override void Update()
     {
         base.Update();
+        
+        isPlayerInMinAgroRange = enemy.CheckPlayerInMinAgroRange();
+        isPlayerInMaxAgroRange = enemy.CheckPlayerInMaxAgroRange();
+        performCloseRangeAction = enemy.CheckPlayerInCloseRangeAction();
+        isDetectingLedge = core.CollisionSenses.LedgeVertical;
+        
+        
         core.Movement.SetVelocityX(0f);
         if (Time.time >= startTime + stateData.longRangeActionTime)
         {
@@ -41,10 +49,7 @@ public class PlayerDetectedState : EnemyState
     public override void FixedUpdate()
     {
         base.FixedUpdate();
-        isPlayerInMinAgroRange = enemy.CheckPlayerInMinAgroRange();
-        isPlayerInMaxAgroRange = enemy.CheckPlayerInMaxAgroRange();
-        performCloseRangeAction = enemy.CheckPlayerInCloseRangeAction();
-        // isDetectingLedge = core.
+        
     }
     
 }
