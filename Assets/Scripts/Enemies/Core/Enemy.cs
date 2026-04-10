@@ -36,10 +36,15 @@ public class Enemy : MonoBehaviour, IDamageable
         core = GetComponentInChildren<Core>();
         enemyStateMachine = new EnemyStateMachine();
         
+        
+        
     }
     protected virtual void Start()
     {
         currentHealth = enemyData.maxHealth;
+        
+        if (enemyIdleState != null)
+            enemyStateMachine.Initialize(enemyIdleState);
     }
     protected virtual void Update()
     {
@@ -53,7 +58,6 @@ public class Enemy : MonoBehaviour, IDamageable
         enemyStateMachine.CurrentState.FixedUpdate();
     }
     
-    // ✅ Được gọi từ AggressiveWeapon (weapon của Player) thông qua interface IDamageable
     // Trừ máu → trigger animation hurt → nếu hết máu thì gọi Die()
     public void Damage(float damageAmount)
     {

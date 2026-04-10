@@ -40,12 +40,6 @@ public class Player : MonoBehaviour
     public bool kickPressed;
 
     [Header("Attack")] public bool isAttacking;
-
-    // [Header("GroundCheck")] public Transform groundCheck;
-    // public float groundCheckRadius; // Bán kính vùng kiểm tra
-    // public LayerMask groundLayer; // Layer của mặt đất
-    // public bool isGrounded; // kiểm tra có đứng trên mặt đất hay không
-
     [Header("Gravity")]
     // Trọng lực thay đổi để tạo cảm giác nhảy mượt thay vì chỉnh trong inspector
     public float normalGravity;
@@ -61,7 +55,6 @@ public class Player : MonoBehaviour
         playerCollider = GetComponent<CapsuleCollider2D>();
         playerInput = GetComponent<PlayerInput>();
         MovementCollider = GetComponent<BoxCollider2D>();
-        
         core = GetComponentInChildren<Core>();
         stateMachine = new PlayerStateMachine();
 
@@ -76,13 +69,12 @@ public class Player : MonoBehaviour
     }
 
     // Thiết lập trạng thái ban đầu cho player
-    void Start()
+    private void Start()
     {
-       
         stateMachine.Initialize(idleState);
     }
 
-    void Update()
+    private void Update()
     {
         core.LogicUpdate();
         stateMachine.CurrentState.Update();
@@ -142,11 +134,6 @@ public class Player : MonoBehaviour
             rb.gravityScale = normalGravity;
         }
     }
-
-    // void CheckGrounded()
-    // {
-    //     isGrounded = Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, groundLayer);
-    // }
 
     // Hàm này setup cái player input ở inspector
     public void OnMove(InputValue inputValue)
@@ -213,11 +200,4 @@ public class Player : MonoBehaviour
         kickPressed = true;
     }
 
-
-    // Vẽ vòng tròn xung quanh groundCheck để check nhân vật chạm đất
-    // private void OnDrawGizmosSelected()
-    // {
-    //     Gizmos.color = Color.red;
-    //     Gizmos.DrawWireSphere(groundCheck.position, groundCheckRadius);
-    // }
 }

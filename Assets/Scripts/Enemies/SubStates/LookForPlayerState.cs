@@ -13,8 +13,8 @@ public class LookForPlayerState : EnemyState
     public override void Enter()
     {
         base.Enter();
-        
-        
+
+        isPlayerInMinAgroRange = enemy.CheckPlayerInMinAgroRange();
         core.Movement.SetVelocityX(0f);
     }
 
