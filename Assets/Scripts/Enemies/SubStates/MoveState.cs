@@ -22,6 +22,12 @@ public class MoveState : EnemyState
     public override void Update()
     {
         base.Update();
+
+        if (enemy.CheckPlayerInMinAgroRange())
+        {
+            enemyStateMachine.ChangeState(enemy.enem);
+        }
+        
         core.Movement.SetVelocityX(stateData.movementSpeed * core.Movement.FacingDirection);
         if (core.Movement.FacingDirection == 1 && enemy.transform.position.x >= enemy.startPos.x + stateData.moveDistance)
         {
