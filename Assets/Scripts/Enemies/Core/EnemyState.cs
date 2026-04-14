@@ -8,11 +8,12 @@ public class EnemyState : IState
     protected string animBoolName;
     
     public float startTime { get; protected set; }
+    
     protected EnemyState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName) {
         this.enemy = enemy;
         this.enemyStateMachine = enemyStateMachine;
         this.animBoolName = animBoolName;
-        this.core = enemy.core;
+        this.core = enemy.Core;
     }
 
     public virtual void Enter()

@@ -17,6 +17,11 @@ public class Succubus_MoveState : MoveState
     public override void Update()
     {
         base.Update();
+
+        if (enemy.CheckPlayerInMinAgroRange())
+        {
+            enemyStateMachine.ChangeState(succubus.playerDetectedState);
+        }
     }
 
     public override void FixedUpdate()

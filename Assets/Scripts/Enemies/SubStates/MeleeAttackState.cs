@@ -1,0 +1,63 @@
+using UnityEngine;
+
+public class MeleeAttackState : AttackState
+{
+
+    protected D_MeleeAttackState stateData;
+
+    public MeleeAttackState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName,
+        Transform attackPosition, D_MeleeAttackState stateData) : base(enemy, enemyStateMachine, animBoolName,
+        attackPosition)
+    {
+        this.stateData = stateData;    
+    }
+
+    public override void Enter()
+    {
+        base.Enter();
+    }
+
+    public override void Exit()
+    {
+        base.Exit();
+    }
+    
+    public override void Update()
+    {
+        base.Update();
+        
+    }
+
+    public override void FinishAttack()
+    {
+        base.FinishAttack();
+    }
+
+    public override void FixedUpdate()
+    {
+        base.FixedUpdate();
+    }
+
+    public override void TriggerAttack()
+    {
+        base.TriggerAttack();
+
+        Collider2D[] detecedObjects = Physics2D.OverlapCircleAll(attackPosition.position,stateData.attackRadius, stateData.whatIsPlayer );
+
+        foreach (Collider2D obj in detecedObjects)
+        {
+            IDamageable damage = obj.GetComponent<IDamageable>();
+            if (damage != null)
+            {
+                damage.Damage(stateData.attackDame);
+            }
+            IKnockbackable knockback = obj.GetComponent<IKnockbackable>();
+
+            if (knockback != null)
+            {
+                knockback.Knockback(stateData.knocknackAngle,stateData.knockbackStrength,core.Movement.FacingDirection);
+            }
+        }
+        
+    }
+}

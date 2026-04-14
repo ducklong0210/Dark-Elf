@@ -1,9 +1,16 @@
 using UnityEngine;
 
+// tiens tơi player
 public class ChargeState : EnemyState
 {
     public D_ChargeState stateData;
 
+    protected bool isPlayerInMinAgroRange;
+    protected bool isDetectingLedge; // mép vực
+    protected bool isDetectingWall; // tường
+    protected bool isChargeTimeOver; // thời gian mà quái tới playewr
+    protected bool performCloseRangeAction;
+    
     public ChargeState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName, D_ChargeState stateData) :
         base(enemy, enemyStateMachine, animBoolName)
     {
@@ -13,6 +20,10 @@ public class ChargeState : EnemyState
     public override void Enter()
     {
         base.Enter();
+        
+        isChargeTimeOver = false;
+        // tốc độ lao tới player
+        core.Movement.SetVelocityX(stateData.chargeSpeed * core.Movement.FacingDirection);
     }
 
     public override void Exit()
@@ -23,10 +34,24 @@ public class ChargeState : EnemyState
     public override void Update()
     {
         base.Update();
+        
+        isPlayerInMinAgroRange = enemy.CheckPlayerInMinAgroRange();
+        performCloseRangeAction = enemy.CheckPlayerInCloseRangeAction();
+        isDetectingLedge = core.CollisionSenses.LedgeVertical;
+        isDetectingWall = core.CollisionSenses.WallFront;
+        
+        
+        core.Movement.SetVelocityX(stateData.chargeSpeed * core.Movement.FacingDirection);
+        if (Time.time >= startTime + stateData.chargeTime)
+        {
+            isChargeTimeOver = true;
+        }
     }
 
     public override void FixedUpdate()
     {
         base.FixedUpdate();
+
+       
     }
 }

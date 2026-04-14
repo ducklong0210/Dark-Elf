@@ -8,12 +8,15 @@ public class Enemy : MonoBehaviour, IDamageable
     public EnemyStateMachine enemyStateMachine { get; private set; }
     public AnimationToStateMachine animationToStateMachine { get; private set; }
     [Header("Core")] 
-    public Core core { get; private set; }
+    public Core Core { get; private set; }
     public D_Enemy enemyData;
     [Header("Components")] 
     public Animator anim { get; private set; }
-    public IdleState enemyIdleState;
-    public MoveState enemyMoveState;
+    public IdleState enemyIdleState { get; set; }
+    public MoveState enemyMoveState { get; set; }
+    // public AttackState enemyAttackState { get;  set; }
+    // public HurtState enemyHurtState { get; set; }    
+    
     public Vector3 startPos; // vị trí ban đầu
     public float currentHealth; // máu hn tại
     
@@ -33,24 +36,22 @@ public class Enemy : MonoBehaviour, IDamageable
         
         anim = GetComponent<Animator>(); 
         animationToStateMachine = GetComponent<AnimationToStateMachine>();
-        core = GetComponentInChildren<Core>();
+        Core = GetComponentInChildren<Core>();
         enemyStateMachine = new EnemyStateMachine();
-        
-        
         
     }
     protected virtual void Start()
     {
         currentHealth = enemyData.maxHealth;
-        
         if (enemyIdleState != null)
             enemyStateMachine.Initialize(enemyIdleState);
     }
     protected virtual void Update()
     {
-        core.LogicUpdate();
+        Core.LogicUpdate();
         enemyStateMachine.CurrentState.Update();
-        anim.SetFloat("yVelocity", core.Movement.CurrentVelocity.y);
+        Debug.Log("Current State: " + enemyStateMachine.CurrentState);
+        anim.SetFloat("yVelocity", Core.Movement.CurrentVelocity.y);
         
     }
     protected virtual void FixedUpdate()
@@ -80,19 +81,32 @@ public class Enemy : MonoBehaviour, IDamageable
         Gizmos.color = Color.green;
         Gizmos.DrawWireSphere(new Vector3(startPos.x + 5f, startPos.y, startPos.z), 0.2f);
         Gizmos.DrawWireSphere(new Vector3(startPos.x - 5f, startPos.y, startPos.z), 0.2f);
+        
+        if(Core != null)
+        {
+            Gizmos.DrawLine(wallCheck.position, wallCheck.position + (Vector3)(Vector2.right * Core.Movement.FacingDirection * enemyData.wallCheckDistance));
+            Gizmos.DrawLine(ledgeCheck.position, ledgeCheck.position + (Vector3)(Vector2.down * enemyData.ledgeCheckDistance));
+
+            Gizmos.DrawWireSphere(playerCheck.position + (Vector3)(Vector2.right * enemyData.closeRangeActionDistance), 0.2f);
+            Gizmos.DrawWireSphere(playerCheck.position + (Vector3)(Vector2.right * enemyData.minAgroDistance), 0.2f);
+            Gizmos.DrawWireSphere(playerCheck.position + (Vector3)(Vector2.right * enemyData.maxAgroDistance), 0.2f);
+        }       
     }
     public virtual bool CheckPlayerInMinAgroRange()
     {
-        return Physics2D.Raycast(playerCheck.position, transform.right, enemyData.minAgroDistance, enemyData.whatIsPlayer);
+        Vector2 direction = Vector2.right * Core.Movement.FacingDirection; 
+        return Physics2D.Raycast(playerCheck.position, direction, enemyData.minAgroDistance, enemyData.whatIsPlayer);
     }
     public virtual bool CheckPlayerInMaxAgroRange()
     {
-        return Physics2D.Raycast(playerCheck.position, transform.right, enemyData.maxAgroDistance, enemyData.whatIsPlayer);
+        Vector2 direction = Vector2.right * Core.Movement.FacingDirection;
+        return Physics2D.Raycast(playerCheck.position, direction, enemyData.maxAgroDistance, enemyData.whatIsPlayer);
     }
 
     public virtual bool CheckPlayerInCloseRangeAction()
     {
-        return Physics2D.Raycast(playerCheck.position, transform.right, enemyData.closeRangeActionDistance, enemyData.whatIsPlayer);
+        Vector2 direction = Vector2.right * Core.Movement.FacingDirection;
+        return Physics2D.Raycast(playerCheck.position, direction, enemyData.closeRangeActionDistance, enemyData.whatIsPlayer);
     }
     
 }

@@ -42,6 +42,7 @@ public class PlayerIdleState : PlayerState
             stateMachine.ChangeState(player.runState);
         }
     }
+    
     public override void FixedUpdate()
     {
         base.FixedUpdate();
