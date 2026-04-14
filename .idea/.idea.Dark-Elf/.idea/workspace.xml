@@ -4,27 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5b41b6d3-b63f-4b13-9316-6ab335583a42" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.Dark-Elf/.idea/AugmentWebviewStateStore.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Dark-Elf/.idea/AugmentWebviewStateStore.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.Dark-Elf/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Dark-Elf/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Succubus.controller" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Succubus.controller" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/MapMain.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/MapMain.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/Core/Enemy.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/Core/Enemy.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/Core/EnemyState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/Core/EnemyState.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Succubus/Succubus.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Succubus/Succubus.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Succubus/Succubus_LookForPlayerState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Succubus/Succubus_LookForPlayerState.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Succubus/Succubus_MoveState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Succubus/Succubus_MoveState.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Succubus/Succubus_PlayerDetectedState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Succubus/Succubus_PlayerDetectedState.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/AttackState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/AttackState.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/ChargeState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/ChargeState.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/Data/D_LookForPlayerState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/Data/D_LookForPlayerState.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/LookForPlayerState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/LookForPlayerState.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/MoveState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/MoveState.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/PlayerDetectedState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/PlayerDetectedState.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/CurrentMaximizeLayout.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/CurrentMaximizeLayout.dwlt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" afterDir="false" />
-    </list>
+    <list default="true" id="5b41b6d3-b63f-4b13-9316-6ab335583a42" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -187,7 +167,7 @@
       <workItem from="1775800499602" duration="937000" />
       <workItem from="1775836514760" duration="4691000" />
       <workItem from="1776098007048" duration="2879000" />
-      <workItem from="1776136991613" duration="19587000" />
+      <workItem from="1776136991613" duration="19908000" />
     </task>
     <task id="LOCAL-00001" summary="Commit thử">
       <option name="closed" value="true" />
@@ -269,7 +249,15 @@
       <option name="project" value="LOCAL" />
       <updated>1775841139518</updated>
     </task>
-    <option name="localTasksCounter" value="11" />
+    <task id="LOCAL-00011" summary="thêm chức năng tìm kiếm người chơi, tấn công người chơi, chức năng đánh người chơi bị đẩy lùi cho enemy">
+      <option name="closed" value="true" />
+      <created>1776195469380</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1776195469380</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -305,8 +293,10 @@
     <MESSAGE value="sửa size ảnh quái" />
     <MESSAGE value="tạo file enemy và thêm các chức năng cho quái lần 1" />
     <MESSAGE value="sửa lỗi attack player" />
+    <MESSAGE value="thêm animation cho enemy" />
     <MESSAGE value="thêm thông tin vào file dark-elf cập nhật trước" />
-    <option name="LAST_COMMIT_MESSAGE" value="thêm thông tin vào file dark-elf cập nhật trước" />
+    <MESSAGE value="thêm chức năng tìm kiếm người chơi, tấn công người chơi, chức năng đánh người chơi bị đẩy lùi cho enemy" />
+    <option name="LAST_COMMIT_MESSAGE" value="thêm chức năng tìm kiếm người chơi, tấn công người chơi, chức năng đánh người chơi bị đẩy lùi cho enemy" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
