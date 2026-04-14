@@ -181,8 +181,7 @@ public class Player : MonoBehaviour
             kickPressed = false;
         }
     }
-
-
+    
     // Khi Click vào nút bấm trên màn hình
     public void ClickBtnAttack()
     {
