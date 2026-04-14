@@ -13,19 +13,19 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="Nguyễn-Đức-Long" />
+        <entry key="$PROJECT_DIR$" value="main" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "history": [
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;history&quot;: [
     {
-      "assignee": "ducklong0210"
+      &quot;assignee&quot;: &quot;ducklong0210&quot;
     }
   ],
-  "lastFilter": {}
-}]]></component>
+  &quot;lastFilter&quot;: {}
+}</component>
   <component name="GitHubPullRequestState"><![CDATA[{
   "prStates": [
     {
@@ -33,7 +33,7 @@
         "id": "PR_kwDORbnjL87Sa_S6",
         "number": 17
       },
-      "lastSeen": 1776197872240
+      "lastSeen": 1776198489468
     }
   ]
 }]]></component>
