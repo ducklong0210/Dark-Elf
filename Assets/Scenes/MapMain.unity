@@ -10283,7 +10283,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.04259491, y: 0.015404344}
+  m_Offset: {x: 0.04677534, y: 0.015404344}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -10293,7 +10293,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.6078033, y: 3.3025243}
+  m_Size: {x: 1.4322481, y: 3.3025243}
   m_EdgeRadius: 0.05
 --- !u!212 &276424383
 SpriteRenderer:
@@ -11444,7 +11444,7 @@ Transform:
   m_GameObject: {fileID: 504446000}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 1.79, y: 9.93, z: 0}
+  m_LocalPosition: {x: -1.15, y: 9.02, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -11562,8 +11562,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
   Joystick: {fileID: 1435985977}
-  runSpeed: 5
-  jumpForce: 20
+  runSpeed: 8
+  jumpForce: 25
   jumpCutMultiplier: 0.5
   moveInput: {x: 0, y: 0}
   runPressed: 0
@@ -11845,7 +11845,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.802262, y: 6.671049, z: -10}
+  m_LocalPosition: {x: -1.1392765, y: 6.6694813, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -13514,7 +13514,7 @@ Transform:
   m_GameObject: {fileID: 1329698543}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.79, y: 13.93, z: -10}
+  m_LocalPosition: {x: -1.15, y: 13.02, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
