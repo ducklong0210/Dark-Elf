@@ -18,16 +18,25 @@
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory">{
-  &quot;history&quot;: [
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "history": [
     {
-      &quot;assignee&quot;: &quot;ducklong0210&quot;
+      "assignee": "ducklong0210"
     }
   ],
-  &quot;lastFilter&quot;: {
-    &quot;assignee&quot;: &quot;ducklong0210&quot;
-  }
-}</component>
+  "lastFilter": {}
+}]]></component>
+  <component name="GitHubPullRequestState"><![CDATA[{
+  "prStates": [
+    {
+      "id": {
+        "id": "PR_kwDORbnjL87Sa_S6",
+        "number": 17
+      },
+      "lastSeen": 1776197711864
+    }
+  ]
+}]]></component>
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;https://github.com/ducklong0210/Dark-Elf.git&quot;,
@@ -37,6 +46,7 @@
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/b7840b1dfe7b4a73b466889f96810c49212400/03/940c4f99/Vector3.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/InputSystem_Actions.inputactions" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scenes/MapMain.unity" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Core/Component/CoreComponent.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Core/Component/Movement.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Core/IState.cs" root0="FORCE_HIGHLIGHTING" />
@@ -257,7 +267,15 @@
       <option name="project" value="LOCAL" />
       <updated>1776195469380</updated>
     </task>
-    <option name="localTasksCounter" value="12" />
+    <task id="LOCAL-00012" summary="thay đổi thông tin player và enemy">
+      <option name="closed" value="true" />
+      <created>1776197710527</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1776197710527</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -296,7 +314,8 @@
     <MESSAGE value="thêm animation cho enemy" />
     <MESSAGE value="thêm thông tin vào file dark-elf cập nhật trước" />
     <MESSAGE value="thêm chức năng tìm kiếm người chơi, tấn công người chơi, chức năng đánh người chơi bị đẩy lùi cho enemy" />
-    <option name="LAST_COMMIT_MESSAGE" value="thêm chức năng tìm kiếm người chơi, tấn công người chơi, chức năng đánh người chơi bị đẩy lùi cho enemy" />
+    <MESSAGE value="thay đổi thông tin player và enemy" />
+    <option name="LAST_COMMIT_MESSAGE" value="thay đổi thông tin player và enemy" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
