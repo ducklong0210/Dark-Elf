@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 32220b4d774083e469976c115097c54e, type: 3}
   m_Name: Succubus_LookForPlayerData
   m_EditorClassIdentifier: Assembly-CSharp::D_LookForPlayerState
-  amountOfTurns: 2
+  amountOfTurns: 1
   timeBetweenTurns: 0.75
