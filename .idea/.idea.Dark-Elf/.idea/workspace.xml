@@ -33,7 +33,7 @@
         "id": "PR_kwDORbnjL87Sa_S6",
         "number": 17
       },
-      "lastSeen": 1776197711864
+      "lastSeen": 1776197872240
     }
   ]
 }]]></component>
@@ -275,7 +275,23 @@
       <option name="project" value="LOCAL" />
       <updated>1776197710527</updated>
     </task>
-    <option name="localTasksCounter" value="13" />
+    <task id="LOCAL-00013" summary="đẩy lại lên git">
+      <option name="closed" value="true" />
+      <created>1776198084325</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1776198084325</updated>
+    </task>
+    <task id="LOCAL-00014" summary="xóa agent">
+      <option name="closed" value="true" />
+      <created>1776198169544</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1776198169544</updated>
+    </task>
+    <option name="localTasksCounter" value="15" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -315,7 +331,9 @@
     <MESSAGE value="thêm thông tin vào file dark-elf cập nhật trước" />
     <MESSAGE value="thêm chức năng tìm kiếm người chơi, tấn công người chơi, chức năng đánh người chơi bị đẩy lùi cho enemy" />
     <MESSAGE value="thay đổi thông tin player và enemy" />
-    <option name="LAST_COMMIT_MESSAGE" value="thay đổi thông tin player và enemy" />
+    <MESSAGE value="đẩy lại lên git" />
+    <MESSAGE value="xóa agent" />
+    <option name="LAST_COMMIT_MESSAGE" value="xóa agent" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
