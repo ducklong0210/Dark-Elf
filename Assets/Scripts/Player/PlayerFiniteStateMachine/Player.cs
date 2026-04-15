@@ -1,13 +1,11 @@
 using System;
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 public class Player : MonoBehaviour
 {
     [Header("State Machine")]
     // Các trạng thái của nhân vật trong FSM
     public PlayerStateMachine stateMachine;
-
     public PlayerIdleState idleState { get; private set; }
     public PlayerJumpState jumpState { get; private set; }
     public PlayerRunState runState { get; private set; }
@@ -16,9 +14,8 @@ public class Player : MonoBehaviour
     public PlayerHurtState hurtState { get; private set; }
     public PlayerDeathState deathState { get; private set; }
 
-    [Header("Components")] public Joystick Joystick;
+    [Header("Components")] 
     public Rigidbody2D rb { get; private set; }
-    public PlayerInput playerInput { get; private set; }
     public CapsuleCollider2D playerCollider { get; private set; }
     public Animator anim { get; private set; }
     public Core core { get; private set; }
@@ -40,10 +37,10 @@ public class Player : MonoBehaviour
     public bool kickPressed;
 
     [Header("Attack")] public bool isAttacking;
+    
     [Header("Gravity")]
     // Trọng lực thay đổi để tạo cảm giác nhảy mượt thay vì chỉnh trong inspector
     public float normalGravity;
-
     public float jumpGravity;
     public float fallGravity;
 
@@ -53,7 +50,6 @@ public class Player : MonoBehaviour
         anim = GetComponent<Animator>();
         rb = GetComponent<Rigidbody2D>();
         playerCollider = GetComponent<CapsuleCollider2D>();
-        playerInput = GetComponent<PlayerInput>();
         MovementCollider = GetComponent<BoxCollider2D>();
         core = GetComponentInChildren<Core>();
         stateMachine = new PlayerStateMachine();
@@ -79,38 +75,12 @@ public class Player : MonoBehaviour
         core.LogicUpdate();
         stateMachine.CurrentState.Update();
         HandleAnimation();
-        JoyStickInput();
     }
 
     void FixedUpdate()
     {
         //xử lý vật lý của trạng thái hiện tại
         stateMachine.CurrentState.FixedUpdate();
-    }
-
-    // Joy Stick di chuyển ngang ở trên màn hình
-    private void JoyStickInput()
-    {
-        if (Joystick != null)
-        {
-            Vector2 joyInput = new Vector2(Joystick.Horizontal, Joystick.Vertical);
-            // Nếu ngón tay đang kéo Joystick
-            if (joyInput.magnitude > 0.1f)
-            {
-                moveInput = joyInput;
-            }
-            else
-            {
-                // Ưu tiên dùng joy 
-                Vector2 keyboardInput = playerInput.actions["Move"].ReadValue<Vector2>();
-
-                //đứng yên nếu k dùng gì
-                if (keyboardInput.magnitude == 0)
-                {
-                    moveInput = Vector2.zero;
-                }
-            }
-        }
     }
 
     private void HandleAnimation()
@@ -134,69 +104,4 @@ public class Player : MonoBehaviour
             rb.gravityScale = normalGravity;
         }
     }
-
-    // Hàm này setup cái player input ở inspector
-    public void OnMove(InputValue inputValue)
-    {
-        moveInput = inputValue.Get<Vector2>();
-    }
-
-    public void OnJump(InputValue inputValue)
-    {
-        if (inputValue.isPressed)
-        {
-            jumpPressed = true;
-            jumpReleased = false;
-            Debug.Log("Đã nhận nút nhảy!");
-        }
-        else
-        {
-            jumpPressed = false;
-            jumpReleased = true;
-        }
-    }
-
-    public void OnAttack(InputValue inputValue)
-    {
-        if (inputValue.isPressed)
-        {
-            attackPressed = true;
-            Debug.Log("Đã nhận nút tấn công!");
-        }
-        else
-        {
-            attackPressed = false;
-        }
-    }
-
-    public void OnKick(InputValue inputValue)
-    {
-        if (inputValue.isPressed)
-        {
-            kickPressed = true;
-            Debug.Log("Đã nhận nút đá!");
-        }
-        else
-        {
-            kickPressed = false;
-        }
-    }
-    
-    // Khi Click vào nút bấm trên màn hình
-    public void ClickBtnAttack()
-    {
-        attackPressed = true;
-    }
-
-    public void ClickBtnJump()
-    {
-        jumpPressed = true;
-        jumpReleased = false;
-    }
-
-    public void ClickBtnKick()
-    {
-        kickPressed = true;
-    }
-
 }

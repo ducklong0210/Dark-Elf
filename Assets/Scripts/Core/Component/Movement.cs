@@ -82,4 +82,6 @@ public class Movement : CoreComponent
         rb2d.transform.Rotate(0.0f, 180.0f, 0.0f); // Xoay 180 độ trục Y
     }
     
+    
+    
 }

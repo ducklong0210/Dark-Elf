@@ -6,6 +6,22 @@
   <component name="ChangeListManager">
     <list default="true" id="5b41b6d3-b63f-4b13-9316-6ab335583a42" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Dark-Elf/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Dark-Elf/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/FallingDown.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/FallingDown.anim" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/JumpStart.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/JumpStart.anim" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/Player.controller" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/Player.controller" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/Run.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/Run.anim" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/MapMain/Platformer/Ground_01.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/MapMain/Platformer/Ground_01.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/MapMain/Platformer/Ground_02.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/MapMain/Platformer/Ground_02.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/MapMain/Platformer/Ground_03.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/MapMain/Platformer/Ground_03.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/MapMain/Platformer/Ground_04.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/MapMain/Platformer/Ground_04.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/MapMain/Platformer/Ground_08.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/MapMain/Platformer/Ground_08.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/MapMain/Platformer/Ground_10.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/MapMain/Platformer/Ground_10.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/MapMain/Platformer/Ground_11.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/MapMain/Platformer/Ground_11.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/MapMain/Platformer/Ground_12.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/MapMain/Platformer/Ground_12.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/MapMain.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/MapMain.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Core/Component/Movement.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Core/Component/Movement.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerFiniteStateMachine/Player.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerFiniteStateMachine/Player.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Player/SubStates/PlayerJumpState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Player/SubStates/PlayerJumpState.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
