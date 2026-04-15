@@ -19,10 +19,12 @@ public class PlayerJumpState : PlayerState
     public override void Update()
     {
         base.Update();
+        player.ApplyVariableGravity();
+        
         int xInput = Mathf.RoundToInt(player.moveInput.x);
         core.Movement.CheckIfShouldFlip(xInput);
 
-        if (core.CollisionSenses.Ground && core.Movement.CurrentVelocity.y < 0.1f)
+        if (core.CollisionSenses.Ground || core.Movement.CurrentVelocity.y < 0.1f)
         {
             stateMachine.ChangeState(player.idleState);
         }
@@ -31,7 +33,6 @@ public class PlayerJumpState : PlayerState
     public override void FixedUpdate()
     {
         base.FixedUpdate();
-        player.ApplyVariableGravity();
 
         if (JumpReleased && core.Movement.CurrentVelocity.y > 0.1f)
         {

@@ -139,11 +139,11 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape:
-      - - {x: 64, y: 61}
-        - {x: -56, y: 61}
-        - {x: -61, y: 60}
-        - {x: -61, y: 10}
-        - {x: -18, y: -64}
+      - - {x: 64, y: 64}
+        - {x: -63, y: 64}
+        - {x: -63, y: 8}
+        - {x: -24, y: -49}
+        - {x: -12, y: -64}
         - {x: 64, y: -64}
       tessellationDetail: 0
       bones: []
