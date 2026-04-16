@@ -9,7 +9,6 @@ public class Succubus_MeleeAttackState : MeleeAttackState
     {
         this.succubus = succubus;
     }
-
     public override void Enter()
     {
         base.Enter();
@@ -28,7 +27,6 @@ public class Succubus_MeleeAttackState : MeleeAttackState
             }
         }
     }
-
     public override void Exit()
     {
         base.Exit();
@@ -41,11 +39,8 @@ public class Succubus_MeleeAttackState : MeleeAttackState
     {
         base.FixedUpdate();
     }
-
     public override void TriggerAttack()
     {
         base.TriggerAttack();
-
     }
-
 }

@@ -34,7 +34,6 @@ public class AggressiveWeapon : Weapon
 
     private void CheckMeleeAttack()
     {
-        // Không dùng mảng và attackCounter nữa, lấy thẳng AttackDetails duy nhất
         WeaponAttackDetails attackDetails = aggressiveWeaponData.attackDetails;
 
         // Gây sát thương

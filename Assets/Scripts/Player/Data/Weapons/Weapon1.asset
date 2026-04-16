@@ -10,6 +10,6 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 01d7493a1db24a749b9d1330e297beea, type: 3}
-  m_Name: newWeaponData
+  m_Name: Weapon1
   m_EditorClassIdentifier: Assembly-CSharp::SO_Data
   movementSpeed: 3

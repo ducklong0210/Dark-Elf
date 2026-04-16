@@ -6,7 +6,6 @@ public abstract class PlayerState : IState
     protected PlayerStateMachine stateMachine;
     protected Core core;
     protected Animator anim;
-    protected Rigidbody2D rb;
     protected bool isAbilityDone;
     protected bool JumpPressed
     {
@@ -37,13 +36,12 @@ public abstract class PlayerState : IState
         get => player.runPressed;
     }
 
-    public PlayerState(Player player)
+    public PlayerState(Player player,PlayerStateMachine stateMachine)
     {
         this.player = player;
         this.anim = player.anim;
-        // this.rb = player.rb;
-        this.stateMachine = player.stateMachine;
-        this.core = player.core;
+        this.stateMachine = stateMachine;
+        core = player.core;
     }
 
     public virtual void Enter()

@@ -41,15 +41,14 @@ public class MeleeAttackState : AttackState
     public override void TriggerAttack()
     {
         base.TriggerAttack();
-
+        
         Collider2D[] detecedObjects = Physics2D.OverlapCircleAll(attackPosition.position,stateData.attackRadius, stateData.whatIsPlayer );
-
         foreach (Collider2D obj in detecedObjects)
         {
             IDamageable damage = obj.GetComponent<IDamageable>();
             if (damage != null)
             {
-                damage.Damage(stateData.attackDame);
+              damage.Damage(stateData.attackDame);
             }
             IKnockbackable knockback = obj.GetComponent<IKnockbackable>();
 
@@ -58,6 +57,5 @@ public class MeleeAttackState : AttackState
                 knockback.Knockback(stateData.knocknackAngle,stateData.knockbackStrength,core.Movement.FacingDirection);
             }
         }
-        
     }
 }

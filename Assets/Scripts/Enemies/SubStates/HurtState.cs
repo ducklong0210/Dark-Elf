@@ -12,6 +12,7 @@ public class HurtState : EnemyState
     public override void Enter()
     {
         base.Enter();
+        core.Movement.SetVelocityX(0f);
     }
 
     public override void Exit()
@@ -22,6 +23,7 @@ public class HurtState : EnemyState
     public override void Update()
     {
         base.Update();
+        
     }
 
     public override void FixedUpdate()

@@ -55,19 +55,48 @@ public class Player : MonoBehaviour
         stateMachine = new PlayerStateMachine();
 
         // Khởi tạo các state
-        idleState = new PlayerIdleState(this);
-        jumpState = new PlayerJumpState(this);
-        runState = new PlayerRunState(this);
-        attackState = new PlayerAttackState(this, GetComponentInChildren<Weapon>(true));
-        kickState = new PlayerKickState(this);
-        hurtState = new PlayerHurtState(this);
-        deathState = new PlayerDeathState(this);
+        idleState = new PlayerIdleState(this, stateMachine);
+        jumpState = new PlayerJumpState(this, stateMachine);
+        runState = new PlayerRunState(this, stateMachine);
+        attackState = new PlayerAttackState(this, stateMachine, GetComponentInChildren<Weapon>(true));
+        kickState = new PlayerKickState(this, stateMachine);
+        hurtState = new PlayerHurtState(this, stateMachine);
+        deathState = new PlayerDeathState(this, stateMachine);
     }
 
     // Thiết lập trạng thái ban đầu cho player
     private void Start()
     {
         stateMachine.Initialize(idleState);
+
+        // Subscribe event từ Combat — khi bị dame sẽ tự động chuyển sang HurtState
+        if (core.Combat != null)
+        {
+            core.Combat.OnDamaged += OnTakeDamage;
+        }
+    }
+
+    private void OnDestroy()
+    {
+        // Unsubscribe tránh memory leak
+        if (core.Combat != null)
+        {
+            core.Combat.OnDamaged -= OnTakeDamage;
+        }
+    }
+
+    // Được gọi tự động bởi Combat.OnDamaged event
+    private void OnTakeDamage()
+    {
+        // Chỉ chuyển HurtState nếu player còn sống
+        if (PlayerHealth.gI() != null && PlayerHealth.gI().currentHealthHP > 0)
+        {
+            stateMachine.ChangeState(hurtState);
+        }
+        else
+        {
+            stateMachine.ChangeState(deathState);
+        }
     }
 
     private void Update()

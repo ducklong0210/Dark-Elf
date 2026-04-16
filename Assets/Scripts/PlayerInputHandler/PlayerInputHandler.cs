@@ -52,7 +52,6 @@ public class PlayerInputHandler : MonoBehaviour
         {
             player.jumpPressed = true;
             player.jumpReleased = false;
-            Debug.Log("Đã nhận nút nhảy!");
         }
         else
         {
@@ -66,7 +65,6 @@ public class PlayerInputHandler : MonoBehaviour
         if (inputValue.isPressed)
         {
             player.attackPressed = true;
-            Debug.Log("Đã nhận nút tấn công!");
         }
         else
         {
@@ -79,7 +77,6 @@ public class PlayerInputHandler : MonoBehaviour
         if (inputValue.isPressed)
         {
             player.kickPressed = true;
-            Debug.Log("Đã nhận nút đá!");
         }
         else
         {

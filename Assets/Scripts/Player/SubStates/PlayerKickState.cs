@@ -2,9 +2,8 @@ using UnityEngine;
 
 public class PlayerKickState : PlayerState
 {
-    public PlayerKickState(Player player) : base(player)
-    {
-    }
+    public PlayerKickState(Player player,PlayerStateMachine stateMachine) : base(player,stateMachine) { }
+    
 
     public override void Enter()
     {
