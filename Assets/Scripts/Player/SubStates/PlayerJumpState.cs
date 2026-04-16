@@ -3,9 +3,8 @@ using UnityEngine;
 
 public class PlayerJumpState : PlayerState
 {
-    public PlayerJumpState(Player player) : base(player)
-    {
-    }
+    public PlayerJumpState(Player player,PlayerStateMachine stateMachine) : base(player,stateMachine) { }
+    
 
     public override void Enter()
     {

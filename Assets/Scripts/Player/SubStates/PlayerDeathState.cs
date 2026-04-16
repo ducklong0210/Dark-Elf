@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class PlayerDeathState : PlayerState
 {
-    public PlayerDeathState(Player player) : base(player) { }
+    public PlayerDeathState(Player player,PlayerStateMachine stateMachine) : base(player,stateMachine) { }
 
     public override void Enter()
     {
@@ -17,7 +17,7 @@ public class PlayerDeathState : PlayerState
     }
 
     public override void FixedUpdate()
-    {
+    { 
         base.FixedUpdate();
     }
 

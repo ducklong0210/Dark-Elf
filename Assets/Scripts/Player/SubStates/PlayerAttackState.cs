@@ -9,7 +9,7 @@ public class PlayerAttackState : PlayerState
     private bool setVelocity;
     private bool shouldCheckFlip;
 
-    public PlayerAttackState(Player player, Weapon weapon) : base(player)
+    public PlayerAttackState(Player player,PlayerStateMachine stateMachine, Weapon weapon) : base(player,stateMachine)
     {
         this.weapon = weapon;
         // khởi tạo weapon
@@ -26,7 +26,6 @@ public class PlayerAttackState : PlayerState
 
         // Kích hoạt vũ khí
         weapon.EnterWeapon();
-
         // Tắt animation chạy (nếu đang bật từ RunState)
         anim.SetBool("isRunning", false);
         // Kiểm tra đầu vào di chuyển 
@@ -40,6 +39,8 @@ public class PlayerAttackState : PlayerState
         else
         {
             // Đứng yên → Normal Attack
+        core.Movement.SetVelocityX(0f);
+        
             isRunningAttack = false;
             anim.SetBool("isRunningAttack", false);
             anim.SetBool("isAttacking", true);

@@ -1,14 +1,19 @@
 using UnityEngine;
+
 public class WeaponAnimationToWeapon : MonoBehaviour
 {
-    private Weapon weapon;
+    [SerializeField] private Weapon weapon;
 
     private void Awake()
     {
-        weapon = GetComponentInChildren<Weapon>(true);
+        // Nếu chưa gán trong Inspector thì tự tìm (fallback)
         if (weapon == null)
         {
-            Debug.LogError("WeaponAnimationToWeapon: Không tìm thấy Weapon trên GameObject này hoặc children!");
+            weapon = GetComponentInChildren<Weapon>(true);
+        }
+        if (weapon == null)
+        {
+            Debug.LogError($"\n→ Chưa tìm thấy Weapon! ");
         }
     }
 

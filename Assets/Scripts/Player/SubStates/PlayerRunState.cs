@@ -2,9 +2,7 @@ using UnityEngine;
 
 public class PlayerRunState : PlayerState
 {
-    public PlayerRunState(Player player) : base(player)
-    {
-    }
+    public PlayerRunState(Player player,PlayerStateMachine stateMachine) : base(player,stateMachine) { }
 
     public override void Enter()
     {

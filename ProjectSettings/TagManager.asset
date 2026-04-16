@@ -73,5 +73,11 @@ TagManager:
   - name: Player
     uniqueID: 1950612479
     locked: 0
+  - name: Popup
+    uniqueID: 1104859699
+    locked: 0
+  - name: UI
+    uniqueID: 1312650701
+    locked: 0
   m_RenderingLayers:
   - Default

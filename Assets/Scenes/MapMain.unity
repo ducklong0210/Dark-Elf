@@ -10283,7 +10283,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.04677534, y: 0.015404344}
+  m_Offset: {x: 0.04677534, y: 0.0457353}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -10293,7 +10293,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.4322481, y: 3.3025243}
+  m_Size: {x: 1.4322481, y: 3.2418623}
   m_EdgeRadius: 0.05
 --- !u!212 &276424383
 SpriteRenderer:
@@ -11372,6 +11372,7 @@ GameObject:
   - component: {fileID: 504446009}
   - component: {fileID: 504446012}
   - component: {fileID: 504446011}
+  - component: {fileID: 504446013}
   m_Layer: 8
   m_Name: Player
   m_TagString: Player
@@ -11520,7 +11521,7 @@ Transform:
   m_GameObject: {fileID: 504446000}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.412, y: 4.801, z: 0}
+  m_LocalPosition: {x: 0.37, y: 4.801, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -11582,7 +11583,7 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-  anim: {fileID: 504446006}
+  damepopup: {fileID: 3659185627576814070, guid: eeec74b504015f74793a0d62ec87d65c, type: 3}
 --- !u!114 &504446008
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11638,7 +11639,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
   runSpeed: 8
-  jumpForce: 25
+  jumpForce: 27
   jumpCutMultiplier: 0.5
   moveInput: {x: 0, y: 0}
   runPressed: 0
@@ -11663,6 +11664,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: efa4ffefb6a658a469700417f15d5d89, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WeaponAnimationToWeapon
+  weapon: {fileID: 886602433}
 --- !u!114 &504446012
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11676,6 +11678,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInputHandler
   Joystick: {fileID: 1435985977}
+--- !u!114 &504446013
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 504446000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebd801fa6325cd9468fc4e21724fa46d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AnimationToStateMachine
 --- !u!1001 &512131461
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11933,7 +11947,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.41560933, y: 6.6703153, z: -10}
+  m_LocalPosition: {x: 0.3736002, y: 6.670285, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -12194,6 +12208,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 886602432}
+  - component: {fileID: 886602433}
   m_Layer: 9
   m_Name: Sword1
   m_TagString: Untagged
@@ -12218,6 +12233,19 @@ Transform:
   - {fileID: 2049377013}
   m_Father: {fileID: 390860757}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &886602433
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 886602431}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b9b2f36f8b484f349bb4d56e86f848aa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AggressiveWeapon
+  weaponData: {fileID: 11400000, guid: 327ace4255872824aadc9f3586324e0d, type: 2}
 --- !u!1 &886893825
 GameObject:
   m_ObjectHideFlags: 0
@@ -12370,7 +12398,7 @@ GameObject:
   - component: {fileID: 888909137}
   m_Layer: 0
   m_Name: Demon_Archer_1
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -13055,6 +13083,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1052434374}
   - component: {fileID: 1052434375}
+  - component: {fileID: 1052434376}
   m_Layer: 9
   m_Name: Weapon
   m_TagString: Untagged
@@ -13077,7 +13106,53 @@ Transform:
   m_Children: []
   m_Father: {fileID: 886602432}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1052434375
+--- !u!61 &1052434375
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1052434373}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.023883939, y: 0.011942029}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 3.531692, y: 3.2689683}
+  m_EdgeRadius: 0
+--- !u!114 &1052434376
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -13086,10 +13161,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 1052434373}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b9b2f36f8b484f349bb4d56e86f848aa, type: 3}
+  m_Script: {fileID: 11500000, guid: f3389a86eb4914f48bbe1d242a1618df, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::AggressiveWeapon
-  weaponData: {fileID: 11400000, guid: 327ace4255872824aadc9f3586324e0d, type: 2}
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponHitboxToWeapon
 --- !u!1 &1070916640
 GameObject:
   m_ObjectHideFlags: 0
@@ -13602,7 +13676,7 @@ Transform:
   m_GameObject: {fileID: 1329698543}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.412, y: 8.801, z: -10}
+  m_LocalPosition: {x: 0.37, y: 8.801, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

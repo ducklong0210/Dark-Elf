@@ -1,8 +1,7 @@
 using System;
 using UnityEngine;
 
-// IDamageable: để AggressiveWeapon (weapon của Player) có thể tìm thấy Enemy qua GetComponentInParent<IDamageable>()
-public class Enemy : MonoBehaviour, IDamageable
+public class Enemy : MonoBehaviour
 {
     [Header("State Machine")] 
     public EnemyStateMachine enemyStateMachine { get; private set; }
@@ -50,7 +49,6 @@ public class Enemy : MonoBehaviour, IDamageable
     {
         Core.LogicUpdate();
         enemyStateMachine.CurrentState.Update();
-        Debug.Log("Current State: " + enemyStateMachine.CurrentState);
         anim.SetFloat("yVelocity", Core.Movement.CurrentVelocity.y);
         
     }
@@ -60,22 +58,22 @@ public class Enemy : MonoBehaviour, IDamageable
     }
     
     // Trừ máu → trigger animation hurt → nếu hết máu thì gọi Die()
-    public void Damage(float damageAmount)
-    {
-        currentHealth -= damageAmount;
-        anim.SetTrigger("isHurt");
-        if (currentHealth <= 0)
-        {
-            Die();
-        }
-    }
-
-    //  Implement IDamageable.Die() — trigger animation chết và xoá Enemy sau 1 giây
-    public void Die()
-    {
-        anim.SetTrigger("isDeath");
-        Destroy(gameObject, 1f);
-    }
+    // public void Damage(float damageAmount)
+    // {
+    //     currentHealth -= damageAmount;
+    //     anim.SetTrigger("isHurt");
+    //     if (currentHealth <= 0)
+    //     {
+    //         Die();
+    //     }
+    // }
+    //
+    // //  Implement IDamageable.Die() — trigger animation chết và xoá Enemy sau 1 giây
+    // public void Die()
+    // {
+    //     anim.SetTrigger("isDeath");
+    //     Destroy(gameObject, 1f);
+    // }
     public virtual void OnDrawGizmos()
     {
         Gizmos.color = Color.green;

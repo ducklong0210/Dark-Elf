@@ -1,20 +1,21 @@
 ﻿using System;
+using TMPro;
 using UnityEngine;
 using UnityEngine.Events;
 
 public class PlayerHealth : MonoBehaviour
 {
-    [SerializeField] int maxHealthHP;
-    [SerializeField] int maxHealthMP;
-    public int currentHealthHP; // máu hiện tại
-    public int currentHealthMP;
+    [SerializeField] float maxHealthHP;
+    [SerializeField] float maxHealthMP;
+    public float currentHealthHP; // máu hiện tại
+    public float currentHealthMP;
 
     public PlayerStats playerStats;
     public UnityEvent onDeath;
 
-    public Animator anim;
     private static PlayerHealth instance;
-
+    private Core core;
+    private Animator anim;
     public static PlayerHealth gI()
     {
         return instance;
@@ -26,6 +27,8 @@ public class PlayerHealth : MonoBehaviour
         {
             instance = this;
         }
+
+        anim = GetComponent <Animator>();
     }
 
     private void OnEnable()
@@ -47,7 +50,8 @@ public class PlayerHealth : MonoBehaviour
         playerStats.UpdateBarHP(currentHealthMP, maxHealthMP);
     }
 
-    public void AttackPlayer(int damage)
+    [SerializeField]private GameObject damepopup; // Prefab hiển thị damage (cần gán trong Inspector)
+    public void AttackPlayer(float damage)
     {
         currentHealthHP -= damage;
         if (currentHealthHP <= 0)
@@ -56,27 +60,36 @@ public class PlayerHealth : MonoBehaviour
             onDeath.Invoke();
         }
 
+        if (damepopup != null)
+        {
+            // Tạo một instance của Prefab hiển thị damage
+            GameObject damageTextInstance = Instantiate(damepopup,transform.position +
+                                                                  new Vector3(UnityEngine.Random.Range(-0.3f, 0.3f),0.5f, 0), Quaternion.identity);
+            // Lấy TextMeshPro component từ instance và gán số damage
+            damageTextInstance.GetComponentInChildren<TextMeshProUGUI>().text = damage.ToString();
+            
+            // Lấy Animator từ instance và chạy animation tương ứng
+            // Animator damageTextAnimator = damageTextInstance.GetComponent<Animator>();
+            if (anim != null)
+            {
+                anim.Play("normalPlayer");
+            }
+        }
         playerStats.UpdateBarHP(currentHealthHP, maxHealthHP);
     }
 
     public void Death()
     {
-        if (anim != null)
-        {
-            anim.SetTrigger("isDeath");
-        }
+        // if (anim != null)
+        // {
+        //     anim.SetTrigger("isDeath");
+        // }
 
         Destroy(gameObject, 1f);
     }
 
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Y))
-        {
-            if (currentHealthHP > 0)
-            {
-                anim.SetTrigger("isHurt");
-            }
-        }
+       
     }
 }
