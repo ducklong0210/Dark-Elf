@@ -86,10 +86,11 @@ public class Player : MonoBehaviour
     }
 
     // Được gọi tự động bởi Combat.OnDamaged event
-    private void OnTakeDamage()
+    private void OnTakeDamage(float damage)
     {
-        // Chỉ chuyển HurtState nếu player còn sống
-        if (PlayerHealth.gI() != null && PlayerHealth.gI().currentHealthHP > 0)
+        if (PlayerHealth.gI() == null) return;
+        PlayerHealth.gI().AttackPlayer(damage);
+        if (PlayerHealth.gI().currentHealthHP > 0)
         {
             stateMachine.ChangeState(hurtState);
         }

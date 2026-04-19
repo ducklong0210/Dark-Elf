@@ -37,7 +37,7 @@ public class MoveState : EnemyState
             ChangeToIdleState();
             return;
         }
-
+        
         if (core.Movement.FacingDirection == 1 && enemy.transform.position.x >= enemy.startPos.x + stateData.moveDistance)
         {
             ChangeToIdleState();
@@ -56,6 +56,7 @@ public class MoveState : EnemyState
                 CheckAndPointToHome();
             }
         }
+        
     }
 
     public override void FixedUpdate()

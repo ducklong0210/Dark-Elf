@@ -22,6 +22,7 @@ public class Succubus_MoveState : MoveState
         {
             enemyStateMachine.ChangeState(succubus.playerDetectedState);
         }
+        
     }
 
     public override void FixedUpdate()

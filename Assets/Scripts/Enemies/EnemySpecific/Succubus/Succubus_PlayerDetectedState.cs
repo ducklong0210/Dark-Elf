@@ -18,23 +18,23 @@ public class Succubus_PlayerDetectedState : PlayerDetectedState
     public override void Update()
     {
         base.Update();
-        if (performCloseRangeAction) // đánh tầm gần
-        {
-            enemyStateMachine.ChangeState(succubus.meleeAttackState);
-        }
-        else if (performLongRangeAction)
-        {
-            enemyStateMachine.ChangeState(succubus.chargeState);
-        }
-        else if (!isPlayerInMaxAgroRange)
-        {
-            enemyStateMachine.ChangeState(succubus.lookForPlayerState);
-        }
-        else if (!isDetectingLedge)
-        {
-            core.Movement.Flip();
-            enemyStateMachine.ChangeState(succubus.enemyIdleState);
-        }
+        // if (performCloseRangeAction) // đánh tầm gần
+        // {
+        //     enemyStateMachine.ChangeState(succubus.meleeAttackState);
+        // }
+        // else if (performLongRangeAction)
+        // {
+        //     enemyStateMachine.ChangeState(succubus.chargeState);
+        // }
+        // else if (!isPlayerInMaxAgroRange)
+        // {
+        //     enemyStateMachine.ChangeState(succubus.lookForPlayerState);
+        // }
+        // else if (!isDetectingLedge)
+        // {
+        //     core.Movement.Flip();
+        //     enemyStateMachine.ChangeState(succubus.enemyIdleState);
+        // }
     }
 
     public override void FixedUpdate()

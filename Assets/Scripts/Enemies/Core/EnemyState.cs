@@ -13,7 +13,7 @@ public class EnemyState : IState
         this.enemy = enemy;
         this.enemyStateMachine = enemyStateMachine;
         this.animBoolName = animBoolName;
-        this.core = enemy.Core;
+        this.core = enemy.core;
     }
 
     public virtual void Enter()

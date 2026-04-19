@@ -12,8 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cdf26ba1e6a183b4fbfd1e7812918e18, type: 3}
   m_Name: Weapon
   m_EditorClassIdentifier: Assembly-CSharp::SO_AggressiveWeaponData
-  movementSpeed: 3
   attackDetails:
     damageAmount: 10
     knockbackStrength: 10
-    knockbackAngle: {x: 1, y: 1}
+    knockbackAngle: {x: 1, y: 2}

@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using TMPro;
 using UnityEngine;
 using UnityEngine.Events;
@@ -16,6 +16,7 @@ public class PlayerHealth : MonoBehaviour
     private static PlayerHealth instance;
     private Core core;
     private Animator anim;
+    private Enemy enemy;
     public static PlayerHealth gI()
     {
         return instance;
@@ -62,9 +63,10 @@ public class PlayerHealth : MonoBehaviour
 
         if (damepopup != null)
         {
-            // Tạo một instance của Prefab hiển thị damage
-            GameObject damageTextInstance = Instantiate(damepopup,transform.position +
-                                                                  new Vector3(UnityEngine.Random.Range(-0.3f, 0.3f),0.5f, 0), Quaternion.identity);
+            // Thêm chiều cao để chữ hiện trên đầu (khoảng 1.5f), và gắn (parent) vào `transform` để nó chạy theo Player
+            Vector3 spawnPosition = transform.position + new Vector3(UnityEngine.Random.Range(-0.3f, 0.3f), 1.5f, 0);
+            GameObject damageTextInstance = Instantiate(damepopup, spawnPosition, Quaternion.identity, transform);
+            
             // Lấy TextMeshPro component từ instance và gán số damage
             damageTextInstance.GetComponentInChildren<TextMeshProUGUI>().text = damage.ToString();
             
@@ -78,12 +80,39 @@ public class PlayerHealth : MonoBehaviour
         playerStats.UpdateBarHP(currentHealthHP, maxHealthHP);
     }
 
+    public void AttackEnemy(float damage)
+    {
+        enemy.currentHealth -= damage;
+        if (currentHealthHP <= 0)
+        {
+            currentHealthHP = 0;
+            onDeath.Invoke();
+        }
+        if (damepopup != null)
+        {
+            // Thêm chiều cao để chữ hiện trên đầu (khoảng 1.5f), và gắn (parent) vào `transform` để nó chạy theo Player
+            Vector3 spawnPosition = transform.position + new Vector3(UnityEngine.Random.Range(-0.3f, 0.3f), 1.5f, 0);
+            GameObject damageTextInstance = Instantiate(damepopup, spawnPosition, Quaternion.identity, transform);
+            
+            // Lấy TextMeshPro component từ instance và gán số damage
+            damageTextInstance.GetComponentInChildren<TextMeshProUGUI>().text = damage.ToString();
+            
+            // Lấy Animator từ instance và chạy animation tương ứng
+            // Animator damageTextAnimator = damageTextInstance.GetComponent<Animator>();
+            if (anim != null)
+            {
+                anim.Play("normalPlayer");
+            }
+        }
+    }
+    
+
     public void Death()
     {
-        // if (anim != null)
-        // {
-        //     anim.SetTrigger("isDeath");
-        // }
+        if (anim != null)
+        {
+            anim.SetTrigger("isDeath");
+        }
 
         Destroy(gameObject, 1f);
     }

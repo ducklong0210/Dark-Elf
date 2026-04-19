@@ -13,6 +13,7 @@ public class Succubus_DeadState : DeadState
     public override void Enter()
     {
         base.Enter();
+        
     }
 
     public override void Update()

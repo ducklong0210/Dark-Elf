@@ -1,4 +1,5 @@
 using System;
+using TMPro;
 using UnityEngine;
 
 public class Enemy : MonoBehaviour
@@ -7,14 +8,14 @@ public class Enemy : MonoBehaviour
     public EnemyStateMachine enemyStateMachine { get; private set; }
     public AnimationToStateMachine animationToStateMachine { get; private set; }
     [Header("Core")] 
-    public Core Core { get; private set; }
+    public Core core { get; private set; }
     public D_Enemy enemyData;
     [Header("Components")] 
     public Animator anim { get; private set; }
     public IdleState enemyIdleState { get; set; }
     public MoveState enemyMoveState { get; set; }
-    // public AttackState enemyAttackState { get;  set; }
-    // public HurtState enemyHurtState { get; set; }    
+    public HurtState enemyHurtState { get; set; }  // subclass gán vào đây
+    public DeadState enemyDeadState { get; set; }  // subclass gán vào đây
     
     public Vector3 startPos; // vị trí ban đầu
     public float currentHealth; // máu hn tại
@@ -27,15 +28,15 @@ public class Enemy : MonoBehaviour
     private Transform playerCheck; // tìm player
     [SerializeField]
     private Transform groundCheck; // kiểm tra mặt đất
-    
-    
+    [SerializeField]private GameObject damepopup; 
+    [SerializeField] private float popupHeight = 1.5f;
     public virtual void Awake()
     {
         startPos = transform.position; // vịtrisis ban dau
         
         anim = GetComponent<Animator>(); 
         animationToStateMachine = GetComponent<AnimationToStateMachine>();
-        Core = GetComponentInChildren<Core>();
+        core = GetComponentInChildren<Core>();
         enemyStateMachine = new EnemyStateMachine();
         
     }
@@ -47,42 +48,58 @@ public class Enemy : MonoBehaviour
     }
     protected virtual void Update()
     {
-        Core.LogicUpdate();
+        core.LogicUpdate();
         enemyStateMachine.CurrentState.Update();
-        anim.SetFloat("yVelocity", Core.Movement.CurrentVelocity.y);
+        anim.SetFloat("yVelocity", core.Movement.CurrentVelocity.y);
         
     }
     protected virtual void FixedUpdate()
     {
         enemyStateMachine.CurrentState.FixedUpdate();
     }
-    
-    // Trừ máu → trigger animation hurt → nếu hết máu thì gọi Die()
-    // public void Damage(float damageAmount)
-    // {
-    //     currentHealth -= damageAmount;
-    //     anim.SetTrigger("isHurt");
-    //     if (currentHealth <= 0)
-    //     {
-    //         Die();
-    //     }
-    // }
-    //
-    // //  Implement IDamageable.Die() — trigger animation chết và xoá Enemy sau 1 giây
-    // public void Die()
-    // {
-    //     anim.SetTrigger("isDeath");
-    //     Destroy(gameObject, 1f);
-    // }
+
+    public void OnTakeDamage(float damageAmount)
+    {
+        // Phải chắc chắn nếu đã chết thì KHÔNG nhận thêm dame tạo máu âm và kích hoạt lại Hurt
+        if (currentHealth <= 0) return;
+        
+        currentHealth -= damageAmount;
+        Debug.Log("gây dame vào quái" + damageAmount);
+        if (damepopup != null)
+        {
+            float randomX = UnityEngine.Random.Range(-0.3f, 0.3f);
+            Vector3 spawnPosition = transform.position + new Vector3(randomX, popupHeight, 0);
+
+            // 2. Tạo instance của Prefab hiển thị damage và biến nó thành con của Enemy (thêm tham số transform)
+            GameObject damageTextInstance = Instantiate(damepopup, spawnPosition, Quaternion.identity, transform);
+            
+            // Lấy TextMeshPro component từ instance và gán số damage
+            damageTextInstance.GetComponentInChildren<TextMeshProUGUI>().text = damageAmount.ToString();
+             
+            if (anim != null)
+            {
+                anim.Play("normalEnemy"); 
+            }
+        }
+        if (currentHealth > 0 && enemyHurtState != null)
+        {
+           enemyStateMachine.ChangeState(enemyHurtState);
+        }
+        else 
+        {
+           enemyStateMachine.ChangeState(enemyDeadState);
+        }
+    }
     public virtual void OnDrawGizmos()
     {
         Gizmos.color = Color.green;
+
         Gizmos.DrawWireSphere(new Vector3(startPos.x + 5f, startPos.y, startPos.z), 0.2f);
         Gizmos.DrawWireSphere(new Vector3(startPos.x - 5f, startPos.y, startPos.z), 0.2f);
         
-        if(Core != null)
+        if(core != null)
         {
-            Gizmos.DrawLine(wallCheck.position, wallCheck.position + (Vector3)(Vector2.right * Core.Movement.FacingDirection * enemyData.wallCheckDistance));
+            Gizmos.DrawLine(wallCheck.position, wallCheck.position + (Vector3)(Vector2.right * core.Movement.FacingDirection * enemyData.wallCheckDistance));
             Gizmos.DrawLine(ledgeCheck.position, ledgeCheck.position + (Vector3)(Vector2.down * enemyData.ledgeCheckDistance));
 
             Gizmos.DrawWireSphere(playerCheck.position + (Vector3)(Vector2.right * enemyData.closeRangeActionDistance), 0.2f);
@@ -92,18 +109,18 @@ public class Enemy : MonoBehaviour
     }
     public virtual bool CheckPlayerInMinAgroRange()
     {
-        Vector2 direction = Vector2.right * Core.Movement.FacingDirection; 
+        Vector2 direction = Vector2.right * core.Movement.FacingDirection; 
         return Physics2D.Raycast(playerCheck.position, direction, enemyData.minAgroDistance, enemyData.whatIsPlayer);
     }
     public virtual bool CheckPlayerInMaxAgroRange()
     {
-        Vector2 direction = Vector2.right * Core.Movement.FacingDirection;
+        Vector2 direction = Vector2.right * core.Movement.FacingDirection;
         return Physics2D.Raycast(playerCheck.position, direction, enemyData.maxAgroDistance, enemyData.whatIsPlayer);
     }
 
     public virtual bool CheckPlayerInCloseRangeAction()
     {
-        Vector2 direction = Vector2.right * Core.Movement.FacingDirection;
+        Vector2 direction = Vector2.right * core.Movement.FacingDirection;
         return Physics2D.Raycast(playerCheck.position, direction, enemyData.closeRangeActionDistance, enemyData.whatIsPlayer);
     }
     

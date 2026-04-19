@@ -24,6 +24,11 @@ public class HurtState : EnemyState
     {
         base.Update();
         
+        // Sau khi hurtTime trôi qua → chuyển về MoveState
+        if (Time.time >= startTime + stateData.hurtTime)
+        {
+            enemyStateMachine.ChangeState(enemy.enemyMoveState);
+        }
     }
 
     public override void FixedUpdate()

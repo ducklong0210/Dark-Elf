@@ -2,12 +2,9 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-// AggressiveWeapon: Weapon có khả năng gây dame và knockback
-// Nhận danh sách mục tiêu từ WeaponHitboxToWeapon (qua trigger collider)
-// Gây dame khi Animation Event gọi AnimationActionTrigger()
 public class AggressiveWeapon : Weapon
 {
-     protected SO_AggressiveWeaponData aggressiveWeaponData;
+    protected SO_AggressiveWeaponData aggressiveWeaponData;
 
     private List<IDamageable> detectedDamageables = new List<IDamageable>();
     private List<IKnockbackable> detectedKnockbackables = new List<IKnockbackable>();
@@ -49,23 +46,34 @@ public class AggressiveWeapon : Weapon
         }
     }
 
-    // khi collider của hitbox chạm vào enemy
     public void AddToDetected(Collider2D collision)
     {
         IDamageable damageable = collision.GetComponentInParent<IDamageable>();
-        if (damageable != null) detectedDamageables.Add(damageable);
+        if (damageable != null && !detectedDamageables.Contains(damageable))
+        {
+            detectedDamageables.Add(damageable);
+        }
 
         IKnockbackable knockbackable = collision.GetComponentInParent<IKnockbackable>();
-        if (knockbackable != null) detectedKnockbackables.Add(knockbackable);
+        if (knockbackable != null && !detectedKnockbackables.Contains(knockbackable))
+        {
+            detectedKnockbackables.Add(knockbackable);
+        }
     }
 
-    //  khi collider rời khỏi vùng hitbox — xoá mục tiêu khỏi danh sách
+    // Khi collider rời khỏi vùng hitbox — xoá mục tiêu khỏi danh sách
     public void RemoveFromDetected(Collider2D collision)
     {
         IDamageable damageable = collision.GetComponentInParent<IDamageable>();
-        if (damageable != null) detectedDamageables.Remove(damageable);
+        if (damageable != null)
+        {
+            detectedDamageables.Remove(damageable);
+        }
 
         IKnockbackable knockbackable = collision.GetComponentInParent<IKnockbackable>();
-        if (knockbackable != null) detectedKnockbackables.Remove(knockbackable);
+        if (knockbackable != null)
+        {
+            detectedKnockbackables.Remove(knockbackable);
+        }
     }
 }

@@ -8,8 +8,9 @@ public class Combat : CoreComponent, IDamageable, IKnockbackable
 
     // Entity bên ngoài (Player/Enemy) đăng ký vào đây để nhận thông báo khi bị dame
     // → Player.cs sẽ subscribe: core.Combat.OnDamaged += OnTakeDamage
-    public event Action OnDamaged;
+    public event Action<float> OnDamaged;
     public event Action OnDie;
+
 
     public void LogicUpdate()
     {
@@ -20,18 +21,23 @@ public class Combat : CoreComponent, IDamageable, IKnockbackable
     {
         Debug.Log(core.transform.parent.name + " Damaged: " + damage);
 
-        // Gọi PlayerHealth nếu đây là Player (singleton)
-        // Combat.cs dùng chung cho cả Enemy — nên check null trước
-        if (PlayerHealth.gI() != null)
+        // Nếu Entity này là Player
+        PlayerHealth playerHealth = core.transform.parent.GetComponent<PlayerHealth>();
+        if (playerHealth != null)
         {
-            PlayerHealth.gI().AttackPlayer(damage);
+            playerHealth.AttackPlayer(damage);
         }
 
-        // Thông báo cho entity đang dùng Combat biết rằng vừa nhận dame
-        // → Player subscribe event này để chuyển sang HurtState
-        OnDamaged?.Invoke();
-    }
+        // Nếu Entity này là Enemy
+        Enemy parentEnemy = core.transform.parent.GetComponent<Enemy>();
+        if (parentEnemy != null)
+        {
+            parentEnemy.OnTakeDamage(damage); // Gọi thẳng hàm xử lý do bạn tạo
+        }
 
+        // Đã gửi dame trực tiếp, ta sẽ không cần Event OnDamaged?.Invoke() ở đây nữa để tránh trừ đúp.
+    }
+   
     public void Die()
     {
         OnDie?.Invoke();

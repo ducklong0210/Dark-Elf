@@ -39,6 +39,10 @@ public class Succubus : Enemy
         
         base.enemyIdleState = this.idleState;
         base.enemyMoveState = this.moveState;
+        // Gán để Enemy.Damage() và Enemy.Die() chuyển đúng FSM state
+        base.enemyHurtState = this.hurtState;
+        base.enemyDeadState = this.deadState;
+
     }
 
     private void Start()
