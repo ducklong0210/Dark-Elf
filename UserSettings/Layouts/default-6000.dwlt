@@ -685,14 +685,7 @@ MonoBehaviour:
     - m_Data: 45606
     m_LastClickedID:
       m_Data: 45606
-    m_ExpandedIDs:
-    - m_Data: 0
-    - m_Data: 61588
-    - m_Data: 61590
-    - m_Data: 61592
-    - m_Data: 61594
-    - m_Data: 61596
-    - m_Data: 61598
+    m_ExpandedIDs: []
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -724,14 +717,7 @@ MonoBehaviour:
     - m_Data: 52400
     m_LastClickedID:
       m_Data: 0
-    m_ExpandedIDs:
-    - m_Data: 0
-    - m_Data: 61588
-    - m_Data: 61590
-    - m_Data: 61592
-    - m_Data: 61594
-    - m_Data: 61596
-    - m_Data: 61598
+    m_ExpandedIDs: []
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
