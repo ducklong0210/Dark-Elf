@@ -17,7 +17,7 @@ public class Combat : CoreComponent, IDamageable, IKnockbackable
         CheckKnokback();
     }
 
-    public void Damage(float damage)
+    public void Damage(int damage)
     {
         Debug.Log(core.transform.parent.name + " Damaged: " + damage);
 

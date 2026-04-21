@@ -58,28 +58,21 @@ public class Enemy : MonoBehaviour
         enemyStateMachine.CurrentState.FixedUpdate();
     }
 
-    public void OnTakeDamage(float damageAmount)
+    public void OnTakeDamage(int damageAmount)
     {
-        // Phải chắc chắn nếu đã chết thì KHÔNG nhận thêm dame tạo máu âm và kích hoạt lại Hurt
         if (currentHealth <= 0) return;
         
         currentHealth -= damageAmount;
-        Debug.Log("gây dame vào quái" + damageAmount);
-        if (damepopup != null)
+        // damageText.text = damageAmount.ToString();
+        // Instantiate(damepopup, transform.position, Quaternion.identity);
+        
+        // tạo popup trên đầu enemy
+        Vector3 spawnPosition = transform.position + new Vector3(0, popupHeight, 0);
+        GameObject popupClone = Instantiate(damepopup, spawnPosition, Quaternion.identity, this.transform);
+        TMP_Text textOfClone = popupClone.GetComponentInChildren<TMP_Text>();
+        if (textOfClone != null)
         {
-            float randomX = UnityEngine.Random.Range(-0.3f, 0.3f);
-            Vector3 spawnPosition = transform.position + new Vector3(randomX, popupHeight, 0);
-
-            // 2. Tạo instance của Prefab hiển thị damage và biến nó thành con của Enemy (thêm tham số transform)
-            GameObject damageTextInstance = Instantiate(damepopup, spawnPosition, Quaternion.identity, transform);
-            
-            // Lấy TextMeshPro component từ instance và gán số damage
-            damageTextInstance.GetComponentInChildren<TextMeshProUGUI>().text = damageAmount.ToString();
-             
-            if (anim != null)
-            {
-                anim.Play("normalEnemy"); 
-            }
+            textOfClone.text = damageAmount.ToString();
         }
         if (currentHealth > 0 && enemyHurtState != null)
         {
@@ -88,8 +81,10 @@ public class Enemy : MonoBehaviour
         else 
         {
            enemyStateMachine.ChangeState(enemyDeadState);
+           Destroy(gameObject,1f);
         }
     }
+    
     public virtual void OnDrawGizmos()
     {
         Gizmos.color = Color.green;
