@@ -10396,7 +10396,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Succubus
   enemyData: {fileID: 11400000, guid: 7e359d0ec176eca45aadc7bb607a8781, type: 2}
   startPos: {x: 0, y: 0, z: 0}
-  currentHealth: 10
+  currentHealth: 33
   wallCheck: {fileID: 1168241665}
   ledgeCheck: {fileID: 1286638338}
   playerCheck: {fileID: 1196151453}

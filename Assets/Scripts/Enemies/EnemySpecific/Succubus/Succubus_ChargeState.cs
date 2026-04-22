@@ -21,7 +21,14 @@ public class Succubus_ChargeState : ChargeState
 
         if (performCloseRangeAction)
         {
-            enemyStateMachine.ChangeState(succubus.meleeAttackState);
+            if (Time.time >= succubus.meleeAttackState.lastTimeAttack + succubus.meleeAttackState.attackCoolDown)
+            {
+                enemyStateMachine.ChangeState(succubus.meleeAttackState);
+            }else 
+            {
+               // chưa đủ thời gian sẽ chuyển vào cái này
+                enemyStateMachine.ChangeState(succubus.playerDetectedState);
+            }
         }
         else if (!isDetectingLedge && isDetectingWall)
         {

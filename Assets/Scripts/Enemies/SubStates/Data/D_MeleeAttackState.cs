@@ -10,4 +10,6 @@ public class D_MeleeAttackState : ScriptableObject
     public float knockbackStrength = 10f; // đẩy về bao nhiêu
     
     public LayerMask whatIsPlayer;
+    
+    
 }
