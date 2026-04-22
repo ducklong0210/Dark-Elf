@@ -8,7 +8,7 @@ public class ChargeState : EnemyState
     protected bool isPlayerInMinAgroRange;
     protected bool isDetectingLedge; // mép vực
     protected bool isDetectingWall; // tường
-    protected bool isChargeTimeOver; // thời gian mà quái tới playewr
+    protected bool isChargeTimeOver; // thời gian mà quái tới player
     protected bool performCloseRangeAction;
     
     public ChargeState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName, D_ChargeState stateData) :

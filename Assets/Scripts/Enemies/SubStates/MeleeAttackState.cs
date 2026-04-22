@@ -41,6 +41,9 @@ public class MeleeAttackState : AttackState
     public override void TriggerAttack()
     {
         base.TriggerAttack();
+
+        // if (Time.time < lastTimeAttack + attackCoolDown) return;
+        // lastTimeAttack = Time.time;
         
         Collider2D[] detecedObjects = Physics2D.OverlapCircleAll(attackPosition.position,stateData.attackRadius, stateData.whatIsPlayer );
         foreach (Collider2D obj in detecedObjects)

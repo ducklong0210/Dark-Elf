@@ -18,6 +18,11 @@ public class Succubus_MeleeAttackState : MeleeAttackState
         base.Update();
         if (isAnimationFinished)
         {
+            if (Time.time < lastTimeAttack + attackCoolDown)
+            {
+                enemyStateMachine.ChangeState(succubus.playerDetectedState);
+                return;
+            }
             if (isPlayerIsMinAgroRange)
             {
                 enemyStateMachine.ChangeState(succubus.playerDetectedState);
