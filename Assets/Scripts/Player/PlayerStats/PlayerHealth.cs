@@ -11,21 +11,7 @@ public class PlayerHealth : MonoBehaviour
     public float currentHealthMP;
 
     public PlayerStats playerStats;
-    private static PlayerHealth instance;
     [SerializeField]private GameObject damepopup; // Prefab hiển thị damage (cần gán trong Inspector)
-   
-    public static PlayerHealth gI()
-    {
-        return instance;
-    }
-
-    void Awake()
-    {
-        if (instance == null)
-        {
-            instance = this;
-        }
-    }
     
     // update  hp
     private void Start()
@@ -52,7 +38,6 @@ public class PlayerHealth : MonoBehaviour
         }
         playerStats.UpdateBarHP(currentHealthHP, maxHealthHP);
     }
-
 
     private void Update()
     {
