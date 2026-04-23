@@ -42,20 +42,16 @@ public class MeleeAttackState : AttackState
     {
         base.TriggerAttack();
 
-        // if (Time.time < lastTimeAttack + attackCoolDown) return;
-        // lastTimeAttack = Time.time;
-        
         Collider2D[] detecedObjects = Physics2D.OverlapCircleAll(attackPosition.position,stateData.attackRadius, stateData.whatIsPlayer );
         foreach (Collider2D obj in detecedObjects)
         {
-            Transform root = obj.transform.root;
 
-            IDamageable damage = root.GetComponentInChildren<IDamageable>();
+            IDamageable damage = obj.GetComponent<IDamageable>();
             if (damage != null)
             {
               damage.Damage(stateData.attackDame);
             }
-            IKnockbackable knockback = root.GetComponentInChildren<IKnockbackable>();
+            IKnockbackable knockback = obj.GetComponent<IKnockbackable>();
 
             if (knockback != null)
             {

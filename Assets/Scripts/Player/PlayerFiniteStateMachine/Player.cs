@@ -20,6 +20,7 @@ public class Player : MonoBehaviour
     public Animator anim { get; private set; }
     public Core core { get; private set; }
     public BoxCollider2D MovementCollider { get; private set; }
+    public PlayerHealth playerHealth { get; private set; }
     
     [Header("Movement Stats")] public float runSpeed;
     public float jumpForce;
@@ -51,6 +52,7 @@ public class Player : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         playerCollider = GetComponent<CapsuleCollider2D>();
         MovementCollider = GetComponent<BoxCollider2D>();
+        playerHealth = GetComponent<PlayerHealth>();
         core = GetComponentInChildren<Core>();
         stateMachine = new PlayerStateMachine();
 
@@ -69,34 +71,21 @@ public class Player : MonoBehaviour
     {
         stateMachine.Initialize(idleState);
 
-        // Subscribe event từ Combat — khi bị dame sẽ tự động chuyển sang HurtState
-        if (core.Combat != null)
-        {
-            core.Combat.OnDamaged += OnTakeDamage;
-        }
     }
 
-    private void OnDestroy()
+    // Được gọi tự động bởi Combat
+    public void OnTakeDamage(float damage)
     {
-        // Unsubscribe tránh memory leak
-        if (core.Combat != null)
-        {
-            core.Combat.OnDamaged -= OnTakeDamage;
-        }
-    }
-
-    // Được gọi tự động bởi Combat.OnDamaged event
-    private void OnTakeDamage(float damage)
-    {
-        if (PlayerHealth.gI() == null) return;
-        PlayerHealth.gI().AttackPlayer(damage);
-        if (PlayerHealth.gI().currentHealthHP > 0)
+        if (playerHealth.currentHealthHP <= 0) return;
+        playerHealth.TakeDamage(damage);
+        if (playerHealth.currentHealthHP > 0 && hurtPressed != null)
         {
             stateMachine.ChangeState(hurtState);
         }
         else
         {
             stateMachine.ChangeState(deathState);
+            Destroy(gameObject,1f);
         }
     }
 

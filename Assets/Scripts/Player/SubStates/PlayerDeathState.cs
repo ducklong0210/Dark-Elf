@@ -8,6 +8,7 @@ public class PlayerDeathState : PlayerState
     {
         base.Enter();
         
+        anim.SetTrigger("isDeath");
         
     }
 

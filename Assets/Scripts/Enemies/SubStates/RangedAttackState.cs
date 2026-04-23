@@ -3,10 +3,13 @@ using UnityEngine;
 public class RangedAttackState : AttackState
 {
 
-    protected D_MeleeAttackState stateData;
+    protected D_RangedAttackState stateData;
 
+    protected GameObject projectile;
+    protected Projectile projectileScript;
+    
     public RangedAttackState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName,
-        Transform attackPosition, D_MeleeAttackState stateData) : base(enemy, enemyStateMachine, animBoolName,
+        Transform attackPosition, D_RangedAttackState stateData) : base(enemy, enemyStateMachine, animBoolName,
         attackPosition)
     {
         this.stateData = stateData;
@@ -41,5 +44,9 @@ public class RangedAttackState : AttackState
     {
         base.TriggerAttack();
         
+        // tìm đạn và bắn ra
+        projectile = GameObject.Instantiate(stateData.projectile, attackPosition.position, attackPosition.rotation);
+        projectileScript = projectile.GetComponent<Projectile>();
+        projectileScript.FireProjectile(stateData.projectileSpeed, stateData.projectileTravelDistance, stateData.projectileDamage);
     }
 }
