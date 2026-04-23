@@ -15,7 +15,6 @@ public class Succubus : Enemy
     
     [SerializeField] private D_IdleState idleStateData;
     [SerializeField] private D_MoveState moveStateData;
-    [SerializeField] private D_RangedAttackState rangedAttackStateData;
     [SerializeField] private D_HurtState hurtStateData;
     [SerializeField] private D_DeadState deadStateData;
     [SerializeField] private D_PlayerDetectedState playerDetectedStateData;
@@ -39,7 +38,6 @@ public class Succubus : Enemy
         
         base.enemyIdleState = this.idleState;
         base.enemyMoveState = this.moveState;
-        // Gán để Enemy.Damage() và Enemy.Die() chuyển đúng FSM state
         base.enemyHurtState = this.hurtState;
         base.enemyDeadState = this.deadState;
 

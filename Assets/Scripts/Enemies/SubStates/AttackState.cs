@@ -3,8 +3,8 @@ using UnityEngine;
 public class AttackState : EnemyState
 {
     protected Transform attackPosition;
-    protected bool isAnimationFinished; // kiểm tra xem animation đã kết thúc chưa
-    protected bool isPlayerIsMinAgroRange; // kiểm tra xem player có nằm trong tầm đánh không
+    public bool isAnimationFinished; // kiểm tra xem animation đã kết thúc chưa
+    public bool isPlayerIsMinAgroRange; // kiểm tra xem player có nằm trong tầm đánh không
 
     public float lastTimeAttack;
     public float attackCoolDown = 1.5f; // delay quái đánh 1 lần

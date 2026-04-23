@@ -22,10 +22,10 @@ public class Combat : CoreComponent, IDamageable, IKnockbackable
         Debug.Log(core.transform.parent.name + " Damaged: " + damage);
 
         // Nếu Entity này là Player
-        PlayerHealth playerHealth = core.transform.parent.GetComponent<PlayerHealth>();
-        if (playerHealth != null)
+        Player player = core.transform.parent.GetComponent<Player>();
+        if (player != null)
         {
-            playerHealth.AttackPlayer(damage);
+            player.OnTakeDamage(damage);
         }
 
         // Nếu Entity này là Enemy

@@ -63,8 +63,6 @@ public class Enemy : MonoBehaviour
         if (currentHealth <= 0) return;
         
         currentHealth -= damageAmount;
-        // damageText.text = damageAmount.ToString();
-        // Instantiate(damepopup, transform.position, Quaternion.identity);
         
         // tạo popup trên đầu enemy
         Vector3 spawnPosition = transform.position + new Vector3(0, popupHeight, 0);

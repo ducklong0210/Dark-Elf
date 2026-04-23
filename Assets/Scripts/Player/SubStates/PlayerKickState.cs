@@ -10,10 +10,7 @@ public class PlayerKickState : PlayerState
         base.Enter();
         KickPressed = false;
         isAbilityDone = false;
-        if (player != null)
-        {
-            anim.SetTrigger("isKicking");
-        }
+        anim.SetBool("isKicking", true);
     }
 
     public override void Update()
@@ -53,6 +50,7 @@ public class PlayerKickState : PlayerState
     public override void Exit()
     {
         base.Exit();
+        anim.SetBool("isKicking", false);
     }
 
     public override void AnimationFinishTrigger()

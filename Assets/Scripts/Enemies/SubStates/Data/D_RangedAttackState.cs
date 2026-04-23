@@ -8,4 +8,6 @@ public class D_RangedAttackState : ScriptableObject
     public float projectileDamage = 10f; // sát thương
     public float projectileSpeed = 12f; // Tốc độ
     public float projectileTravelDistance; // khoảng cách
+    
+    
 }
