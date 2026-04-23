@@ -12,46 +12,7 @@
   <component name="ChangeListManager">
     <list default="true" id="5b41b6d3-b63f-4b13-9316-6ab335583a42" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Dark-Elf/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Dark-Elf/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_1/Death.anim" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_1/Death.anim.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_1/Demon_Archer.controller" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_1/Demon_Archer.controller.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_1/FallingDown.anim" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_1/FallingDown.anim.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_1/Hurt.anim" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_1/Hurt.anim.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_1/Idle.anim" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_1/Idle.anim.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_1/JumpStart.anim" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_1/JumpStart.anim.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_1/Kicking.anim" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_1/Kicking.anim.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_1/Run.anim" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_1/Run.anim.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_1/RunAttack.anim" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_1/RunAttack.anim.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Succubus.controller" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Succubus.controller" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Succubus_Attack.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Succubus_Attack.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/MapMain.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/MapMain.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Core/Component/Combat.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Core/Component/Combat.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/Core/Enemy.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/Core/Enemy.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemyMove.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemyMove.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Succubus/Data/Succubus_RangedAttackStateData.asset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Succubus/Data/Succubus_RangedAttackStateData.asset.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Succubus/Succubus.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Succubus/Succubus.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/AttackState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/AttackState.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/Data/D_RangedAttackState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/Data/D_RangedAttackState.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/MeleeAttackState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/MeleeAttackState.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/RangedAttackState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/RangedAttackState.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerFiniteStateMachine/Player.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerFiniteStateMachine/Player.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerStats/PlayerHealth.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerStats/PlayerHealth.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Player/SubStates/PlayerDeathState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Player/SubStates/PlayerDeathState.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Player/SubStates/PlayerKickState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Player/SubStates/PlayerKickState.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/dark-elf.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/dark-elf.md.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/enemy.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/enemy.md.meta" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -63,7 +24,7 @@
     <option name="firstShow" value="false" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="15" />
+    <option name="cachedIndexableFilesCount" value="20" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="Git.Settings">
@@ -247,7 +208,8 @@
       <workItem from="1776664444020" duration="1674000" />
       <workItem from="1776779745549" duration="7887000" />
       <workItem from="1776831357034" duration="6691000" />
-      <workItem from="1776924570138" duration="14056000" />
+      <workItem from="1776924570138" duration="15039000" />
+      <workItem from="1776959390873" duration="1191000" />
     </task>
     <task id="LOCAL-00001" summary="Commit thử">
       <option name="closed" value="true" />
@@ -393,7 +355,31 @@
       <option name="project" value="LOCAL" />
       <updated>1776840437874</updated>
     </task>
-    <option name="localTasksCounter" value="19" />
+    <task id="LOCAL-00019" summary="thêm quái tầm xa , gây sát thương khi trúng mục tiêu">
+      <option name="closed" value="true" />
+      <created>1776958144001</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1776958144001</updated>
+    </task>
+    <task id="LOCAL-00020" summary="thêm text">
+      <option name="closed" value="true" />
+      <created>1776958172762</created>
+      <option name="number" value="00020" />
+      <option name="presentableId" value="LOCAL-00020" />
+      <option name="project" value="LOCAL" />
+      <updated>1776958172762</updated>
+    </task>
+    <task id="LOCAL-00021" summary="thêm text">
+      <option name="closed" value="true" />
+      <created>1776958189612</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1776958189612</updated>
+    </task>
+    <option name="localTasksCounter" value="22" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -440,7 +426,9 @@
     <MESSAGE value="thêm chức năng hurt của player, thêm popup hiển thị sát thương ." />
     <MESSAGE value="thêm popup succbus" />
     <MESSAGE value="thêm thời gian delay tấn công cho enemy" />
-    <option name="LAST_COMMIT_MESSAGE" value="thêm thời gian delay tấn công cho enemy" />
+    <MESSAGE value="thêm quái tầm xa , gây sát thương khi trúng mục tiêu" />
+    <MESSAGE value="thêm text" />
+    <option name="LAST_COMMIT_MESSAGE" value="thêm text" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
