@@ -9,9 +9,10 @@ public class AggressiveWeapon : Weapon
     private List<IDamageable> detectedDamageables = new List<IDamageable>();
     private List<IKnockbackable> detectedKnockbackables = new List<IKnockbackable>();
 
-    protected virtual void Awake()
+    public override void Awake()
     {
         base.Awake();
+        
         if (weaponData is SO_AggressiveWeaponData data)
         {
             aggressiveWeaponData = data;

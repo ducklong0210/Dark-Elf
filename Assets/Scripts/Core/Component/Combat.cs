@@ -5,13 +5,8 @@ public class Combat : CoreComponent, IDamageable, IKnockbackable
 {
     private bool isKnokbackActive;
     private float knokbackStartTime;
-
-    // Entity bên ngoài (Player/Enemy) đăng ký vào đây để nhận thông báo khi bị dame
-    // → Player.cs sẽ subscribe: core.Combat.OnDamaged += OnTakeDamage
-    public event Action<float> OnDamaged;
     public event Action OnDie;
-
-
+    
     public void LogicUpdate()
     {
         CheckKnokback();
@@ -35,7 +30,6 @@ public class Combat : CoreComponent, IDamageable, IKnockbackable
             parentEnemy.OnTakeDamage(damage); // Gọi thẳng hàm xử lý do bạn tạo
         }
 
-        // Đã gửi dame trực tiếp, ta sẽ không cần Event OnDamaged?.Invoke() ở đây nữa để tránh trừ đúp.
     }
    
     public void Die()

@@ -43,7 +43,7 @@ public class Succubus : Enemy
 
     }
 
-    private void Start()
+    public override void Start()
     {
         enemyStateMachine.Initialize(moveState);
     }

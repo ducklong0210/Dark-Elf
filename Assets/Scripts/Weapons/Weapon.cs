@@ -7,7 +7,7 @@ public class Weapon : MonoBehaviour
     protected PlayerAttackState attackState;
     protected Core core;
 
-    protected virtual void Awake()
+    public virtual void Awake()
     {
         anim = GetComponentInParent<Animator>();
         gameObject.SetActive(false);
@@ -21,7 +21,6 @@ public class Weapon : MonoBehaviour
     // Gọi khi Player thoát AttackState
     public virtual void ExitWeapon()
     {
-        
         gameObject.SetActive(false);
     }
 

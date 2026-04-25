@@ -78,7 +78,7 @@ public class Player : MonoBehaviour
     {
         if (playerHealth.currentHealthHP <= 0) return;
         playerHealth.TakeDamage(damage);
-        if (playerHealth.currentHealthHP > 0 && hurtPressed != null)
+        if (playerHealth.currentHealthHP > 0 && hurtState != null)
         {
             stateMachine.ChangeState(hurtState);
         }

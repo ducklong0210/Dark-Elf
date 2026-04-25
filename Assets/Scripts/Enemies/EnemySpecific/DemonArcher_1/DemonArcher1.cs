@@ -46,7 +46,7 @@ public class DemonArcher1 : Enemy
 
     }
 
-    private void Start()
+    public override void Start()
     {
         enemyStateMachine.Initialize(moveState);
     }

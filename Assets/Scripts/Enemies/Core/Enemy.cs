@@ -40,20 +40,20 @@ public class Enemy : MonoBehaviour
         enemyStateMachine = new EnemyStateMachine();
         
     }
-    protected virtual void Start()
+    public virtual void Start()
     {
         currentHealth = enemyData.maxHealth;
         if (enemyIdleState != null)
             enemyStateMachine.Initialize(enemyIdleState);
     }
-    protected virtual void Update()
+    public virtual void Update()
     {
         core.LogicUpdate();
         enemyStateMachine.CurrentState.Update();
         anim.SetFloat("yVelocity", core.Movement.CurrentVelocity.y);
         
     }
-    protected virtual void FixedUpdate()
+    public virtual void FixedUpdate()
     {
         enemyStateMachine.CurrentState.FixedUpdate();
     }

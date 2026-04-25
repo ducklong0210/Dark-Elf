@@ -49,7 +49,5 @@ public class PlayerDetectedState : EnemyState
     public override void FixedUpdate()
     {
         base.FixedUpdate();
-        
     }
-    
 }
