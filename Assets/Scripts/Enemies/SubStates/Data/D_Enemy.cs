@@ -18,7 +18,7 @@ public class D_Enemy : ScriptableObject
 
     public float closeRangeActionDistance = 1f;
 
-    public GameObject hitParticle;
+    // public GameObject hitParticle;
 
     public LayerMask whatIsGround;
     public LayerMask whatIsPlayer;

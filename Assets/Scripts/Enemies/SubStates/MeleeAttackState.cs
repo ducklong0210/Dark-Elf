@@ -2,7 +2,6 @@ using UnityEngine;
 
 public class MeleeAttackState : AttackState
 {
-
     protected D_MeleeAttackState stateData;
 
     public MeleeAttackState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName,
@@ -25,7 +24,6 @@ public class MeleeAttackState : AttackState
     public override void Update()
     {
         base.Update();
-        
     }
 
     public override void FinishAttack()
@@ -45,7 +43,6 @@ public class MeleeAttackState : AttackState
         Collider2D[] detecedObjects = Physics2D.OverlapCircleAll(attackPosition.position,stateData.attackRadius, stateData.whatIsPlayer );
         foreach (Collider2D obj in detecedObjects)
         {
-
             IDamageable damage = obj.GetComponent<IDamageable>();
             if (damage != null)
             {
