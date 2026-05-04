@@ -13,6 +13,7 @@ public class PlayerJumpState : PlayerState
         core.Movement.SetVelocityY(player.jumpForce);
         JumpPressed = false;
         JumpReleased = false;
+        player.audioManager.PlaySFX(player.audioManager.playerJumpClip);
     }
 
     public override void Update()
@@ -37,6 +38,7 @@ public class PlayerJumpState : PlayerState
         {
             core.Movement.SetVelocityY(core.Movement.CurrentVelocity.y * player.jumpCutMultiplier);
             JumpReleased = false;
+            
         }
 
         float speed = Mathf.Abs(player.moveInput.x) * player.runSpeed;

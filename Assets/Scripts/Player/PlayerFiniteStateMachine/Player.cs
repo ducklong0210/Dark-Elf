@@ -21,6 +21,7 @@ public class Player : MonoBehaviour
     public Core core { get; private set; }
     public BoxCollider2D MovementCollider { get; private set; }
     public PlayerHealth playerHealth { get; private set; }
+    public AudioManager audioManager { get; private set; }
     
     [Header("Movement Stats")] public float runSpeed;
     public float jumpForce;
@@ -53,6 +54,7 @@ public class Player : MonoBehaviour
         playerCollider = GetComponent<CapsuleCollider2D>();
         MovementCollider = GetComponent<BoxCollider2D>();
         playerHealth = GetComponent<PlayerHealth>();
+        audioManager = GameObject.FindGameObjectWithTag("Audio").GetComponent<AudioManager>();
         core = GetComponentInChildren<Core>();
         stateMachine = new PlayerStateMachine();
 

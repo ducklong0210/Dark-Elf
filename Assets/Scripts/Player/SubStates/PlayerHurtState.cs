@@ -10,6 +10,7 @@ public class PlayerHurtState : PlayerState
         isAbilityDone = false;
         anim.SetTrigger("isHurt");
         core.Movement.SetVelocityX(0f);
+        player.audioManager.PlaySFX(player.audioManager.playerHurtClip);
     }
 
     public override void Update()
@@ -56,6 +57,7 @@ public class PlayerHurtState : PlayerState
     {
         base.Exit();
         // anim.SetBool("isHurt", false);
+        stateMachine.ChangeState(player.idleState);
     }
 }
 
