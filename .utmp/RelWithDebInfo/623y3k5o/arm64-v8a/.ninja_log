@@ -1,0 +1,12 @@
+# ninja log v5
+2	377	1777898954457742550	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	6b8f802715a33bff
+378	725	1777898954774114540	/Users/nguyenduclong/Documents/GitHub/Dark-Elf/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/623y3k5o/obj/arm64-v8a/libswappywrapper.so	282d4a6a175fb9aa
+1	1815	1777898955888352969	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	65c04a8ce6bd1e3d
+1	1895	1777898955969026922	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	548097848c5c815a
+1	2054	1777898956128259221	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	765bdbca36759cbd
+0	2088	1777898956140889657	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	f332418d2b8af968
+1	2115	1777898956189697918	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	1b5cc7871c9fb8bb
+2	2188	1777898956263535970	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	9e76c5b2957f31b2
+1	2453	1777898956529700962	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	9bb2509e65d1835a
+0	2678	1777898956751189658	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	674e252dddc414e7
+2678	2862	1777898956939019344	/Users/nguyenduclong/Documents/GitHub/Dark-Elf/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/623y3k5o/obj/arm64-v8a/libgame.so	252f5f6e6dc9a4fb

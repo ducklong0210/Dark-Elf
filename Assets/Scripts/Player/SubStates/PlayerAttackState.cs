@@ -39,12 +39,12 @@ public class PlayerAttackState : PlayerState
         else
         {
             // Đứng yên → Normal Attack
-        core.Movement.SetVelocityX(0f);
-        
+            core.Movement.SetVelocityX(0f);
             isRunningAttack = false;
             anim.SetBool("isRunningAttack", false);
             anim.SetBool("isAttacking", true);
         }
+        player.audioManager.PlaySFX(player.audioManager.playerAttackClip);
     }
 
     public override void Update()

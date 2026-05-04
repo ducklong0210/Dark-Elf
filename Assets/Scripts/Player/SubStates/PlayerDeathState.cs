@@ -9,7 +9,7 @@ public class PlayerDeathState : PlayerState
         base.Enter();
         
         anim.SetTrigger("isDeath");
-        
+        player.audioManager.PlaySFX(player.audioManager.playerDeathClip);
     }
 
     public override void Update()

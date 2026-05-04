@@ -51,6 +51,7 @@ public class PlayerKickState : PlayerState
     {
         base.Exit();
         anim.SetBool("isKicking", false);
+        stateMachine.ChangeState(player.idleState);
     }
 
     public override void AnimationFinishTrigger()
