@@ -4,7 +4,7 @@ using UnityEngine.Audio;
 public class AudioManager : MonoBehaviour
 {
     //tạo biến lưu trữ audio source
-    
+
     public AudioSource audioSource;
     public AudioSource vfxmusicSource;
     public AudioMixer mainMixer;
@@ -12,42 +12,45 @@ public class AudioManager : MonoBehaviour
     // tạo biến lưu trữ audio clip
 
     public AudioClip musicClip;
+
     public AudioClip coinClip;
+
     // audio player
     public AudioClip playerHurtClip;
     public AudioClip playerAttackClip;
     public AudioClip playerDeathClip;
     public AudioClip playerJumpClip;
+
     public AudioClip playerRunClip;
+
     // audio enemy
     public AudioClip enemyAttackClip;
     public AudioClip enemyHurtClip;
     public AudioClip enemyDeathClip;
     public AudioClip enemyThrowingClip;
-    
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         // audioSource = GetComponent<AudioSource>();
         audioSource.clip = musicClip;
         audioSource.Play();
-        
+
         LoadSettings();
     }
 
     // Update is called once per frame
     void Update()
     {
-        
     }
 
     public void StartRunPlayer()
     {
-        if(!playerRunning.isPlaying){
+        if (!playerRunning.isPlaying)
+        {
             playerRunning.clip = playerRunClip;
             playerRunning.Play();
-        playerRunning.loop = true;
-        
+            playerRunning.loop = true;
         }
     }
 
@@ -55,37 +58,40 @@ public class AudioManager : MonoBehaviour
     {
         playerRunning.Stop();
     }
+
     // gọi để phát hiệu ứng âm thanh
     public void PlaySFX(AudioClip clip)
     {
         if (clip == null) return;
-        vfxmusicSource.PlayOneShot(clip);// được phép đè lên nhau
+        vfxmusicSource.PlayOneShot(clip); // được phép đè lên nhau
     }
 
     public void SetMusicVolume(float volume)
     {
-        mainMixer.SetFloat("MusicVolume", Mathf.Log10(volume) * 20);
+        Debug.Log("Đang chỉnh Volume: " + volume);
+        float dB = Mathf.Log10(volume) * 20;
+        mainMixer.SetFloat("MusicVolume", dB);
         PlayerPrefs.SetFloat("MusicVolume", volume);
-        
+        PlayerPrefs.Save();
     }
 
     public void SetVFXVolume(float volume)
     {
-        mainMixer.SetFloat("VFXVolume", Mathf.Log10(volume) * 20);
+        Debug.Log("Đang chỉnh VFX: " + volume);
+        float dB = Mathf.Log10(volume) * 20;
+        mainMixer.SetFloat("VFXVolume", dB);
         PlayerPrefs.SetFloat("VFXVolume", volume);
+        PlayerPrefs.Save();
     }
 
     private void LoadSettings()
     {
-        if (PlayerPrefs.HasKey("MusicVolume"))
-        {
-            mainMixer.SetFloat("MusicVolume", PlayerPrefs.GetFloat("MusicVolume"));
-        }
+        // Load Music
+        float musicVol = PlayerPrefs.GetFloat("MusicVolume", 0.75f); // Mặc định 0.75 nếu chưa có dữ liệu
+        SetMusicVolume(musicVol);
 
-        if (PlayerPrefs.HasKey("VFXVolume"))
-        {
-            mainMixer.SetFloat("VFXVolume", PlayerPrefs.GetFloat("VFXVolume"));
-        }
+        // Load VFX
+        float vfxVol = PlayerPrefs.GetFloat("VFXVolume", 0.75f);
+        SetVFXVolume(vfxVol);
     }
-    
 }
