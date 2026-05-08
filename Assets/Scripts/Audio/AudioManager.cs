@@ -3,8 +3,9 @@ using UnityEngine.Audio;
 
 public class AudioManager : MonoBehaviour
 {
+    public static AudioManager instance;
+    
     //tạo biến lưu trữ audio source
-
     public AudioSource audioSource;
     public AudioSource vfxmusicSource;
     public AudioMixer mainMixer;
@@ -29,13 +30,31 @@ public class AudioManager : MonoBehaviour
     public AudioClip enemyDeathClip;
     public AudioClip enemyThrowingClip;
 
+    void Awake()
+    {
+        if (instance == null)
+        {
+            instance = this;
+            DontDestroyOnLoad(gameObject);
+        }
+        else
+        {
+            if (this.musicClip != null && this.musicClip != instance.audioSource.clip)
+            {
+                instance.ChangeBackgroundMusic(this.musicClip); 
+            }
+            Destroy(gameObject);
+        }
+    }
+    
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        if(audioSource.clip != musicClip){
         // audioSource = GetComponent<AudioSource>();
         audioSource.clip = musicClip;
         audioSource.Play();
-
+        }
         LoadSettings();
     }
 
@@ -64,6 +83,13 @@ public class AudioManager : MonoBehaviour
     {
         if (clip == null) return;
         vfxmusicSource.PlayOneShot(clip); // được phép đè lên nhau
+    }
+
+    public void ChangeBackgroundMusic(AudioClip clipNew)
+    {
+        audioSource.Stop();
+        audioSource.clip = clipNew;
+        audioSource.Play();
     }
 
     public void SetMusicVolume(float volume)

@@ -6,6 +6,7 @@ public class Player : MonoBehaviour
     [Header("State Machine")]
     // Các trạng thái của nhân vật trong FSM
     public PlayerStateMachine stateMachine;
+
     public PlayerIdleState idleState { get; private set; }
     public PlayerJumpState jumpState { get; private set; }
     public PlayerRunState runState { get; private set; }
@@ -14,15 +15,14 @@ public class Player : MonoBehaviour
     public PlayerHurtState hurtState { get; private set; }
     public PlayerDeathState deathState { get; private set; }
 
-    [Header("Components")] 
-    public Rigidbody2D rb { get; private set; }
+    [Header("Components")] public Rigidbody2D rb { get; private set; }
     public CapsuleCollider2D playerCollider { get; private set; }
     public Animator anim { get; private set; }
     public Core core { get; private set; }
     public BoxCollider2D MovementCollider { get; private set; }
     public PlayerHealth playerHealth { get; private set; }
     public AudioManager audioManager { get; private set; }
-    
+
     [Header("Movement Stats")] public float runSpeed;
     public float jumpForce;
     public float jumpCutMultiplier = 0.5f; // Hệ số giảm lực nhảy khi thả nút nhảy
@@ -39,12 +39,15 @@ public class Player : MonoBehaviour
     public bool kickPressed;
 
     [Header("Attack")] public bool isAttacking;
-    
+
     [Header("Gravity")]
     // Trọng lực thay đổi để tạo cảm giác nhảy mượt thay vì chỉnh trong inspector
     public float normalGravity;
+
     public float jumpGravity;
     public float fallGravity;
+
+    private Player player;
 
     // Khởi tạo các component
     private void Awake()
@@ -72,11 +75,10 @@ public class Player : MonoBehaviour
     private void Start()
     {
         stateMachine.Initialize(idleState);
-
     }
 
     // Được gọi tự động bởi Combat
-    public void OnTakeDamage(float damage)
+    public void OnTakeDamage(int damage)
     {
         if (playerHealth.currentHealthHP <= 0) return;
         playerHealth.TakeDamage(damage);
@@ -87,7 +89,7 @@ public class Player : MonoBehaviour
         else
         {
             stateMachine.ChangeState(deathState);
-            Destroy(gameObject,1f);
+            // Destroy(gameObject,1f);
         }
     }
 
@@ -124,5 +126,17 @@ public class Player : MonoBehaviour
         {
             rb.gravityScale = normalGravity;
         }
+    }
+
+    public void SaveDataPlayer()
+    {
+        SaveManager.instance.currentPlayerData.x = transform.position.x;
+        SaveManager.instance.currentPlayerData.y = transform.position.y;
+        SaveManager.instance.currentPlayerData.z = transform.position.z;
+
+        SaveManager.instance.currentPlayerData.level = UnityEngine.SceneManagement.SceneManager.GetActiveScene().buildIndex;
+        // lưu lại data
+        SaveManager.instance.SavePlayerData();
+        Debug.Log("Lưu daata thành công");
     }
 }

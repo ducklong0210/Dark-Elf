@@ -1,11 +1,31 @@
+using System.IO;
 using UnityEngine;
 
 public class SaveManager : MonoBehaviour
 {
+    public static SaveManager instance;
+    
+    public PlayerData currentPlayerData;
+
+    public string filePathData;
+
+    void Awake()
+    {
+        if (instance == null)
+        {
+            instance = this;
+            DontDestroyOnLoad(gameObject);
+            filePathData = Application.persistentDataPath + "/PlayerSaveData.dat";
+        }
+        else
+        {
+            Destroy(gameObject);
+        }
+    }
+    
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
     }
 
     // Update is called once per frame
@@ -13,4 +33,43 @@ public class SaveManager : MonoBehaviour
     {
         
     }
+
+    // khởi taạo nhân vật mới
+    public void CreateNewPlayer()
+    {
+        currentPlayerData = new PlayerData();
+        currentPlayerData.hpMax = 110;
+        currentPlayerData.mpMax = 120;
+        currentPlayerData.currentHP = currentPlayerData.hpMax;
+        currentPlayerData.currentMP = currentPlayerData.mpMax;
+        currentPlayerData.coins = 0;
+
+        currentPlayerData.x = -40f;
+        currentPlayerData.y = 1f;
+        currentPlayerData.z = 0f;
+        
+        LevelManager.instance.LoadScene("MapMain");
+        
+        Debug.Log(" đã tạo player");
+    }
+
+    public void SavePlayerData()
+    {
+        // chuyển data thành chuổi json
+        string data = JsonUtility.ToJson(currentPlayerData);
+        // Ghi chuỗi vào ổ cứng
+        File.WriteAllText(filePathData, data);
+        Debug.Log(" Viết data vào game " + data);
+    }
+
+    public void LoadPlayerData()
+    {
+        if(File.Exists(filePathData))
+        { 
+            currentPlayerData = JsonUtility.FromJson<PlayerData>(File.ReadAllText(filePathData));
+         
+            LevelManager.instance.LoadSceneByIndex(currentPlayerData.level);
+        }
+    }
+    
 }
