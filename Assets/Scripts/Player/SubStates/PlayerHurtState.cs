@@ -56,8 +56,6 @@ public class PlayerHurtState : PlayerState
     public override void Exit()
     {
         base.Exit();
-        // anim.SetBool("isHurt", false);
-        stateMachine.ChangeState(player.idleState);
     }
 }
 

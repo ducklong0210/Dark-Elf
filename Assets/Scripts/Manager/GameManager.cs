@@ -12,9 +12,11 @@ public class GameManager : MonoBehaviour
     
     // button game mobile
     public GameObject btnControl;
-    
+    private Player player;
     public void Start()
     {
+        
+        
         if (Application.isMobilePlatform)
         {
             btnControl.SetActive(true);
@@ -31,6 +33,7 @@ public class GameManager : MonoBehaviour
         GamePlay();
     }
 
+  
     public void GamePlay()
     {
         if (Input.GetKeyDown(KeyCode.Escape))
@@ -62,6 +65,14 @@ public class GameManager : MonoBehaviour
         isPaused = true;
         Time.timeScale = 0;
     }
+    public void ReturnToMainMenu()
+    {
+        ResumeGame();
+        if (LevelManager.instance != null)
+        {
+            LevelManager.instance.LoadScene("MainMenu"); // Đổi tên thành Scene Menu
+        }
+    }
     public void QuitGame()
     {
         Debug.Log("Game is exiting...");
@@ -70,6 +81,16 @@ public class GameManager : MonoBehaviour
 
     public void OnApplicationQuit()
     {
+        player = FindObjectOfType<Player>();
+        
+        if(player != null){
+        player.SaveDataPlayer();
         Debug.Log("Lưu game ");
+        
+        }
+        else
+        {
+            Debug.Log("Lưu k thành công....");
+        }
     }
 }
