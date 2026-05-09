@@ -6,7 +6,7 @@ public class Combat : CoreComponent, IDamageable, IKnockbackable
     private bool isKnokbackActive;
     private float knokbackStartTime;
     public event Action OnDie;
-    
+
     public void LogicUpdate()
     {
         CheckKnokback();
@@ -29,9 +29,8 @@ public class Combat : CoreComponent, IDamageable, IKnockbackable
         {
             parentEnemy.OnTakeDamage(damage); // Gọi thẳng hàm xử lý do bạn tạo
         }
-
     }
-   
+
     public void Die()
     {
         OnDie?.Invoke();
@@ -51,7 +50,7 @@ public class Combat : CoreComponent, IDamageable, IKnockbackable
         {
             isKnokbackActive = false;
             core.Movement.CanSetVelocity = true;
-            
+
             // tránh việc bị đẩy lùi quá xa
             core.Movement.SetVelocityZero();
         }

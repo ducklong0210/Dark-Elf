@@ -4,7 +4,8 @@ public class DemonArcher1_MoveState : MoveState
 {
     private DemonArcher1 demonArcher1;
 
-    public DemonArcher1_MoveState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName, D_MoveState stateData, DemonArcher1 demonArcher1) : base(enemy, enemyStateMachine, animBoolName, stateData)
+    public DemonArcher1_MoveState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName,
+        D_MoveState stateData, DemonArcher1 demonArcher1) : base(enemy, enemyStateMachine, animBoolName, stateData)
     {
         this.demonArcher1 = demonArcher1;
     }
@@ -32,5 +33,4 @@ public class DemonArcher1_MoveState : MoveState
     {
         base.FixedUpdate();
     }
-
 }

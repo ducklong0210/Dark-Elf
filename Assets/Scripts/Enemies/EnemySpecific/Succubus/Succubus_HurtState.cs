@@ -4,7 +4,8 @@ public class Succubus_HurtState : HurtState
 {
     private Succubus succubus;
 
-    public Succubus_HurtState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName, D_HurtState stateData,
+    public Succubus_HurtState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName,
+        D_HurtState stateData,
         Succubus succubus) : base(enemy, enemyStateMachine, animBoolName, stateData)
     {
         this.succubus = succubus;

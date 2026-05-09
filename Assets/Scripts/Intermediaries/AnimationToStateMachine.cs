@@ -19,5 +19,4 @@ public class AnimationToStateMachine : MonoBehaviour
         else
             Debug.LogWarning("AnimationToStateMachine: attackState chưa được gán!");
     }
-    
 }

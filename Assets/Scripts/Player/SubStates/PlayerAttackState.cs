@@ -4,12 +4,12 @@ public class PlayerAttackState : PlayerState
 {
     private Weapon weapon;
     private bool isRunningAttack;
-    
+
     private float velocityToSet;
     private bool setVelocity;
     private bool shouldCheckFlip;
 
-    public PlayerAttackState(Player player,PlayerStateMachine stateMachine, Weapon weapon) : base(player,stateMachine)
+    public PlayerAttackState(Player player, PlayerStateMachine stateMachine, Weapon weapon) : base(player, stateMachine)
     {
         this.weapon = weapon;
         // khởi tạo weapon
@@ -44,6 +44,7 @@ public class PlayerAttackState : PlayerState
             anim.SetBool("isRunningAttack", false);
             anim.SetBool("isAttacking", true);
         }
+
         player.audioManager.PlaySFX(player.audioManager.playerAttackClip);
     }
 

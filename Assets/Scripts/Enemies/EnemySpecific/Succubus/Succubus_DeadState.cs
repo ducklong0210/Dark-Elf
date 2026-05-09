@@ -4,7 +4,8 @@ public class Succubus_DeadState : DeadState
 {
     private Succubus succubus;
 
-    public Succubus_DeadState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName, D_DeadState stateData,
+    public Succubus_DeadState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName,
+        D_DeadState stateData,
         Succubus succubus) : base(enemy, enemyStateMachine, animBoolName, stateData)
     {
         this.succubus = succubus;
@@ -13,7 +14,6 @@ public class Succubus_DeadState : DeadState
     public override void Enter()
     {
         base.Enter();
-        
     }
 
     public override void Update()
@@ -30,5 +30,4 @@ public class Succubus_DeadState : DeadState
     {
         base.Exit();
     }
-    
 }

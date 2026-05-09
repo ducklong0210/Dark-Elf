@@ -13,7 +13,6 @@ public class PlayerData
     public float x;
     public float y;
     public float z;
-    
-    public int level;
 
+    public int level;
 }

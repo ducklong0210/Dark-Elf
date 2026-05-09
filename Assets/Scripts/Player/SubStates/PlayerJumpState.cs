@@ -3,8 +3,10 @@ using UnityEngine;
 
 public class PlayerJumpState : PlayerState
 {
-    public PlayerJumpState(Player player,PlayerStateMachine stateMachine) : base(player,stateMachine) { }
-    
+    public PlayerJumpState(Player player, PlayerStateMachine stateMachine) : base(player, stateMachine)
+    {
+    }
+
 
     public override void Enter()
     {
@@ -20,7 +22,7 @@ public class PlayerJumpState : PlayerState
     {
         base.Update();
         player.ApplyVariableGravity();
-        
+
         int xInput = Mathf.RoundToInt(player.moveInput.x);
         core.Movement.CheckIfShouldFlip(xInput);
 
@@ -38,7 +40,6 @@ public class PlayerJumpState : PlayerState
         {
             core.Movement.SetVelocityY(core.Movement.CurrentVelocity.y * player.jumpCutMultiplier);
             JumpReleased = false;
-            
         }
 
         float speed = Mathf.Abs(player.moveInput.x) * player.runSpeed;

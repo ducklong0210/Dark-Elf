@@ -24,6 +24,7 @@ public class Succubus_PlayerDetectedState : PlayerDetectedState
             {
                 enemyStateMachine.ChangeState(succubus.meleeAttackState);
             }
+
             return;
         }
         else if (performLongRangeAction)
@@ -44,7 +45,6 @@ public class Succubus_PlayerDetectedState : PlayerDetectedState
     public override void FixedUpdate()
     {
         base.FixedUpdate();
-        
     }
 
     public override void Exit()

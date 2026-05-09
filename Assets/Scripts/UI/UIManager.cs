@@ -2,16 +2,19 @@ using UnityEngine;
 
 public class UIManager : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public void OnClickNewGame()
     {
-        
+        // Gọi thông qua instance thì dù bản A hay B đang sống nó vẫn tìm đúng
+        SaveManager.instance.CreateNewPlayer();
     }
 
-    // Update is called once per frame
-    void Update()
+    public void OnClickContinue()
     {
-        
+        SaveManager.instance.LoadPlayerData();
     }
-    
+
+    public void OnClickQuit()
+    {
+        Application.Quit();
+    }
 }

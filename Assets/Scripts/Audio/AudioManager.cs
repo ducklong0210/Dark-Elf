@@ -4,7 +4,7 @@ using UnityEngine.Audio;
 public class AudioManager : MonoBehaviour
 {
     public static AudioManager instance;
-    
+
     //tạo biến lưu trữ audio source
     public AudioSource audioSource;
     public AudioSource vfxmusicSource;
@@ -41,20 +41,23 @@ public class AudioManager : MonoBehaviour
         {
             if (this.musicClip != null && this.musicClip != instance.audioSource.clip)
             {
-                instance.ChangeBackgroundMusic(this.musicClip); 
+                instance.ChangeBackgroundMusic(this.musicClip);
             }
+
             Destroy(gameObject);
         }
     }
-    
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        if(audioSource.clip != musicClip){
-        // audioSource = GetComponent<AudioSource>();
-        audioSource.clip = musicClip;
-        audioSource.Play();
+        if (audioSource.clip != musicClip)
+        {
+            // audioSource = GetComponent<AudioSource>();
+            audioSource.clip = musicClip;
+            audioSource.Play();
         }
+
         LoadSettings();
     }
 

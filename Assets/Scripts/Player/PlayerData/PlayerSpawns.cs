@@ -20,7 +20,6 @@ public class PlayerSpawns : MonoBehaviour
 
     public void SpawnPlayer()
     {
-        
         Vector3 spawnPosition = playerSpawnPoint.position;
 
         if (SaveManager.instance != null && SaveManager.instance.currentPlayerData != null)
@@ -43,6 +42,5 @@ public class PlayerSpawns : MonoBehaviour
             camScript.Follow = player.transform;
             Debug.Log("Đã gán Player vào Camera thành công!");
         }
-        
     }
 }

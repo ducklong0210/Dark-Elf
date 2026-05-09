@@ -3,20 +3,22 @@ using UnityEngine;
 public class IdleState : EnemyState
 {
     protected D_IdleState stateData;
-    
+
     protected bool flipAfterIdle; // lật mặt sau khi đứng yên
     protected bool isIdleTimeOver; // thời gian đứng yên đã hết
     protected bool isPlayerInMinAgroRange;
-    
+
     protected float idleTime;
-    protected EnemyState stateAfterIdle;// lưu trạng thái tieps theo
-    public IdleState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName, D_IdleState stateData) : base(enemy,
-        enemyStateMachine,animBoolName)
+    protected EnemyState stateAfterIdle; // lưu trạng thái tieps theo
+
+    public IdleState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName, D_IdleState stateData) :
+        base(enemy,
+            enemyStateMachine, animBoolName)
     {
         this.stateData = stateData;
     }
-    
-    
+
+
     public override void Enter()
     {
         base.Enter();
@@ -33,7 +35,7 @@ public class IdleState : EnemyState
             core.Movement.Flip();
         }
     }
-    
+
     public override void Update()
     {
         base.Update();
@@ -58,6 +60,7 @@ public class IdleState : EnemyState
         flipAfterIdle = flip;
         stateAfterIdle = nextState;
     }
+
     // Random thời gian đứng yên dựa vào Data 
     private void SetRandomIdleTime()
     {

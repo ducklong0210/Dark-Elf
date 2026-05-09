@@ -8,7 +8,7 @@ public class MeleeAttackState : AttackState
         Transform attackPosition, D_MeleeAttackState stateData) : base(enemy, enemyStateMachine, animBoolName,
         attackPosition)
     {
-        this.stateData = stateData;    
+        this.stateData = stateData;
     }
 
     public override void Enter()
@@ -20,7 +20,7 @@ public class MeleeAttackState : AttackState
     {
         base.Exit();
     }
-    
+
     public override void Update()
     {
         base.Update();
@@ -40,19 +40,22 @@ public class MeleeAttackState : AttackState
     {
         base.TriggerAttack();
 
-        Collider2D[] detecedObjects = Physics2D.OverlapCircleAll(attackPosition.position,stateData.attackRadius, stateData.whatIsPlayer );
+        Collider2D[] detecedObjects =
+            Physics2D.OverlapCircleAll(attackPosition.position, stateData.attackRadius, stateData.whatIsPlayer);
         foreach (Collider2D obj in detecedObjects)
         {
             IDamageable damage = obj.GetComponent<IDamageable>();
             if (damage != null)
             {
-              damage.Damage(stateData.attackDame);
+                damage.Damage(stateData.attackDame);
             }
+
             IKnockbackable knockback = obj.GetComponent<IKnockbackable>();
 
             if (knockback != null)
             {
-                knockback.Knockback(stateData.knocknackAngle,stateData.knockbackStrength,core.Movement.FacingDirection);
+                knockback.Knockback(stateData.knocknackAngle, stateData.knockbackStrength,
+                    core.Movement.FacingDirection);
             }
         }
     }

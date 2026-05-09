@@ -4,5 +4,5 @@ using UnityEngine;
 public class D_PlayerDetectedState : ScriptableObject
 {
     // phát hiện player
-    public float longRangeActionTime = 1.5f; 
+    public float longRangeActionTime = 1.5f;
 }

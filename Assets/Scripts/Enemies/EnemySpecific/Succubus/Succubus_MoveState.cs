@@ -3,8 +3,9 @@ using UnityEngine;
 public class Succubus_MoveState : MoveState
 {
     private Succubus succubus;
-    
-    public Succubus_MoveState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName, D_MoveState stateData, Succubus succubus) : base(enemy, enemyStateMachine, animBoolName, stateData)
+
+    public Succubus_MoveState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName,
+        D_MoveState stateData, Succubus succubus) : base(enemy, enemyStateMachine, animBoolName, stateData)
     {
         this.succubus = succubus;
     }
@@ -22,7 +23,6 @@ public class Succubus_MoveState : MoveState
         {
             enemyStateMachine.ChangeState(succubus.playerDetectedState);
         }
-        
     }
 
     public override void FixedUpdate()
