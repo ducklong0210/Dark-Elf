@@ -37,8 +37,9 @@ public class MoveState : EnemyState
             ChangeToIdleState();
             return;
         }
-        
-        if (core.Movement.FacingDirection == 1 && enemy.transform.position.x >= enemy.startPos.x + stateData.moveDistance)
+
+        if (core.Movement.FacingDirection == 1 &&
+            enemy.transform.position.x >= enemy.startPos.x + stateData.moveDistance)
         {
             ChangeToIdleState();
             if (enemy.transform.position.x > rightBound || enemy.transform.position.x < leftBound)
@@ -47,7 +48,8 @@ public class MoveState : EnemyState
                 CheckAndPointToHome();
             }
         }
-        else if (core.Movement.FacingDirection == -1 && enemy.transform.position.x <= enemy.startPos.x - stateData.moveDistance)
+        else if (core.Movement.FacingDirection == -1 &&
+                 enemy.transform.position.x <= enemy.startPos.x - stateData.moveDistance)
         {
             ChangeToIdleState();
             if (enemy.transform.position.x > rightBound || enemy.transform.position.x < leftBound)
@@ -56,7 +58,6 @@ public class MoveState : EnemyState
                 CheckAndPointToHome();
             }
         }
-        
     }
 
     public override void FixedUpdate()

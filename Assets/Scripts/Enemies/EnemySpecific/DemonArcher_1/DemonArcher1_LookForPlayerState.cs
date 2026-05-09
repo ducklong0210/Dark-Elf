@@ -5,7 +5,10 @@ public class DemonArcher1_LookForPlayerState : LookForPlayerState
     private DemonArcher1 demonArcher1;
     private float checkTime = 0.2f;
     private float lastCheckTime; // mốc tgian cuối cùng khi thấy player
-    public DemonArcher1_LookForPlayerState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName, D_LookForPlayerState stateData, DemonArcher1 demonArcher1) : base(enemy, enemyStateMachine, animBoolName, stateData)
+
+    public DemonArcher1_LookForPlayerState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName,
+        D_LookForPlayerState stateData, DemonArcher1 demonArcher1) : base(enemy, enemyStateMachine, animBoolName,
+        stateData)
     {
         this.demonArcher1 = demonArcher1;
     }
@@ -18,7 +21,7 @@ public class DemonArcher1_LookForPlayerState : LookForPlayerState
     public override void Update()
     {
         base.Update();
-        
+
         // tìm người chơi theo khoảng thời gian
         if (Time.time >= lastCheckTime + checkTime)
         {
@@ -44,5 +47,4 @@ public class DemonArcher1_LookForPlayerState : LookForPlayerState
     {
         base.FixedUpdate();
     }
-
 }

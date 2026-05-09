@@ -5,7 +5,9 @@ public class Succubus_LookForPlayerState : LookForPlayerState
     private Succubus succubus;
     private float checkTime = 0.2f;
     private float lastCheckTime; // mốc tgian cuối cùng khi thấy player
-    public Succubus_LookForPlayerState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName, D_LookForPlayerState stateData,
+
+    public Succubus_LookForPlayerState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName,
+        D_LookForPlayerState stateData,
         Succubus succubus) : base(enemy, enemyStateMachine, animBoolName, stateData)
     {
         this.succubus = succubus;
@@ -39,7 +41,6 @@ public class Succubus_LookForPlayerState : LookForPlayerState
     public override void FixedUpdate()
     {
         base.FixedUpdate();
-        
     }
 
     public override void Exit()

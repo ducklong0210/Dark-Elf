@@ -12,7 +12,7 @@ public class AggressiveWeapon : Weapon
     public override void Awake()
     {
         base.Awake();
-        
+
         if (weaponData is SO_AggressiveWeaponData data)
         {
             aggressiveWeaponData = data;
@@ -43,7 +43,8 @@ public class AggressiveWeapon : Weapon
         // đẩy lùi
         foreach (IKnockbackable target in detectedKnockbackables.ToList())
         {
-            target.Knockback(attackDetails.knockbackAngle, attackDetails.knockbackStrength, core.Movement.FacingDirection);
+            target.Knockback(attackDetails.knockbackAngle, attackDetails.knockbackStrength,
+                core.Movement.FacingDirection);
         }
     }
 

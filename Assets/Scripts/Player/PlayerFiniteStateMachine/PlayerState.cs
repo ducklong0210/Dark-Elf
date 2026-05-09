@@ -7,6 +7,7 @@ public abstract class PlayerState : IState
     protected Core core;
     protected Animator anim;
     protected bool isAbilityDone;
+
     protected bool JumpPressed
     {
         get => player.jumpPressed;
@@ -36,7 +37,7 @@ public abstract class PlayerState : IState
         get => player.runPressed;
     }
 
-    public PlayerState(Player player,PlayerStateMachine stateMachine)
+    public PlayerState(Player player, PlayerStateMachine stateMachine)
     {
         this.player = player;
         this.anim = player.anim;
@@ -59,6 +60,7 @@ public abstract class PlayerState : IState
     public virtual void FixedUpdate()
     {
     }
+
     public virtual void AnimationFinishTrigger()
     {
         isAbilityDone = true;

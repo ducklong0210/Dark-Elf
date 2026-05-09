@@ -2,17 +2,17 @@ using UnityEngine;
 
 public class DeleteTextPopup : MonoBehaviour
 {
-    [SerializeField]private float destructTime; //
+    [SerializeField] private float destructTime; //
     private float timer;
 
     public void Start()
     {
-         timer = destructTime;
+        timer = destructTime;
     }
 
     public void Update()
     {
         timer -= Time.deltaTime;
-        if(timer <=0) Destroy(gameObject);
+        if (timer <= 0) Destroy(gameObject);
     }
 }

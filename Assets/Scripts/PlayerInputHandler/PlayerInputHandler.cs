@@ -3,8 +3,7 @@ using UnityEngine.InputSystem;
 
 public class PlayerInputHandler : MonoBehaviour
 {
-    [Header("UI Components")]
-    public Joystick Joystick;
+    [Header("UI Components")] public Joystick Joystick;
     private Player player;
     private PlayerInput playerInput;
 
@@ -19,7 +18,7 @@ public class PlayerInputHandler : MonoBehaviour
     {
         JoyStickInput();
     }
-    
+
     // Joy Stick di chuyển ngang ở trên màn hình
     private void JoyStickInput()
     {
@@ -39,7 +38,7 @@ public class PlayerInputHandler : MonoBehaviour
             }
         }
     }
-    
+
     // Hàm này setup cái player input ở inspector
     public void OnMove(InputValue inputValue)
     {
@@ -83,19 +82,19 @@ public class PlayerInputHandler : MonoBehaviour
             player.kickPressed = false;
         }
     }
-    
+
     // Khi Click vào nút bấm trên màn hình
     public void ClickBtnAttack()
     {
         player.attackPressed = true;
     }
-    
+
     public void ClickBtnJump()
     {
         player.jumpPressed = true;
         player.jumpReleased = false;
     }
-    
+
     public void ClickBtnKick()
     {
         player.kickPressed = true;

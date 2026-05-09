@@ -11,6 +11,7 @@ public class WeaponAnimationToWeapon : MonoBehaviour
         {
             weapon = GetComponentInChildren<Weapon>(true);
         }
+
         if (weapon == null)
         {
             Debug.LogError($"\n→ Chưa tìm thấy Weapon! ");
@@ -34,13 +35,13 @@ public class WeaponAnimationToWeapon : MonoBehaviour
     {
         if (weapon != null) weapon.AnimationStartMovementTrigger();
     }
-    
+
     //  dừng di chuyển
     public void AnimationStopMovementTrigger()
     {
         if (weapon != null) weapon.AnimationStopMovementTrigger();
     }
-    
+
     public void AnimationTurnOffFlipTrigger()
     {
         if (weapon != null) weapon.AnimationTurnOffFlipTrigger();

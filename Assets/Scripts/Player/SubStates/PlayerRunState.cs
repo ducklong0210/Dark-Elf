@@ -2,7 +2,9 @@ using UnityEngine;
 
 public class PlayerRunState : PlayerState
 {
-    public PlayerRunState(Player player,PlayerStateMachine stateMachine) : base(player,stateMachine) { }
+    public PlayerRunState(Player player, PlayerStateMachine stateMachine) : base(player, stateMachine)
+    {
+    }
 
     public override void Enter()
     {
@@ -14,28 +16,30 @@ public class PlayerRunState : PlayerState
     public override void Update()
     {
         base.Update();
-        
+
         int xInput = Mathf.RoundToInt(player.moveInput.x);
         core.Movement.CheckIfShouldFlip(xInput);
         if (AttackPressed)
         {
-            AttackPressed = false; 
+            AttackPressed = false;
             stateMachine.ChangeState(player.attackState);
             return;
         }
-        
+
         if (KickPressed)
         {
-            KickPressed = false; 
+            KickPressed = false;
             stateMachine.ChangeState(player.kickState);
             return;
         }
+
         if (JumpPressed && core.CollisionSenses.Ground)
         {
             stateMachine.ChangeState(player.jumpState);
             player.audioManager.StopRunPlayer();
             return;
         }
+
         if (Mathf.Abs(player.moveInput.x) < 0.1f)
         {
             stateMachine.ChangeState(player.idleState);
@@ -56,5 +60,4 @@ public class PlayerRunState : PlayerState
         player.audioManager.StopRunPlayer();
         anim.SetBool("isRunning", false);
     }
-
 }

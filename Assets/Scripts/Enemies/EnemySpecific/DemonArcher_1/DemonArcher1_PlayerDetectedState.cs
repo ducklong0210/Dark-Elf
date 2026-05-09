@@ -4,7 +4,9 @@ public class DemonArcher1_PlayerDetectedState : PlayerDetectedState
 {
     private DemonArcher1 demonArcher1;
 
-    public DemonArcher1_PlayerDetectedState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName, D_PlayerDetectedState stateData, DemonArcher1 demonArcher1) : base(enemy, enemyStateMachine, animBoolName, stateData)
+    public DemonArcher1_PlayerDetectedState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName,
+        D_PlayerDetectedState stateData, DemonArcher1 demonArcher1) : base(enemy, enemyStateMachine, animBoolName,
+        stateData)
     {
         this.demonArcher1 = demonArcher1;
     }
@@ -17,17 +19,19 @@ public class DemonArcher1_PlayerDetectedState : PlayerDetectedState
     public override void Update()
     {
         base.Update();
-        
+
         if (performCloseRangeAction)
         {
-            if (Time.time >= demonArcher1.meleeAttackState.lastTimeAttack + demonArcher1.meleeAttackState.attackCoolDown)
+            if (Time.time >= demonArcher1.meleeAttackState.lastTimeAttack +
+                demonArcher1.meleeAttackState.attackCoolDown)
             {
                 enemyStateMachine.ChangeState(demonArcher1.meleeAttackState);
             }
         }
         else if (performLongRangeAction)
         {
-            if (Time.time >= demonArcher1.meleeAttackState.lastTimeAttack + demonArcher1.meleeAttackState.attackCoolDown)
+            if (Time.time >= demonArcher1.meleeAttackState.lastTimeAttack +
+                demonArcher1.meleeAttackState.attackCoolDown)
             {
                 enemyStateMachine.ChangeState(demonArcher1.rangedAttackState);
             }
@@ -47,5 +51,4 @@ public class DemonArcher1_PlayerDetectedState : PlayerDetectedState
     {
         base.FixedUpdate();
     }
-
 }

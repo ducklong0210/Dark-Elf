@@ -5,13 +5,14 @@ public class LookForPlayerState : EnemyState
     protected D_LookForPlayerState stateData;
 
     protected bool isPlayerInMinAgroRange;
-    
-    
-    public LookForPlayerState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName, D_LookForPlayerState stateData) : base(enemy, enemyStateMachine, animBoolName)
+
+
+    public LookForPlayerState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName,
+        D_LookForPlayerState stateData) : base(enemy, enemyStateMachine, animBoolName)
     {
         this.stateData = stateData;
     }
-    
+
     public override void Enter()
     {
         base.Enter();
@@ -22,7 +23,7 @@ public class LookForPlayerState : EnemyState
     {
         base.Exit();
     }
-    
+
     public override void Update()
     {
         base.Update();
@@ -34,5 +35,4 @@ public class LookForPlayerState : EnemyState
     {
         base.FixedUpdate();
     }
-    
 }

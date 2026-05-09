@@ -4,7 +4,8 @@ public class DemonArcher1_RangedAttackState : RangedAttackState
 {
     private DemonArcher1 demonArcher1;
 
-    public DemonArcher1_RangedAttackState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName, Transform attackPosition, D_RangedAttackState stateData,DemonArcher1 demonArcher1)
+    public DemonArcher1_RangedAttackState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName,
+        Transform attackPosition, D_RangedAttackState stateData, DemonArcher1 demonArcher1)
         : base(enemy, enemyStateMachine, animBoolName, attackPosition, stateData)
     {
         this.demonArcher1 = demonArcher1;
@@ -18,7 +19,7 @@ public class DemonArcher1_RangedAttackState : RangedAttackState
     public override void Update()
     {
         base.Update();
-        
+
         if (isAnimationFinished)
         {
             if (isPlayerIsMinAgroRange)
@@ -41,5 +42,4 @@ public class DemonArcher1_RangedAttackState : RangedAttackState
     {
         base.FixedUpdate();
     }
-
 }

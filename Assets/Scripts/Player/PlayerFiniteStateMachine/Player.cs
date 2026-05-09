@@ -134,7 +134,8 @@ public class Player : MonoBehaviour
         SaveManager.instance.currentPlayerData.y = transform.position.y;
         SaveManager.instance.currentPlayerData.z = transform.position.z;
 
-        SaveManager.instance.currentPlayerData.level = UnityEngine.SceneManagement.SceneManager.GetActiveScene().buildIndex;
+        SaveManager.instance.currentPlayerData.level =
+            UnityEngine.SceneManagement.SceneManager.GetActiveScene().buildIndex;
         // lưu lại data
         SaveManager.instance.SavePlayerData();
         Debug.Log("Lưu daata thành công");

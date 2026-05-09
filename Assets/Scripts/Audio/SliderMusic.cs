@@ -3,23 +3,38 @@ using UnityEngine.UI;
 
 public class SliderMusic : MonoBehaviour
 {
-    public Slider musicSlider;
-    public Slider vfxSlider;
-
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public enum VolumeType
     {
-        // Khi mở Menu, lấy giá trị đã lưu gán ngược lại cho thanh Slider
-        if (PlayerPrefs.HasKey("MusicVolume"))
-            musicSlider.value = PlayerPrefs.GetFloat("MusicVolume");
-            
-        if (PlayerPrefs.HasKey("VFXVolume"))
-            vfxSlider.value = PlayerPrefs.GetFloat("VFXVolume");
+        Music,
+        VFX
     }
 
-    // Update is called once per frame
-    void Update()
+    public VolumeType type; // Chọn loại âm thanh 
+    private Slider slider;
+
+    void Awake()
     {
-        
+        slider = GetComponent<Slider>();
+    }
+
+    void Start()
+    {
+        // 1. Đồng bộ giá trị hiển thị trên Slider khi vừa vào Scene
+        if (type == VolumeType.Music)
+            slider.value = PlayerPrefs.GetFloat("MusicVolume", 0.75f);
+        else
+            slider.value = PlayerPrefs.GetFloat("VFXVolume", 0.75f);
+        // 2. Lắng nghe sự kiện sau đó gán vào Slider
+        slider.onValueChanged.AddListener(HandleSliderChange);
+    }
+
+    private void HandleSliderChange(float value)
+    {
+        if (AudioManager.instance == null) return;
+
+        if (type == VolumeType.Music)
+            AudioManager.instance.SetMusicVolume(value); // Gọi qua instance 
+        else
+            AudioManager.instance.SetVFXVolume(value);
     }
 }

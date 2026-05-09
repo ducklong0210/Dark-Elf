@@ -4,5 +4,4 @@ using UnityEngine;
 public class D_HurtState : ScriptableObject
 {
     public float hurtTime = 0.4f;
-    
 }

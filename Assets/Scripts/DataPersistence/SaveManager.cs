@@ -4,7 +4,7 @@ using UnityEngine;
 public class SaveManager : MonoBehaviour
 {
     public static SaveManager instance;
-    
+
     public PlayerData currentPlayerData;
 
     public string filePathData;
@@ -22,7 +22,7 @@ public class SaveManager : MonoBehaviour
             Destroy(gameObject);
         }
     }
-    
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -31,7 +31,6 @@ public class SaveManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
     }
 
     // khởi taạo nhân vật mới
@@ -47,9 +46,9 @@ public class SaveManager : MonoBehaviour
         currentPlayerData.x = -40f;
         currentPlayerData.y = 1f;
         currentPlayerData.z = 0f;
-        
+
         LevelManager.instance.LoadScene("MapMain");
-        
+
         Debug.Log(" đã tạo player");
     }
 
@@ -64,12 +63,11 @@ public class SaveManager : MonoBehaviour
 
     public void LoadPlayerData()
     {
-        if(File.Exists(filePathData))
-        { 
+        if (File.Exists(filePathData))
+        {
             currentPlayerData = JsonUtility.FromJson<PlayerData>(File.ReadAllText(filePathData));
-         
+
             LevelManager.instance.LoadSceneByIndex(currentPlayerData.level);
         }
     }
-    
 }

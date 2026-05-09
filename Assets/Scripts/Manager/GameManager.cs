@@ -9,31 +9,23 @@ public class GameManager : MonoBehaviour
     public GameObject pauseMenu;
     public GameObject btnPause;
     public GameObject btnResume;
-    
+
     // button game mobile
     public GameObject btnControl;
     private Player player;
+
     public void Start()
     {
-        
-        
-        if (Application.isMobilePlatform)
-        {
-            btnControl.SetActive(true);
-        }
-        else
-        {
-            btnControl.SetActive(false);
-        }
+        Time.timeScale = 1f;
+        btnControl.SetActive(Application.isMobilePlatform);
     }
 
     public void Update()
     {
-        
         GamePlay();
     }
 
-  
+
     public void GamePlay()
     {
         if (Input.GetKeyDown(KeyCode.Escape))
@@ -48,6 +40,7 @@ public class GameManager : MonoBehaviour
             }
         }
     }
+
     public void ResumeGame()
     {
         btnPause.SetActive(true);
@@ -55,8 +48,8 @@ public class GameManager : MonoBehaviour
         pauseMenu.SetActive(false);
         isPaused = false;
         Time.timeScale = 1f;
-        
     }
+
     public void PauseGame()
     {
         btnPause.SetActive(false);
@@ -65,14 +58,20 @@ public class GameManager : MonoBehaviour
         isPaused = true;
         Time.timeScale = 0;
     }
+
     public void ReturnToMainMenu()
     {
-        ResumeGame();
-        if (LevelManager.instance != null)
+        player = FindObjectOfType<Player>();
+
+        if (player != null)
         {
-            LevelManager.instance.LoadScene("MainMenu"); // Đổi tên thành Scene Menu
+            player.SaveDataPlayer();
         }
+
+        Time.timeScale = 1f;
+        LevelManager.instance.LoadScene("Menu");
     }
+
     public void QuitGame()
     {
         Debug.Log("Game is exiting...");
@@ -82,11 +81,11 @@ public class GameManager : MonoBehaviour
     public void OnApplicationQuit()
     {
         player = FindObjectOfType<Player>();
-        
-        if(player != null){
-        player.SaveDataPlayer();
-        Debug.Log("Lưu game ");
-        
+
+        if (player != null)
+        {
+            player.SaveDataPlayer();
+            Debug.Log("Lưu game ");
         }
         else
         {

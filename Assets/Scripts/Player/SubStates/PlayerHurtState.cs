@@ -2,7 +2,9 @@ using UnityEngine;
 
 public class PlayerHurtState : PlayerState
 {
-    public PlayerHurtState(Player player, PlayerStateMachine stateMachine) : base(player, stateMachine) { }
+    public PlayerHurtState(Player player, PlayerStateMachine stateMachine) : base(player, stateMachine)
+    {
+    }
 
     public override void Enter()
     {
@@ -21,6 +23,7 @@ public class PlayerHurtState : PlayerState
         {
             stateMachine.ChangeState(player.idleState);
         }
+
         if (AttackPressed)
         {
             AttackPressed = false;
@@ -58,5 +61,3 @@ public class PlayerHurtState : PlayerState
         base.Exit();
     }
 }
-
-

@@ -2,7 +2,9 @@ using UnityEngine;
 
 public class PlayerIdleState : PlayerState
 {
-    public PlayerIdleState(Player player,PlayerStateMachine stateMachine) : base(player,stateMachine) { }
+    public PlayerIdleState(Player player, PlayerStateMachine stateMachine) : base(player, stateMachine)
+    {
+    }
 
     public override void Enter()
     {
@@ -42,7 +44,7 @@ public class PlayerIdleState : PlayerState
             stateMachine.ChangeState(player.runState);
         }
     }
-    
+
     public override void FixedUpdate()
     {
         base.FixedUpdate();
@@ -55,6 +57,7 @@ public class PlayerIdleState : PlayerState
             core.Movement.SetVelocityX(0f);
         }
     }
+
     public override void Exit()
     {
         base.Exit();

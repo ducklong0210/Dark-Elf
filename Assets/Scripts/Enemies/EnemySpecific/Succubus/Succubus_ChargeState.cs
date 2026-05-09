@@ -5,7 +5,7 @@ public class Succubus_ChargeState : ChargeState
     private Succubus succubus;
 
     public Succubus_ChargeState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName,
-        D_ChargeState stateData, Succubus succubus): base(enemy, enemyStateMachine, animBoolName, stateData)
+        D_ChargeState stateData, Succubus succubus) : base(enemy, enemyStateMachine, animBoolName, stateData)
     {
         this.succubus = succubus;
     }
@@ -24,16 +24,18 @@ public class Succubus_ChargeState : ChargeState
             if (Time.time >= succubus.meleeAttackState.lastTimeAttack + succubus.meleeAttackState.attackCoolDown)
             {
                 enemyStateMachine.ChangeState(succubus.meleeAttackState);
-            }else 
+            }
+            else
             {
-               // chưa đủ thời gian sẽ chuyển vào cái này
+                // chưa đủ thời gian sẽ chuyển vào cái này
                 enemyStateMachine.ChangeState(succubus.playerDetectedState);
             }
         }
         else if (!isDetectingLedge && isDetectingWall)
         {
             enemyStateMachine.ChangeState(succubus.lookForPlayerState);
-        } else if (isChargeTimeOver)
+        }
+        else if (isChargeTimeOver)
         {
             if (isPlayerInMinAgroRange)
             {
@@ -44,8 +46,8 @@ public class Succubus_ChargeState : ChargeState
                 enemyStateMachine.ChangeState(succubus.lookForPlayerState);
             }
         }
-        
     }
+
     public override void Exit()
     {
         base.Exit();

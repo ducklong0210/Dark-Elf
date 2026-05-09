@@ -2,12 +2,14 @@ using UnityEngine;
 
 public class PlayerDeathState : PlayerState
 {
-    public PlayerDeathState(Player player,PlayerStateMachine stateMachine) : base(player,stateMachine) { }
+    public PlayerDeathState(Player player, PlayerStateMachine stateMachine) : base(player, stateMachine)
+    {
+    }
 
     public override void Enter()
     {
         base.Enter();
-        
+
         anim.SetTrigger("isDeath");
         player.audioManager.PlaySFX(player.audioManager.playerDeathClip);
     }
@@ -18,7 +20,7 @@ public class PlayerDeathState : PlayerState
     }
 
     public override void FixedUpdate()
-    { 
+    {
         base.FixedUpdate();
     }
 
