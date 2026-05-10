@@ -3,59 +3,72 @@ using UnityEngine.InputSystem;
 
 public class PlayerInputHandler : MonoBehaviour
 {
-    [Header("UI Components")] public Joystick Joystick;
-    private Player player;
+    // tạm thời không dùng joystick
+    // [Header("UI Components")] public Joystick Joystick;
     private PlayerInput playerInput;
 
     private void Awake()
     {
         // Lấy component Player và PlayerInput nằm trên cùng 1 GameObject
-        player = GetComponent<Player>();
+        // player = FindObjectOfType<Player>();
         playerInput = GetComponent<PlayerInput>();
     }
 
     private void Update()
     {
-        JoyStickInput();
+        // JoyStickInput();
     }
 
     // Joy Stick di chuyển ngang ở trên màn hình
-    private void JoyStickInput()
+    // private void JoyStickInput()
+    // {
+    //     if (Joystick != null)
+    //     {
+    //         Vector2 joyInput = new Vector2(Joystick.Horizontal, Joystick.Vertical);
+    //         // Nếu ngón tay đang kéo Joystick
+    //         if (joyInput.magnitude > 0.1f)
+    //         {
+    //             player.moveInput = joyInput;
+    //         }
+    //         else
+    //         {
+    //             // Ưu tiên dùng joy 
+    //             Vector2 keyboardInput = playerInput.actions["Move"].ReadValue<Vector2>();
+    //             player.moveInput = keyboardInput;
+    //         }
+    //     }
+    // }
+    public void MoveRight()
     {
-        if (Joystick != null)
-        {
-            Vector2 joyInput = new Vector2(Joystick.Horizontal, Joystick.Vertical);
-            // Nếu ngón tay đang kéo Joystick
-            if (joyInput.magnitude > 0.1f)
-            {
-                player.moveInput = joyInput;
-            }
-            else
-            {
-                // Ưu tiên dùng joy 
-                Vector2 keyboardInput = playerInput.actions["Move"].ReadValue<Vector2>();
-                player.moveInput = keyboardInput;
-            }
-        }
+        Player.instance.moveInput = new Vector2(1f, 0f);
+    }
+    public void MoveLeft()
+    {
+        Player.instance.moveInput = new Vector2(-1f, 0f);
+    }
+
+    public void StopMove()
+    {
+        Player.instance.moveInput = Vector2.zero;
     }
 
     // Hàm này setup cái player input ở inspector
     public void OnMove(InputValue inputValue)
     {
-        player.moveInput = inputValue.Get<Vector2>();
+        Player.instance.moveInput = inputValue.Get<Vector2>();
     }
 
     public void OnJump(InputValue inputValue)
     {
         if (inputValue.isPressed)
         {
-            player.jumpPressed = true;
-            player.jumpReleased = false;
+            Player.instance.jumpPressed = true;
+            Player.instance.jumpReleased = false;
         }
         else
         {
-            player.jumpPressed = false;
-            player.jumpReleased = true;
+            Player.instance.jumpPressed = false;
+            Player.instance.jumpReleased = true;
         }
     }
 
@@ -63,11 +76,11 @@ public class PlayerInputHandler : MonoBehaviour
     {
         if (inputValue.isPressed)
         {
-            player.attackPressed = true;
+            Player.instance.attackPressed = true;
         }
         else
         {
-            player.attackPressed = false;
+            Player.instance.attackPressed = false;
         }
     }
 
@@ -75,28 +88,28 @@ public class PlayerInputHandler : MonoBehaviour
     {
         if (inputValue.isPressed)
         {
-            player.kickPressed = true;
+            Player.instance.kickPressed = true;
         }
         else
         {
-            player.kickPressed = false;
+            Player.instance.kickPressed = false;
         }
     }
 
     // Khi Click vào nút bấm trên màn hình
     public void ClickBtnAttack()
     {
-        player.attackPressed = true;
+        Player.instance.attackPressed = true;
     }
 
     public void ClickBtnJump()
     {
-        player.jumpPressed = true;
-        player.jumpReleased = false;
+        Player.instance.jumpPressed = true;
+        Player.instance.jumpReleased = false;
     }
 
     public void ClickBtnKick()
     {
-        player.kickPressed = true;
+        Player.instance.kickPressed = true;
     }
 }

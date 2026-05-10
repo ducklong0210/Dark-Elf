@@ -17,7 +17,7 @@ public class GameManager : MonoBehaviour
     public void Start()
     {
         Time.timeScale = 1f;
-        btnControl.SetActive(Application.isMobilePlatform);
+        // btnControl.SetActive(Application.isMobilePlatform);
     }
 
     public void Update()
@@ -41,20 +41,26 @@ public class GameManager : MonoBehaviour
         }
     }
 
+    // khi resume game
     public void ResumeGame()
     {
         btnPause.SetActive(true);
         btnResume.SetActive(false);
         pauseMenu.SetActive(false);
+        btnControl.SetActive(true);
+        AudioManager.instance.ResumGame();
         isPaused = false;
         Time.timeScale = 1f;
     }
 
+    // khi ấn pause game
     public void PauseGame()
     {
         btnPause.SetActive(false);
         btnResume.SetActive(true);
         pauseMenu.SetActive(true);
+        btnControl.SetActive(false);
+        AudioManager.instance.PauseGame();
         isPaused = true;
         Time.timeScale = 0;
     }
@@ -67,7 +73,6 @@ public class GameManager : MonoBehaviour
         {
             player.SaveDataPlayer();
         }
-
         Time.timeScale = 1f;
         LevelManager.instance.LoadScene("Menu");
     }

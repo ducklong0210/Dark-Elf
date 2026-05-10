@@ -47,11 +47,15 @@ public class Player : MonoBehaviour
     public float jumpGravity;
     public float fallGravity;
 
-    private Player player;
+    public static Player instance;
 
     // Khởi tạo các component
     private void Awake()
     {
+        // khởi taạo intance
+        if (instance == null) 
+            instance = this;
+        
         anim = GetComponent<Animator>();
         rb = GetComponent<Rigidbody2D>();
         playerCollider = GetComponent<CapsuleCollider2D>();
@@ -133,9 +137,10 @@ public class Player : MonoBehaviour
         SaveManager.instance.currentPlayerData.x = transform.position.x;
         SaveManager.instance.currentPlayerData.y = transform.position.y;
         SaveManager.instance.currentPlayerData.z = transform.position.z;
-
-        SaveManager.instance.currentPlayerData.level =
-            UnityEngine.SceneManagement.SceneManager.GetActiveScene().buildIndex;
+        SaveManager.instance.currentPlayerData.currentHP = playerHealth.currentHealthHP;
+        SaveManager.instance.currentPlayerData.currentMP = playerHealth.currentHealthMP;
+        // SaveManager.instance.currentPlayerData.coins = ;
+        SaveManager.instance.currentPlayerData.level = UnityEngine.SceneManagement.SceneManager.GetActiveScene().buildIndex;
         // lưu lại data
         SaveManager.instance.SavePlayerData();
         Debug.Log("Lưu daata thành công");

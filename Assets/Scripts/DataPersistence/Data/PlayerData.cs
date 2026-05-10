@@ -1,7 +1,6 @@
 using UnityEngine;
 
-[System.Serializable]
-public class PlayerData
+public class PlayerData 
 {
     public int currentHP; // máu hiện tại
     public int currentMP;

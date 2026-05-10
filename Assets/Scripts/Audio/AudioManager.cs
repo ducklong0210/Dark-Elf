@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.Audio;
+using UnityEngine.UI;
 
 public class AudioManager : MonoBehaviour
 {
@@ -10,18 +11,17 @@ public class AudioManager : MonoBehaviour
     public AudioSource vfxmusicSource;
     public AudioMixer mainMixer;
     public AudioSource playerRunning;
+
     // tạo biến lưu trữ audio clip
-
     public AudioClip musicClip;
-
     public AudioClip coinClip;
+    public AudioClip clipToButton;
 
     // audio player
     public AudioClip playerHurtClip;
     public AudioClip playerAttackClip;
     public AudioClip playerDeathClip;
     public AudioClip playerJumpClip;
-
     public AudioClip playerRunClip;
 
     // audio enemy
@@ -57,14 +57,10 @@ public class AudioManager : MonoBehaviour
             audioSource.clip = musicClip;
             audioSource.Play();
         }
-
         LoadSettings();
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-    }
+    
 
     public void StartRunPlayer()
     {
@@ -97,18 +93,14 @@ public class AudioManager : MonoBehaviour
 
     public void SetMusicVolume(float volume)
     {
-        Debug.Log("Đang chỉnh Volume: " + volume);
-        float dB = Mathf.Log10(volume) * 20;
-        mainMixer.SetFloat("MusicVolume", dB);
+        mainMixer.SetFloat("MusicVolume", Mathf.Log10(volume) * 20);
         PlayerPrefs.SetFloat("MusicVolume", volume);
         PlayerPrefs.Save();
     }
 
     public void SetVFXVolume(float volume)
     {
-        Debug.Log("Đang chỉnh VFX: " + volume);
-        float dB = Mathf.Log10(volume) * 20;
-        mainMixer.SetFloat("VFXVolume", dB);
+        mainMixer.SetFloat("VFXVolume", Mathf.Log10(volume) * 20);
         PlayerPrefs.SetFloat("VFXVolume", volume);
         PlayerPrefs.Save();
     }
@@ -122,5 +114,16 @@ public class AudioManager : MonoBehaviour
         // Load VFX
         float vfxVol = PlayerPrefs.GetFloat("VFXVolume", 0.75f);
         SetVFXVolume(vfxVol);
+    }
+
+    public void PauseGame()
+    {
+        if (audioSource.isPlaying)
+            audioSource.Pause();
+    }
+
+    public void ResumGame()
+    {
+        audioSource.UnPause();
     }
 }
