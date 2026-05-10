@@ -3,7 +3,7 @@ using UnityEngine;
 public class Coin : MonoBehaviour
 {
     private AudioManager vfxmusicSource;
-
+    
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     public void Awake()
     {

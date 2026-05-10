@@ -2,9 +2,9 @@ using UnityEngine;
 
 public class UIManager : MonoBehaviour
 {
+        // Gọi thông qua instance
     public void OnClickNewGame()
     {
-        // Gọi thông qua instance thì dù bản A hay B đang sống nó vẫn tìm đúng
         SaveManager.instance.CreateNewPlayer();
     }
 

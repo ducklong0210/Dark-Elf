@@ -48,8 +48,6 @@ public class SaveManager : MonoBehaviour
         currentPlayerData.z = 0f;
 
         LevelManager.instance.LoadScene("MapMain");
-
-        Debug.Log(" đã tạo player");
     }
 
     public void SavePlayerData()

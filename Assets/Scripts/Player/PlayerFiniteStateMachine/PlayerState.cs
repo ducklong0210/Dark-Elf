@@ -32,11 +32,6 @@ public abstract class PlayerState : IState
         set => player.kickPressed = value;
     }
 
-    protected bool RunPressed
-    {
-        get => player.runPressed;
-    }
-
     public PlayerState(Player player, PlayerStateMachine stateMachine)
     {
         this.player = player;
