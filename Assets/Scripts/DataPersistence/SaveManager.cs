@@ -8,7 +8,6 @@ public class SaveManager : MonoBehaviour
     public PlayerData currentPlayerData;
 
     public string filePathData;
-
     void Awake()
     {
         if (instance == null)
@@ -16,6 +15,7 @@ public class SaveManager : MonoBehaviour
             instance = this;
             DontDestroyOnLoad(gameObject);
             filePathData = Application.persistentDataPath + "/PlayerSaveData.dat";
+            LoadDataStart();
         }
         else
         {
@@ -31,6 +31,20 @@ public class SaveManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+    }
+
+    private void LoadDataStart()
+    {
+        if (File.Exists(filePathData)) // tồn tại data thì nạp vào
+        {
+            string jsonData = File.ReadAllText(filePathData);
+            currentPlayerData = JsonUtility.FromJson<PlayerData>(jsonData);
+        }
+        else
+        {
+            // tạo 1 nv mới nếu k có data
+            currentPlayerData = new PlayerData();
+        }
     }
 
     // khởi taạo nhân vật mới
@@ -61,10 +75,10 @@ public class SaveManager : MonoBehaviour
 
     public void LoadPlayerData()
     {
+       
         if (File.Exists(filePathData))
         {
             currentPlayerData = JsonUtility.FromJson<PlayerData>(File.ReadAllText(filePathData));
-
             LevelManager.instance.LoadSceneByIndex(currentPlayerData.level);
         }
     }

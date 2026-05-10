@@ -11,6 +11,16 @@ public class PlayerHealth : MonoBehaviour
     public PlayerStats playerStats;
     [SerializeField] private GameObject damepopup; // Prefab hiển thị damage (cần gán trong Inspector)
 
+    public static PlayerHealth instance;
+
+    private void Awake()
+    {
+        if (instance == null)
+        {
+            instance = this;
+        }
+    }
+
     // update  hp
     private void Start()
     {
