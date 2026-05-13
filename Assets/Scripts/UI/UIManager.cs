@@ -3,7 +3,6 @@ using UnityEngine;
 public class UIManager : MonoBehaviour
 {
     public GameObject isActiveContinue;
-
     
     void Start()
     {
