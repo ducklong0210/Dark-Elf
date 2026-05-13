@@ -16,7 +16,7 @@ Tải & cài Git từ https://git-scm.com/download/
 ### 2. Clone Dự Án
 Mở PowerShell/Terminal, chạy:
 ```bash
-git clone https://github.com/[USERNAME]/Dark-Elf.git
+git clone https://github.com/ducklong0210/Dark-Elf.git
 cd Dark-Elf
 ```
 
