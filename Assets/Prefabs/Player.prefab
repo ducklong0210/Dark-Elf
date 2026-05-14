@@ -354,6 +354,7 @@ GameObject:
   - component: {fileID: 2069554343110594179}
   - component: {fileID: 4575474219218424652}
   - component: {fileID: 2548194848063770120}
+  - component: {fileID: -8221234561831847191}
   m_Layer: 8
   m_Name: Player
   m_TagString: Player
@@ -544,6 +545,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c51e3ec4e7ac04b449ac0b92c4a45776, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
+  currentHealthHP: 0
+  currentHealthMP: 0
   playerStats: {fileID: 0}
   damepopup: {fileID: 2838289170916532093, guid: eeec74b504015f74793a0d62ec87d65c, type: 3}
 --- !u!114 &2561034694157192818
@@ -614,7 +617,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 647a9d85a7f111149b5ee3de2e81db40, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInputHandler
-  Joystick: {fileID: 0}
 --- !u!114 &2548194848063770120
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -628,6 +630,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WeaponAnimationToWeapon
   weapon: {fileID: 8682780633070841481}
+--- !u!114 &-8221234561831847191
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2419010046647538929}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55c8555454ec6ff4d8ce96e1a7038d36, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CoinManager
 --- !u!1 &3201176228617812868
 GameObject:
   m_ObjectHideFlags: 0

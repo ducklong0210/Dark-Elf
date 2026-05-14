@@ -1,9 +1,13 @@
-using System;
+using System.Collections;
+using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
-using UnityEngine.InputSystem;
+using UnityEngine.UI;
 
 public class GameManager : MonoBehaviour
 {
+    public static GameManager instance;
+    
     // pause game
     private bool isPaused = false;
     public GameObject pauseMenu;
@@ -14,9 +18,17 @@ public class GameManager : MonoBehaviour
     public GameObject btnControl;
     private Player player;
 
+    //Coin
+    public TextMeshProUGUI coin;
+
     public void Start()
     {
+        if (instance == null)
+        {
+            instance = this;
+        }
         Time.timeScale = 1f;
+
         // btnControl.SetActive(Application.isMobilePlatform);
     }
 
@@ -97,4 +109,13 @@ public class GameManager : MonoBehaviour
             Debug.Log("Lưu k thành công....");
         }
     }
+
+    public void CoinAdd(int coinTxt)
+    {
+        if (coin != null)
+        {
+            coin.text = coinTxt.ToString();
+        }
+    }
+
 }

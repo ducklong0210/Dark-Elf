@@ -139,7 +139,7 @@ public class Player : MonoBehaviour
         SaveManager.instance.currentPlayerData.z = transform.position.z;
         SaveManager.instance.currentPlayerData.currentHP = playerHealth.currentHealthHP;
         SaveManager.instance.currentPlayerData.currentMP = playerHealth.currentHealthMP;
-        // SaveManager.instance.currentPlayerData.coins = ;
+        SaveManager.instance.currentPlayerData.coins = CoinManager.instance.GetCoin();
         SaveManager.instance.currentPlayerData.level = UnityEngine.SceneManagement.SceneManager.GetActiveScene().buildIndex;
         // lưu lại data
         SaveManager.instance.SavePlayerData();
