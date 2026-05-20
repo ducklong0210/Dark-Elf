@@ -12,6 +12,7 @@ public class Succubus : Enemy
     public Succubus_LookForPlayerState lookForPlayerState { get; private set; }
     public Succubus_MeleeAttackState meleeAttackState { get; private set; }
     public Succubus_ChargeState chargeState { get; private set; }
+    public AutoRevive autoReviveState { get; private set; }
 
     [SerializeField] private D_IdleState idleStateData;
     [SerializeField] private D_MoveState moveStateData;
@@ -38,7 +39,7 @@ public class Succubus : Enemy
         meleeAttackState = new Succubus_MeleeAttackState(this, enemyStateMachine, "isMeleeAttacking",
             meleeAttackPosition, meleeAttackStateData, this);
         chargeState = new Succubus_ChargeState(this, enemyStateMachine, "isCharge", chargeStateData, this);
-
+        autoReviveState = GetComponent<AutoRevive>();
         base.enemyIdleState = this.idleState;
         base.enemyMoveState = this.moveState;
         base.enemyHurtState = this.hurtState;

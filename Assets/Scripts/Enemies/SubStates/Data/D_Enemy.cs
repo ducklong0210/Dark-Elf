@@ -13,9 +13,7 @@ public class D_Enemy : ScriptableObject
     public float minAgroDistance = 3f;
     public float maxAgroDistance = 4f;
 
-    public float stunResistance = 3f;
-    public float stunRecoveryTime = 2f;
-
+    public float reviveTime = 3f;
     public float closeRangeActionDistance = 1f;
 
     // public GameObject hitParticle;
