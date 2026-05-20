@@ -1,9 +1,11 @@
 using System;
+using System.Collections;
 using TMPro;
 using UnityEngine;
 
 public class Enemy : MonoBehaviour
 {
+    public static Enemy instance;
     [Header("State Machine")] public EnemyStateMachine enemyStateMachine { get; private set; }
     public AnimationToStateMachine animationToStateMachine { get; private set; }
     [Header("Core")] public Core core { get; private set; }
@@ -26,6 +28,10 @@ public class Enemy : MonoBehaviour
 
     public virtual void Awake()
     {
+        if (instance == null)
+        {
+            instance = this;
+        }
         startPos = transform.position; // vịtrisis ban dau
 
         anim = GetComponent<Animator>();
@@ -75,14 +81,26 @@ public class Enemy : MonoBehaviour
         else
         {
             enemyStateMachine.ChangeState(enemyDeadState);
-            Destroy(gameObject, 1f);
+            // Destroy(gameObject, 1f);
+            Wait1s();
+            AutoRevive reviver = GetComponent<AutoRevive>();
+            if (reviver != null)
+            {
+                reviver.Revive();
+            }
         }
     }
+
+    IEnumerator Wait1s()
+    {
+        yield return new WaitForSecondsRealtime(1f);
+        
+    }
+
 
     public virtual void OnDrawGizmos()
     {
         Gizmos.color = Color.green;
-
         Gizmos.DrawWireSphere(new Vector3(startPos.x + 5f, startPos.y, startPos.z), 0.2f);
         Gizmos.DrawWireSphere(new Vector3(startPos.x - 5f, startPos.y, startPos.z), 0.2f);
 
