@@ -409,6 +409,7 @@ GameObject:
   - component: {fileID: 5258259472203534227}
   - component: {fileID: 1879193124946104790}
   - component: {fileID: 6090155807270609828}
+  - component: {fileID: -2206411631311750107}
   m_Layer: 7
   m_Name: Succubus
   m_TagString: Enemy
@@ -630,3 +631,15 @@ MonoBehaviour:
   meleeAttackStateData: {fileID: 11400000, guid: 7c06ff1eec95803499e7516a871b9db0, type: 2}
   chargeStateData: {fileID: 11400000, guid: 3f5c65eb6980c38428f8264a1b90f3f7, type: 2}
   meleeAttackPosition: {fileID: 1238463217306012939}
+--- !u!114 &-2206411631311750107
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8420308294153592082}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e940880a88514a689e3482d4275c3a2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AutoRevive

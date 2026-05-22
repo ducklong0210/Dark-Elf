@@ -1,74 +1,3 @@
-// using System.Collections;
-// using UnityEngine;
-//
-// public class AutoRevive : MonoBehaviour
-// {
-//     public GameObject enemy;
-//     private Enemy parentEnemy;
-//     public static AutoRevive instance;
-//     private SpriteRenderer sr;
-//     private Collider2D col;
-//     void Awake()
-//     {
-//         if (instance == null)
-//         {
-//             instance = this;
-//         }
-//     }
-//     // Start is called once before the first execution of Update after the MonoBehaviour is created
-//     void Start()
-//     {
-//         parentEnemy = GetComponent<Enemy>();
-//         sr = GetComponent<SpriteRenderer>(); // Lấy component hình ảnh
-//         col = GetComponent<Collider2D>();    // Lấy component va chạm
-//     }
-//
-//     public void Revive()
-//     {
-//         StartCoroutine(AutoRevived());
-//     }
-//     
-//     IEnumerator AutoRevived()
-//     {
-//         // gameObject.SetActive(false);
-//         // yield return new WaitForSeconds(parentEnemy.enemyData.reviveTime);
-//         // transform.position = parentEnemy.startPos;
-//         //
-//         // gameObject.SetActive(true);
-//         if (sr != null) sr.enabled = false;
-//         if (col != null) col.enabled = false;
-//
-//         Debug.Log("Quái đang chờ hồi sinh...");
-//         yield return new WaitForSeconds(parentEnemy.enemyData.reviveTime);
-//         
-//         // 2. Đưa về vị trí ban đầu
-//         transform.position = parentEnemy.startPos;
-//         transform.rotation = Quaternion.identity;
-//         // 3. QUAN TRỌNG: Reset máu và đưa quái về trạng thái Idle
-//         parentEnemy.currentHealth = parentEnemy.enemyData.maxHealth;
-//         if (parentEnemy.enemyStateMachine != null && parentEnemy.enemyIdleState != null)
-//         {
-//             parentEnemy.enemyStateMachine.ChangeState(parentEnemy.enemyMoveState);
-//         }
-//         
-//         // 4. Hiện lại hình ảnh và bật lại va chạm
-//         if (sr != null) sr.enabled = true;
-//         if (col != null) col.enabled = true;
-//         Debug.Log("Hồi sinh tại vị trí: " + transform.position);
-//         
-//     }
-//     // public void AutoRevived()
-//     // {
-//     //     Instantiate(enemy, Enemy.instance.startPos, Quaternion.identity);
-//     // }
-//     
-// }
-
-
-
-
-
-
 using System.Collections;
 using UnityEngine;
 
@@ -98,8 +27,12 @@ public class AutoRevive : MonoBehaviour
     {
         yield return new WaitForSeconds(1f);
         
-        // ẩn quái 
+        // ẩn quái và tắt collider
         if (sr != null) sr.enabled = false;
+        foreach (var col in cols)
+        {
+            if (col != null) col.enabled = false;
+        }
         if (rb != null)
         {
             rb.linearVelocity = Vector2.zero;
@@ -107,13 +40,17 @@ public class AutoRevive : MonoBehaviour
         }
         Debug.Log("Enemy waiting revive...");
         yield return new WaitForSeconds(parentEnemy.enemyData.reviveTime);
-        // khởi tạo lại vị trí ban đầu và hp
-        transform.position = parentEnemy.startPos;
-        parentEnemy.currentHealth = parentEnemy.enemyData.maxHealth;
 
-        // hiển thị lại enemy
-        if (rb != null) rb.simulated = true;
-        if (sr != null) sr.enabled = true;
+        // khởi tạo lại vị trí ban đầu và hp (dùng maxHealth riêng từng con quái từ Inspector)
+        transform.position = parentEnemy.startPos;
+        parentEnemy.currentHealth = parentEnemy.MaxHealth;
+
+        // Reset animator để quái xuất hiện đứng thẳng ngay lập tức (không có animation nằm → đứng dậy)
+        if (parentEnemy.anim != null)
+        {
+            parentEnemy.anim.Rebind();
+            parentEnemy.anim.Update(0f);
+        }
 
         // khởi chạy lại cái fsm
         if (parentEnemy.enemyStateMachine != null)
@@ -122,9 +59,17 @@ public class AutoRevive : MonoBehaviour
             {
                 parentEnemy.core.Movement.Flip(); 
             }
-            parentEnemy.enemyStateMachine.ChangeState(parentEnemy.enemyIdleState);
+            parentEnemy.enemyStateMachine.Initialize(parentEnemy.enemyIdleState);
         }
 
-        Debug.Log("Enemy revived!");
+        // hiển thị lại enemy và bật collider
+        if (rb != null) rb.simulated = true;
+        foreach (var col in cols)
+        {
+            if (col != null) col.enabled = true;
+        }
+        if (sr != null) sr.enabled = true;
+
+        Debug.Log($"Enemy revived with {parentEnemy.currentHealth} HP!");
     }
 }

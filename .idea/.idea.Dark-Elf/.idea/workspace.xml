@@ -11,15 +11,588 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="5b41b6d3-b63f-4b13-9316-6ab335583a42" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/.idea.Dark-Elf/.idea/indexLayout.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scenes/Map2.unity" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scenes/Map2.unity.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Sprites.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Sprites/Tilemap.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Sprites/Tilemap/TilemapShape.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Sprites/Tilemap/TilemapShape.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Bag_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Bag_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Bonus_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Bonus_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Brick_01_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Brick_01_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Brick_02_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Brick_02_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Bridge_01_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Bridge_01_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Bridge_02_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Bridge_02_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Decor_Brick_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Decor_Brick_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Decor_Mechanism_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Decor_Mechanism_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Decor_Rock_01_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Decor_Rock_01_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Decor_Rock_02_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Decor_Rock_02_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Fence_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Fence_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground-Additional_01_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground-Additional_01_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground-Additional_02_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground-Additional_02_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground-Additional_03_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground-Additional_03_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground-Additional_04_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground-Additional_04_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground-Additional_05_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground-Additional_05_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground-Additional_06_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground-Additional_06_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground-Additional_07_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground-Additional_07_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground_01_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground_01_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground_02_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground_02_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground_03_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground_03_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground_04_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground_04_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground_05_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground_05_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground_06_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground_06_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground_07_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground_07_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground_08_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground_08_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground_09_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground_09_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground_10_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground_10_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground_11_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground_11_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground_12_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground_12_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground_13_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ground_13_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ladder_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Ladder_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Lantern_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Lantern_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Mine_Enter_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Mine_Enter_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Mushrooms_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Mushrooms_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Rock_01_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Rock_01_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Rock_02_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Rock_02_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Rock_03_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Rock_03_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Rock_04_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Rock_04_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Rock_05_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Rock_05_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Rock_06_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Rock_06_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Rock_07_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Rock_07_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Rock_08_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Rock_08_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Sign_01_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Sign_01_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Sign_02_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Sign_02_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Sign_03_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Sign_03_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Sign_04_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Sign_04_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Sign_05_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Sign_05_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Sign_06_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Sign_06_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Spikes_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Spikes_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Spikes_1.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Spikes_1.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Spikes_2.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Spikes_2.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Statue_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Statue_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Wooden_Barrel_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Wooden_Barrel_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Wooden_Box_0.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/Wooden_Box_0.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/_Recovery/0 (11).unity" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/_Recovery/0 (11).unity.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Dark-Elf.slnx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/CHANGELOG.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/CHANGELOG.md.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/CustomGeometry.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/FillTessellation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/SSCollision.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/SSController.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/SSObjectPlacement.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/SSPreferences.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/SSProfile.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/TableOfContents.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2019_3_SSController_collider.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2019_3_SSController_noedit.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_010.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_011.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_012.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_013.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_014.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_015.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_016.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_017.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_018.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_019.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_020.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_021.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_022.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_023.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_024.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_025.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_026.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_027.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_028.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_029.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_030.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_031.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_032.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_033.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_034.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_035.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_036.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_037.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_038.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_039.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_040.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_041.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_042.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_043.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_044.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_045.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_046.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_047.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_048.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_049.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_5.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_7.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_8.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_9.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/2D_SpriteShape_CustomGeometry.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/ClosedShapeProfile.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/OpenShapeProfile.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/PropertyImage1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/SpriteAtlas_properties.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/SpriteShapeController_propUpdate.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/SpriteShape_InspectorOverlay.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/SpriteShape_ObjectPlacement.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/SpriteShape_Preferences.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/StretchedCorner.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/UpdatedEditSpline_2019-3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/enable_tangents.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/spriteshape-filltess-example.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/spriteshape-filltess-option.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/v1.1-AngleRange.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/v1.1-ClosedShapeSquare.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/v1.1-Collider.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/v1.1-ColliderOptionsDisable.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/v1.1-ColliderwOptions.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/v1.1-EditSpline.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/v1.1-SSControllerCP.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/v1.1-SSControllerCollider.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/v1.1-SSControllerSettings.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/v1.1-SSProfile.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/v1.1-UpdatedEditSpline.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/v1.1-WorkingExam.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/images/v1.1-shortcuts.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Documentation~/index.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/AngleRangeController.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/AngleRangeController.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/AngleRangeGUI.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/AngleRangeGUI.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/AngleRangeView.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/AngleRangeView.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/AssemblyInfo.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/AssemblyInfo.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/EditorSpriteGUIUtility.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/EditorSpriteGUIUtility.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/Handles.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/Handles/Shaders.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/Handles/Shaders/Sprites-Inspector.shader" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/Handles/Shaders/Sprites-Inspector.shader.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/Handles/ss_leftrange.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/Handles/ss_leftrange.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/Handles/ss_playhead.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/Handles/ss_playhead.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/Handles/ss_rightrange.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/Handles/ss_rightrange.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/Icons.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/Icons/SpriteShape@64.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/Icons/SpriteShape@64.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/Icons/SpriteShapeController@64.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/Icons/SpriteShapeController@64.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/ObjectMenuCreation.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/ObjectMenuCreation/AssetCreation.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/ObjectMenuCreation/AssetCreation.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/ObjectMenuCreation/DefaultAssets.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/ObjectMenuCreation/DefaultAssets/Sprite Shape Profiles.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/ObjectMenuCreation/DefaultAssets/Sprite Shape Profiles/Sprite Shape Profile.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/ObjectMenuCreation/DefaultAssets/Sprite Shape Profiles/Sprite Shape Profile.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/ObjectMenuCreation/DefaultAssets/Sprite Shapes.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/ObjectMenuCreation/DefaultAssets/Sprite Shapes/Closed Sprite Shape.prefab" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/ObjectMenuCreation/DefaultAssets/Sprite Shapes/Closed Sprite Shape.prefab.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/ObjectMenuCreation/DefaultAssets/Sprite Shapes/Open Sprite Shape.prefab" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/ObjectMenuCreation/DefaultAssets/Sprite Shapes/Open Sprite Shape.prefab.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/ObjectMenuCreation/DefaultAssets/Sprite Shapes/SpriteShapeEdge.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/ObjectMenuCreation/DefaultAssets/Sprite Shapes/SpriteShapeEdge.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/ObjectMenuCreation/DefaultAssets/Textures.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/ObjectMenuCreation/DefaultAssets/Textures/Sprite Shape Corner.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/ObjectMenuCreation/DefaultAssets/Textures/Sprite Shape Corner.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/ObjectMenuCreation/DefaultAssets/Textures/Sprite Shape Fill.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/ObjectMenuCreation/DefaultAssets/Textures/Sprite Shape Fill.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/ObjectMenuCreation/GameObjectCreation.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/ObjectMenuCreation/GameObjectCreation.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SceneDragAndDrop.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SceneDragAndDrop.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SpriteSelector.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SpriteSelector.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SpriteShapeAnalytics.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SpriteShapeAnalytics.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SpriteShapeAssetPostProcessor.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SpriteShapeAssetPostProcessor.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SpriteShapeControllerEditor.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SpriteShapeControllerEditor.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SpriteShapeEditor.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SpriteShapeEditor.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SpriteShapeEditorAnalytics.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SpriteShapeEditorAnalytics.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SpriteShapeEditorGUI.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SpriteShapeEditorGUI.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SpriteShapeEditorTool.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SpriteShapeEditorTool.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SpriteShapeEditorUtility.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SpriteShapeEditorUtility.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SpriteShapeHandleUtility.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SpriteShapeHandleUtility.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SpriteShapeObjectPlacementEditor.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SpriteShapeObjectPlacementEditor.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/Unity.2D.SpriteShape.Editor.asmdef" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/Unity.2D.SpriteShape.Editor.asmdef.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/LICENSE.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/LICENSE.md.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/README.md.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/AssemblyInfo.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/AssemblyInfo.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/BezierUtility.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/BezierUtility.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/External.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/External/LibTessDotNet.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/External/LibTessDotNet/Dict.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/External/LibTessDotNet/Dict.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/External/LibTessDotNet/Geom.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/External/LibTessDotNet/Geom.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/External/LibTessDotNet/LICENSE.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/External/LibTessDotNet/LICENSE.txt.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/External/LibTessDotNet/Mesh.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/External/LibTessDotNet/Mesh.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/External/LibTessDotNet/MeshUtils.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/External/LibTessDotNet/MeshUtils.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/External/LibTessDotNet/PriorityHeap.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/External/LibTessDotNet/PriorityHeap.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/External/LibTessDotNet/PriorityQueue.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/External/LibTessDotNet/PriorityQueue.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/External/LibTessDotNet/Sweep.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/External/LibTessDotNet/Sweep.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/External/LibTessDotNet/Tess.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/External/LibTessDotNet/Tess.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/Spline.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/Spline.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/SplineUtility.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/SplineUtility.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/SpriteShape.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/SpriteShape.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/SpriteShapeController.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/SpriteShapeController.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/SpriteShapeDefaultCreator.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/SpriteShapeDefaultCreator.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/SpriteShapeGenerator.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/SpriteShapeGenerator.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/SpriteShapeGeometryCache.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/SpriteShapeGeometryCache.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/SpriteShapeGeometryCreator.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/SpriteShapeGeometryCreator.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/SpriteShapeGeometryModifier.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/SpriteShapeGeometryModifier.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/SpriteShapeObjectPlacement.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/SpriteShapeObjectPlacement.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/Unity.2D.SpriteShape.Runtime.asmdef" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/Unity.2D.SpriteShape.Runtime.asmdef.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Prefabs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Prefabs/TreeSprite.prefab" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Prefabs/TreeSprite.prefab.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Scenes.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Scenes/Colliders.unity" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Scenes/Colliders.unity.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Scenes/ConformingSplineScene.unity" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Scenes/ConformingSplineScene.unity.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Scenes/SimpleDrawScene.unity" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Scenes/SimpleDrawScene.unity.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Scenes/SimplifiedSpriteShape.unity" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Scenes/SimplifiedSpriteShape.unity.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Scenes/SprinklePrefabs.unity" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Scenes/SprinklePrefabs.unity.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Scripts.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Scripts/Clipper.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Scripts/Clipper.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Scripts/ConformingSpline.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Scripts/ConformingSpline.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Scripts/GenerateSpriteShapes.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Scripts/GenerateSpriteShapes.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Scripts/GeometryCollider.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Scripts/GeometryCollider.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Scripts/LegacyCollider.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Scripts/LegacyCollider.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Scripts/SimpleDraw.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Scripts/SimpleDraw.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Scripts/Sprinkler.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Scripts/Sprinkler.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Sprite Shape Profiles.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Sprite Shape Profiles/Branch.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Sprite Shape Profiles/Branch.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Sprite Shape Profiles/Castle Wall.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Sprite Shape Profiles/Castle Wall.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Sprite Shape Profiles/Simple1.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Sprite Shape Profiles/Simple1.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Sprite Shape Profiles/Simple2.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Sprite Shape Profiles/Simple2.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Sprite Shape Profiles/Simple3.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Sprite Shape Profiles/Simple3.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Sprite Shape Profiles/Tree A.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Sprite Shape Profiles/Tree A.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Sprites.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Sprites/CastleWall.psd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Sprites/CastleWall.psd.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Sprites/IceSprite.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Sprites/IceSprite.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Sprites/PlankSprite.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Sprites/PlankSprite.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Sprites/RoadSprite.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Sprites/RoadSprite.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Sprites/Tree Fill A.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Sprites/Tree Fill A.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Sprites/TreeSprite.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Sprites/TreeSprite.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Sprites/TreeTrunk01.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Sprites/TreeTrunk01.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Textures.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Textures/CastleWallFill.psd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Extras/Textures/CastleWallFill.psd.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/1 Basics.unity" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/1 Basics.unity.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/2 Corners.unity" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/2 Corners.unity.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/3 Platformer.unity" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/3 Platformer.unity.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/4 CustomGeometry.unity" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/4 CustomGeometry.unity.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Scripts/SpriteShapeColored.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Scripts/SpriteShapeColored.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Scripts/SpriteShapeColored.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Scripts/SpriteShapeColored.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprite Shape Profiles.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprite Shape Profiles/Basic.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprite Shape Profiles/Basic.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprite Shape Profiles/Castle Wall.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprite Shape Profiles/Castle Wall.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprite Shape Profiles/Grass Strip.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprite Shape Profiles/Grass Strip.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprite Shape Profiles/Grass and Rocks.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprite Shape Profiles/Grass and Rocks.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprite Shape Profiles/Platform Supports.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprite Shape Profiles/Platform Supports.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprite Shape Profiles/Platform.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprite Shape Profiles/Platform.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprite Shape Profiles/Tree A.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprite Shape Profiles/Tree A.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprite Shape Profiles/Tree B.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprite Shape Profiles/Tree B.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprite Shape Profiles/Tree C.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprite Shape Profiles/Tree C.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprites.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprites/CastleWall.psd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprites/CastleWall.psd.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprites/Dark Grey Fill.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprites/Dark Grey Fill.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprites/Grass Outline.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprites/Grass Outline.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprites/Grass Strip.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprites/Grass Strip.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprites/Grass Top - With Flowers.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprites/Grass Top - With Flowers.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprites/Grass Top - With Small Rocks.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprites/Grass Top - With Small Rocks.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprites/Grass Top.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprites/Grass Top.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprites/Orange Outline.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprites/Orange Outline.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprites/Rock Fill.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprites/Rock Fill.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprites/Rocks.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprites/Rocks.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprites/Tree FIll C.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprites/Tree FIll C.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprites/Tree Fill A.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprites/Tree Fill A.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprites/Tree Fill B.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Sprites/Tree Fill B.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Textures.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Textures/CastleWallFill.psd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Samples~/Samples/Textures/CastleWallFill.psd.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Tests.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Tests/Editor.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Tests/Editor/PlaceholderTests.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Tests/Editor/PlaceholderTests.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Tests/Editor/Unity.2D.SpriteShape.EditorTests.asmdef" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Tests/Editor/Unity.2D.SpriteShape.EditorTests.asmdef.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Third Party Notices.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Third Party Notices.md.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/package.json.meta" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Dark-Elf/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Dark-Elf/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_1/Demon_Archer1.controller" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_1/Demon_Archer1.controller" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Succubus.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Succubus.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Bag.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Bag.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Decor_Mechanism.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Decor_Mechanism.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Decor_Rock_01.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Decor_Rock_01.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Decor_Rock_02.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Decor_Rock_02.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Fence.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Fence.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Lantern.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Lantern.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Mine_Enter.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Mine_Enter.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Mushrooms.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Mushrooms.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Rock_01.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Rock_01.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Rock_02.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Rock_02.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Rock_03.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Rock_03.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Rock_04.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Rock_04.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Rock_05.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Rock_05.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Rock_06.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Rock_06.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Rock_07.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Rock_07.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Rock_08.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Rock_08.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Sign_01.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Sign_01.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Sign_02.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Sign_02.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Sign_03.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Sign_03.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Sign_04.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Sign_04.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Sign_05.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Sign_05.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Sign_06.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Sign_06.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Statue.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Environment/Statue.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Bonus.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Bonus.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Brick_01.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Brick_01.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Brick_02.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Brick_02.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Bridge_01.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Bridge_01.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Bridge_02.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Bridge_02.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Decor_Brick.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Decor_Brick.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground-Additional_01.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground-Additional_01.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground-Additional_02.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground-Additional_02.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground-Additional_03.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground-Additional_03.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground-Additional_04.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground-Additional_04.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground-Additional_05.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground-Additional_05.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground-Additional_06.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground-Additional_06.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground-Additional_07.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground-Additional_07.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground_01.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground_01.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground_02.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground_02.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground_03.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground_03.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground_04.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground_04.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground_05.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground_05.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground_06.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground_06.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground_07.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground_07.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground_08.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground_08.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground_09.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground_09.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground_10.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground_10.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground_11.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground_11.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground_12.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground_12.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground_13.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ground_13.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ladder.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Ladder.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Spikes.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Spikes.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Wooden_Barrel.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Wooden_Barrel.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Wooden_Box.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map2/Platformer/Wooden_Box.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Decor_Rock_01.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Decor_Rock_01.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Decor_Rock_02.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Decor_Rock_02.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Demonic_Tree_01.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Demonic_Tree_01.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Demonic_Tree_02.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Demonic_Tree_02.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Fence.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Fence.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Lantern.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Lantern.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Rift.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Rift.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Rock_01.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Rock_01.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Rock_02.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Rock_02.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Rock_03.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Rock_03.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Rock_04.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Rock_04.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Rock_05.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Rock_05.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Rock_06.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Rock_06.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Rock_07.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Rock_07.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Rock_08.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Rock_08.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Shield.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Shield.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Sign_01.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Sign_01.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Sign_02.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Sign_02.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Sign_03.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Sign_03.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Sign_04.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Sign_04.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Sign_05.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Sign_05.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Sign_06.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Sign_06.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Statue.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Environment/Statue.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Bonus.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Bonus.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Brick_01.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Brick_01.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Brick_02.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Brick_02.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Bridge_01.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Bridge_01.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Bridge_02.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Bridge_02.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Decor_Brick.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Decor_Brick.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground-Additional_01.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground-Additional_01.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground-Additional_02.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground-Additional_02.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground-Additional_03.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground-Additional_03.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground-Additional_04.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground-Additional_04.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground-Additional_05.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground-Additional_05.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground-Additional_06.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground-Additional_06.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground-Additional_07.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground-Additional_07.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground_01.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground_01.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground_02.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground_02.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground_03.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground_03.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground_04.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground_04.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground_05.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground_05.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground_06.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground_06.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground_07.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground_07.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground_08.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground_08.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground_09.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground_09.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground_10.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground_10.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground_11.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground_11.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground_12.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground_12.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground_13.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ground_13.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ladder.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Ladder.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Spikes.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Spikes.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Wooden_Barrel.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Wooden_Barrel.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Wooden_Box.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Platformer/Wooden_Box.png.meta" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scenes/MapMain.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/MapMain.unity" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/Core/Enemy.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/Core/Enemy.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemonArcher_1/DemonArcher1.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemonArcher_1/DemonArcher1.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Succubus/Succubus.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Succubus/Succubus.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/AutoRevive.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/AutoRevive.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/Data/D_Enemy.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/Data/D_Enemy.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Tilemap/Map2/TileMap2.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Tilemap/Map2/TileMap2.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Packages/packages-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/packages-lock.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ProjectSettings/ProjectSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/ProjectSettings.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/CurrentMaximizeLayout.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/CurrentMaximizeLayout.dwlt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -63,7 +636,7 @@
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;https://github.com/ducklong0210/Dark-Elf.git&quot;,
-    &quot;accountId&quot;: &quot;100151f2-5766-451b-a24b-dbb71b9c2b60&quot;
+    &quot;accountId&quot;: &quot;7dec94b2-ad18-42c6-abe7-51c76e074b8e&quot;
   }
 }</component>
   <component name="HighlightingSettingsPerFile">
@@ -96,6 +669,7 @@
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Succubus/Succubus_MoveState.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Succubus/Succubus_PlayerDetectedState.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/AttackState.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/AutoRevive.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/ChargeState.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/Data/D_MeleeAttackState.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/Data/D_RangedAttackState.cs" root0="FORCE_HIGHLIGHTING" />
@@ -172,7 +746,7 @@
 }</component>
   <component name="RunManager" selected="Standalone Player.Start Unity">
     <configuration name="Start Unity" type="RunUnityExe" factoryName="Unity Executable">
-      <option name="EXE_PATH" value="$USER_HOME$/Downloads/6000.3.7f1/Unity.app/Contents/MacOS/Unity" />
+      <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\6000.3.7f1\Editor\Unity.exe" />
       <option name="PROGRAM_PARAMETERS" value="-projectPath C:\Users\Admin\Documents\GitHub\Dark-Elf -debugCodeOptimization" />
       <option name="WORKING_DIRECTORY" value="C:\Users\Admin\Documents\GitHub\Dark-Elf" />
       <option name="PASS_PARENT_ENVS" value="1" />
@@ -182,7 +756,7 @@
       <method v="2" />
     </configuration>
     <configuration name="Unit Tests (batch mode)" type="RunUnityExe" factoryName="Unity Executable">
-      <option name="EXE_PATH" value="$USER_HOME$/Downloads/6000.3.7f1/Unity.app/Contents/MacOS/Unity" />
+      <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\6000.3.7f1\Editor\Unity.exe" />
       <option name="PROGRAM_PARAMETERS" value="-runTests -batchmode -projectPath C:\Users\Admin\Documents\GitHub\Dark-Elf -testResults Logs/results.xml -logFile Logs/Editor.log -testPlatform EditMode -debugCodeOptimization" />
       <option name="WORKING_DIRECTORY" value="C:\Users\Admin\Documents\GitHub\Dark-Elf" />
       <option name="PASS_PARENT_ENVS" value="1" />
@@ -262,6 +836,10 @@
       <workItem from="1778779167378" duration="1424000" />
       <workItem from="1778808708142" duration="28000" />
       <workItem from="1778811563635" duration="10667000" />
+      <workItem from="1779264204411" duration="2000" />
+      <workItem from="1779264221617" duration="1376000" />
+      <workItem from="1779333740720" duration="4237000" />
+      <workItem from="1779426341251" duration="2251000" />
     </task>
     <task id="LOCAL-00001" summary="Commit thử">
       <option name="closed" value="true" />

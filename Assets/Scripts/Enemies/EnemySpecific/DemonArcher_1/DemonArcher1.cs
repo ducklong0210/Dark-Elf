@@ -53,6 +53,7 @@ public class DemonArcher1 : Enemy
 
     public override void Start()
     {
+        currentHealth = MaxHealth;
         enemyStateMachine.Initialize(moveState);
     }
 

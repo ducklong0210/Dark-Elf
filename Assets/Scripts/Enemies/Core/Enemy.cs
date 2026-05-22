@@ -17,8 +17,10 @@ public class Enemy : MonoBehaviour
     public DeadState enemyDeadState { get; set; } // subclass gán vào đây
 
     public Vector3 startPos; // vị trí ban đầu
-    public float currentHealth; // máu hn tại
-
+    [Header("Health")]
+    [SerializeField] private float maxHealth = 30f; // máu tối đa - điền riêng cho từng con 
+    public float MaxHealth => maxHealth; // để các script khác đọc được
+    public float currentHealth; // máu hiện tại
     [SerializeField] private Transform wallCheck; // kiểm tra quái có chạm tường k
     [SerializeField] private Transform ledgeCheck; // kiểm tra dưới chân có vực k 
     [SerializeField] private Transform playerCheck; // tìm player
@@ -42,7 +44,8 @@ public class Enemy : MonoBehaviour
 
     public virtual void Start()
     {
-        currentHealth = enemyData.maxHealth;
+        // khởi tạo với máu tối đa 
+        currentHealth = maxHealth;
         if (enemyIdleState != null)
             enemyStateMachine.Initialize(enemyIdleState);
     }
