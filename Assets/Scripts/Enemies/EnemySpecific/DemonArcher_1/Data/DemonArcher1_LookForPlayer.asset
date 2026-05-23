@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 32220b4d774083e469976c115097c54e, type: 3}
   m_Name: DemonArcher1_LookForPlayer
   m_EditorClassIdentifier: Assembly-CSharp::D_LookForPlayerState
-  amountOfTurns: 1
+  amountOfTurns: 2
   timeBetweenTurns: 0.75
