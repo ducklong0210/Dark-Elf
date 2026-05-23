@@ -129,10 +129,10 @@ TextureImporter:
       name: 0_Archer_Shooting in The Air_000_0
       rect:
         serializedVersion: 2
-        x: 207
+        x: 212
         y: 176
-        width: 524
-        height: 568
+        width: 512
+        height: 552
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

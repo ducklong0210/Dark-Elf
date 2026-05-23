@@ -129,10 +129,10 @@ TextureImporter:
       name: 0_Archer_Run Throwing_011_0
       rect:
         serializedVersion: 2
-        x: 207
+        x: 213
         y: 152
-        width: 404
-        height: 558
+        width: 380
+        height: 543
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

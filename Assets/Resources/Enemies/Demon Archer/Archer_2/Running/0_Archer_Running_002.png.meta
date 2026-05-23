@@ -129,10 +129,10 @@ TextureImporter:
       name: 0_Archer_Running_002_0
       rect:
         serializedVersion: 2
-        x: 205
+        x: 210
         y: 157
-        width: 403
-        height: 560
+        width: 380
+        height: 545
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

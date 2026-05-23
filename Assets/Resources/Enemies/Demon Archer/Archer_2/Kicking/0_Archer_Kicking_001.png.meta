@@ -129,10 +129,10 @@ TextureImporter:
       name: 0_Archer_Kicking_001_0
       rect:
         serializedVersion: 2
-        x: 227
+        x: 228
         y: 148
-        width: 401
-        height: 562
+        width: 381
+        height: 545
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
