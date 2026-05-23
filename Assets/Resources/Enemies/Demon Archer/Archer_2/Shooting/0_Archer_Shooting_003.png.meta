@@ -129,10 +129,10 @@ TextureImporter:
       name: 0_Archer_Shooting_003_0
       rect:
         serializedVersion: 2
-        x: 205
+        x: 209
         y: 148
-        width: 503
-        height: 555
+        width: 492
+        height: 539
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

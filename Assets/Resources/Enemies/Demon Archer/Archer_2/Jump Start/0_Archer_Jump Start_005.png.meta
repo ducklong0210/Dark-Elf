@@ -129,10 +129,10 @@ TextureImporter:
       name: 0_Archer_Jump Start_005_0
       rect:
         serializedVersion: 2
-        x: 211
+        x: 215
         y: 171
-        width: 403
-        height: 566
+        width: 380
+        height: 550
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

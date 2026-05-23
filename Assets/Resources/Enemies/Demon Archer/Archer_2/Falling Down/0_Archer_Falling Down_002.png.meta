@@ -131,8 +131,8 @@ TextureImporter:
         serializedVersion: 2
         x: 265
         y: 180
-        width: 421
-        height: 573
+        width: 413
+        height: 554
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

@@ -129,10 +129,10 @@ TextureImporter:
       name: 0_Archer_Dying_002_0
       rect:
         serializedVersion: 2
-        x: 272
+        x: 269
         y: 167
-        width: 402
-        height: 558
+        width: 391
+        height: 540
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

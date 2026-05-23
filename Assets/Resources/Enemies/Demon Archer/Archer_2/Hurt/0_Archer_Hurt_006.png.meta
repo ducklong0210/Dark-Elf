@@ -129,10 +129,10 @@ TextureImporter:
       name: 0_Archer_Hurt_006_0
       rect:
         serializedVersion: 2
-        x: 132
+        x: 149
         y: 148
-        width: 454
-        height: 540
+        width: 437
+        height: 533
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
