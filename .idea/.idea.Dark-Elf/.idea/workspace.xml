@@ -12,43 +12,137 @@
   <component name="ChangeListManager">
     <list default="true" id="5b41b6d3-b63f-4b13-9316-6ab335583a42" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Dark-Elf/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Dark-Elf/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_1/Archer_PlayerDeteced.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_1/Archer_PlayerDeteced.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_2/Archer_Charge.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_2/Archer_Charge.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_2/Archer_Death.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_2/Archer_Death.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_2/Archer_Hurt.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_2/Archer_Hurt.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_2/Archer_Idle.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_2/Archer_Idle.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_2/Archer_MeleeAttack.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_2/Archer_MeleeAttack.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_2/Archer_PlayerDetected.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_2/Archer_PlayerDetected.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_2/Archer_RangedAttack.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_2/Archer_RangedAttack.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_2/Archer_Run.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_2/Archer_Run.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_2/Demon_Acher2.controller" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Enemy/Demon Archer/Archer_2/Demon_Acher2.controller" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Devil/Devil_PlayerDetected.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Enemy/Devil/Devil_PlayerDetected.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Succubus_PlayerDetected.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Enemy/Succubus/Succubus_PlayerDetected.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Enemy_Demon_Archer1.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Enemy_Demon_Archer1.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_000.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_000.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_001.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_001.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_002.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_002.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_003.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_003.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_004.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_004.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_005.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_005.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_006.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_006.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_007.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_007.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_008.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_008.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_009.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_009.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_010.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_010.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_011.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_011.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_012.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_012.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_013.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_013.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_014.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Death/0_Archer_Dying_014.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Falling Down/0_Archer_Falling Down_000.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Falling Down/0_Archer_Falling Down_000.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Falling Down/0_Archer_Falling Down_001.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Falling Down/0_Archer_Falling Down_001.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Falling Down/0_Archer_Falling Down_002.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Falling Down/0_Archer_Falling Down_002.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Falling Down/0_Archer_Falling Down_003.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Falling Down/0_Archer_Falling Down_003.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Falling Down/0_Archer_Falling Down_004.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Falling Down/0_Archer_Falling Down_004.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Falling Down/0_Archer_Falling Down_005.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Falling Down/0_Archer_Falling Down_005.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Hurt/0_Archer_Hurt_000.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Hurt/0_Archer_Hurt_000.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Hurt/0_Archer_Hurt_001.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Hurt/0_Archer_Hurt_001.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Hurt/0_Archer_Hurt_002.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Hurt/0_Archer_Hurt_002.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Hurt/0_Archer_Hurt_003.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Hurt/0_Archer_Hurt_003.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Hurt/0_Archer_Hurt_004.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Hurt/0_Archer_Hurt_004.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Hurt/0_Archer_Hurt_005.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Hurt/0_Archer_Hurt_005.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Hurt/0_Archer_Hurt_006.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Hurt/0_Archer_Hurt_006.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Hurt/0_Archer_Hurt_007.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Hurt/0_Archer_Hurt_007.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Hurt/0_Archer_Hurt_008.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Hurt/0_Archer_Hurt_008.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Hurt/0_Archer_Hurt_009.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Hurt/0_Archer_Hurt_009.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Hurt/0_Archer_Hurt_010.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Hurt/0_Archer_Hurt_010.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Hurt/0_Archer_Hurt_011.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Hurt/0_Archer_Hurt_011.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_000.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_000.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_001.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_001.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_002.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_002.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_003.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_003.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_004.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_004.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_005.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_005.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_006.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_006.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_007.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_007.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_008.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_008.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_009.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_009.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_010.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_010.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_011.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_011.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_012.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_012.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_013.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_013.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_014.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_014.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_015.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_015.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_016.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_016.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_017.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle Blinking_017.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_000.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_000.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_001.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_001.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_002.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_002.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_003.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_003.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_004.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_004.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_005.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_005.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_006.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_006.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_007.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_007.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_008.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_008.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_009.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_009.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_010.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_010.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_011.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_011.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_012.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_012.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_013.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_013.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_014.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_014.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_015.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_015.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_016.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_016.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_017.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Idle/0_Archer_Idle_017.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Jump Loop/0_Archer_Jump Loop_000.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Jump Loop/0_Archer_Jump Loop_000.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Jump Loop/0_Archer_Jump Loop_001.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Jump Loop/0_Archer_Jump Loop_001.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Jump Loop/0_Archer_Jump Loop_002.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Jump Loop/0_Archer_Jump Loop_002.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Jump Loop/0_Archer_Jump Loop_003.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Jump Loop/0_Archer_Jump Loop_003.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Jump Loop/0_Archer_Jump Loop_004.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Jump Loop/0_Archer_Jump Loop_004.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Jump Loop/0_Archer_Jump Loop_005.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Jump Loop/0_Archer_Jump Loop_005.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Jump Start/0_Archer_Jump Start_000.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Jump Start/0_Archer_Jump Start_000.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Jump Start/0_Archer_Jump Start_001.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Jump Start/0_Archer_Jump Start_001.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Jump Start/0_Archer_Jump Start_002.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Jump Start/0_Archer_Jump Start_002.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Jump Start/0_Archer_Jump Start_003.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Jump Start/0_Archer_Jump Start_003.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Jump Start/0_Archer_Jump Start_004.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Jump Start/0_Archer_Jump Start_004.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Jump Start/0_Archer_Jump Start_005.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Jump Start/0_Archer_Jump Start_005.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Kicking/0_Archer_Kicking_000.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Kicking/0_Archer_Kicking_000.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Kicking/0_Archer_Kicking_001.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Kicking/0_Archer_Kicking_001.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Kicking/0_Archer_Kicking_002.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Kicking/0_Archer_Kicking_002.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Kicking/0_Archer_Kicking_003.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Kicking/0_Archer_Kicking_003.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Kicking/0_Archer_Kicking_004.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Kicking/0_Archer_Kicking_004.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Kicking/0_Archer_Kicking_005.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Kicking/0_Archer_Kicking_005.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Kicking/0_Archer_Kicking_006.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Kicking/0_Archer_Kicking_006.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Kicking/0_Archer_Kicking_007.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Kicking/0_Archer_Kicking_007.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Kicking/0_Archer_Kicking_008.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Kicking/0_Archer_Kicking_008.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Kicking/0_Archer_Kicking_009.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Kicking/0_Archer_Kicking_009.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Kicking/0_Archer_Kicking_010.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Kicking/0_Archer_Kicking_010.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Kicking/0_Archer_Kicking_011.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/Kicking/0_Archer_Kicking_011.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/MeleeAttack/0_Archer_Run Shooting_000.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/MeleeAttack/0_Archer_Run Shooting_000.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/MeleeAttack/0_Archer_Run Shooting_001.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/MeleeAttack/0_Archer_Run Shooting_001.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/MeleeAttack/0_Archer_Run Shooting_002.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/MeleeAttack/0_Archer_Run Shooting_002.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/MeleeAttack/0_Archer_Run Shooting_003.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/MeleeAttack/0_Archer_Run Shooting_003.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/MeleeAttack/0_Archer_Run Shooting_004.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/MeleeAttack/0_Archer_Run Shooting_004.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/MeleeAttack/0_Archer_Run Shooting_005.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/MeleeAttack/0_Archer_Run Shooting_005.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/MeleeAttack/0_Archer_Run Shooting_006.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/MeleeAttack/0_Archer_Run Shooting_006.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/MeleeAttack/0_Archer_Run Shooting_007.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/MeleeAttack/0_Archer_Run Shooting_007.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/MeleeAttack/0_Archer_Run Shooting_008.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/MeleeAttack/0_Archer_Run Shooting_008.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/MeleeAttack/0_Archer_Run Shooting_009.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/MeleeAttack/0_Archer_Run Shooting_009.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/MeleeAttack/0_Archer_Run Shooting_010.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/MeleeAttack/0_Archer_Run Shooting_010.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/MeleeAttack/0_Archer_Run Shooting_011.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Enemies/Boss/MeleeAttack/0_Archer_Run Shooting_011.png.meta" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scenes/Map2.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Map2.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemoArcher_2.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemoArcher_2/Data.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemoArcher_2/DemonArcher2.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemoArcher_2/DemonArcher2.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemoArcher_2/DemonArcher2_Charge.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemoArcher_2/DemonArcher2_Charge.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemoArcher_2/DemonArcher2_DeadState.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemoArcher_2/DemonArcher2_DeadState.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemoArcher_2/DemonArcher2_HurtState.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemoArcher_2/DemonArcher2_HurtState.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemoArcher_2/DemonArcher2_IdleState.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemoArcher_2/DemonArcher2_IdleState.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemoArcher_2/DemonArcher2_LookForPlayer.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemoArcher_2/DemonArcher2_LookForPlayer.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemoArcher_2/DemonArcher2_MeleeAttackState.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemoArcher_2/DemonArcher2_MeleeAttackState.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemoArcher_2/DemonArcher2_MoveState.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemoArcher_2/DemonArcher2_MoveState.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemoArcher_2/DemonArcher2_PlayerDetectedState.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemoArcher_2/DemonArcher2_PlayerDetectedState.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemoArcher_2/DemonArcher2_RangedAttackState.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemoArcher_2/DemonArcher2_RangedAttackState.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemonArcher_1/Data/DemonArcher1_LookForPlayer.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemonArcher_1/Data/DemonArcher1_LookForPlayer.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/MapMain.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/MapMain.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Menu.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Menu.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/UI/UIManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/UI/UIManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Fonts &amp; Materials/LiberationSans SDF - Fallback.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Fonts &amp; Materials/LiberationSans SDF - Fallback.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/EditorBuildSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/EditorBuildSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -298,7 +392,8 @@
       <workItem from="1779264221617" duration="1376000" />
       <workItem from="1779333740720" duration="4237000" />
       <workItem from="1779426341251" duration="6274000" />
-      <workItem from="1779511338096" duration="17812000" />
+      <workItem from="1779511338096" duration="19584000" />
+      <workItem from="1779610788912" duration="785000" />
     </task>
     <task id="LOCAL-00001" summary="Commit thử">
       <option name="closed" value="true" />
@@ -508,7 +603,15 @@
       <option name="project" value="LOCAL" />
       <updated>1779549195047</updated>
     </task>
-    <option name="localTasksCounter" value="27" />
+    <task id="LOCAL-00027" summary="thêm quái bắn tầm xa và sửa lại thời gian của animation playerdetected">
+      <option name="closed" value="true" />
+      <created>1779550983376</created>
+      <option name="number" value="00027" />
+      <option name="presentableId" value="LOCAL-00027" />
+      <option name="project" value="LOCAL" />
+      <updated>1779550983376</updated>
+    </task>
+    <option name="localTasksCounter" value="28" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -535,7 +638,6 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
-    <MESSAGE value="up" />
     <MESSAGE value="xóa file log" />
     <MESSAGE value="Edit file PlayerController" />
     <MESSAGE value="Demo lên git" />
@@ -560,7 +662,8 @@
     <MESSAGE value="sửa lại menu play thêm điều kiện để hện thị continue" />
     <MESSAGE value="thêm map thứ 2 vào" />
     <MESSAGE value="thêm quái tấn công cận chiến và thêm đi xuyên qua quái, thêm jumpad và di chuyển giữa 2 vị trí đưa player di chuyển" />
-    <option name="LAST_COMMIT_MESSAGE" value="thêm quái tấn công cận chiến và thêm đi xuyên qua quái, thêm jumpad và di chuyển giữa 2 vị trí đưa player di chuyển" />
+    <MESSAGE value="thêm quái bắn tầm xa và sửa lại thời gian của animation playerdetected" />
+    <option name="LAST_COMMIT_MESSAGE" value="thêm quái bắn tầm xa và sửa lại thời gian của animation playerdetected" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

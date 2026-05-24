@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: df5dc4bdbafc2d44c8e237a58452ec5c
+guid: 96365b9fa36f89c468640526b50d0863
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7345345691744336895
-    second: 0_Archer_Idle Blinking_008_0
+      213: -1879217380407293027
+    second: intro_lanch_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -126,13 +126,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 0_Archer_Idle Blinking_008_0
+      name: intro_lanch_0
       rect:
         serializedVersion: 2
-        x: 224
-        y: 148
-        width: 421
-        height: 573
+        x: 0
+        y: 0
+        width: 1692
+        height: 930
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -141,8 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 104022bb207101a90800000000000000
-      internalID: -7345345691744336895
+      spriteID: d9b4511cfbdabe5e0800000000000000
+      internalID: -1879217380407293027
       vertices: []
       indices: 
       edges: []
@@ -161,7 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      0_Archer_Idle Blinking_008_0: -7345345691744336895
+      intro_lanch_0: -1879217380407293027
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

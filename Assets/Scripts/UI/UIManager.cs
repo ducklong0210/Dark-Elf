@@ -23,7 +23,10 @@ public class UIManager : MonoBehaviour
     {
         SaveManager.instance.CreateNewPlayer();
     }
-
+    public void OnClickLaunch()
+    {
+        LevelManager.instance.LoadScene("Launch");
+    }
     public void OnClickContinue()
     {
         SaveManager.instance.LoadPlayerData();

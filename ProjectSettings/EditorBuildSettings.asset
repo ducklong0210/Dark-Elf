@@ -9,6 +9,9 @@ EditorBuildSettings:
     path: Assets/Scenes/Menu.unity
     guid: 3d0d7cea1dfc4e84498207fb4435bcf5
   - enabled: 1
+    path: Assets/Scenes/Launch.unity
+    guid: 6ea80b2a54be6934db3c5dac9ac47809
+  - enabled: 1
     path: Assets/Scenes/MapMain.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
