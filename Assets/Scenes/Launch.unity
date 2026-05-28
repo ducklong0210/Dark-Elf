@@ -228,7 +228,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -278}
+  m_AnchoredPosition: {x: 0, y: -300}
   m_SizeDelta: {x: 49.77, y: 4.7402}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &89047340
@@ -254,8 +254,8 @@ MonoBehaviour:
   m_text: "M\u1EA3nh v\u1EE1 qu\xE1 kh\u1EE9 \u0111ang \u0111\u1EE3i b\u1EA1n \u1EDF
     cu\u1ED1i con \u0111\u01B0\u1EDDng.\nH\xE0nh tr\xECnh b\u1EAFt \u0111\u1EA7u!"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 074ae02f285fc0e4d8c978c9923c8f38, type: 2}
+  m_sharedMaterial: {fileID: -1299943328951376877, guid: 074ae02f285fc0e4d8c978c9923c8f38, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -352,7 +352,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  - {fileID: -1299943328951376877, guid: 074ae02f285fc0e4d8c978c9923c8f38, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -611,7 +611,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 4.99, y: 182}
+  m_AnchoredPosition: {x: 11, y: 174}
   m_SizeDelta: {x: 818.52, y: 77.93}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &277413402
@@ -636,8 +636,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "ch\xE0o m\u1EEBng \u0111\u1EBFn v\u1EDBi m\u1EA3nh \u0111\u1EA5t Letheia"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 074ae02f285fc0e4d8c978c9923c8f38, type: 2}
+  m_sharedMaterial: {fileID: -1299943328951376877, guid: 074ae02f285fc0e4d8c978c9923c8f38, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -661,7 +661,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 35.5
+  m_fontSize: 37.65
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -1467,7 +1467,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.14999008, y: 6}
+  m_AnchoredPosition: {x: 0.14999008, y: -1}
   m_SizeDelta: {x: 50.07, y: 4.1}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &873769671
@@ -1493,15 +1493,15 @@ MonoBehaviour:
   m_text: "T\u1EC9nh d\u1EADy trong b\xF3ng t\u1ED1i... k\xFD \u1EE9c c\u1EE7a b\u1EA1n
     ho\xE0n to\xE0n tr\u1ED1ng r\u1ED7ng."
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 074ae02f285fc0e4d8c978c9923c8f38, type: 2}
+  m_sharedMaterial: {fileID: -1299943328951376877, guid: 074ae02f285fc0e4d8c978c9923c8f38, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281423996
-  m_fontColor: {r: 0.48627454, g: 0.34509805, b: 0.19215688, a: 1}
+    rgba: 4282607762
+  m_fontColor: {r: 0.57254905, g: 0.40784314, b: 0.2627451, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -1591,7 +1591,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  - {fileID: -1299943328951376877, guid: 074ae02f285fc0e4d8c978c9923c8f38, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1649,7 +1649,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.0000095367, y: -172}
+  m_AnchoredPosition: {x: 0.0000095367, y: -194}
   m_SizeDelta: {x: 49.77, y: 4.6506}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &956405649
@@ -1675,8 +1675,8 @@ MonoBehaviour:
   m_text: "\u0110\u1EC3 t\xECm l\u1EA1i ch\xEDnh m\xECnh, h\xE3y v\u01B0\u1EE3t qua
     3 t\u1EA7ng th\u1EED th\xE1ch \u0111\u1EA7y c\u1EA1m b\u1EABy ph\xEDa tr\u01B0\u1EDBc."
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 074ae02f285fc0e4d8c978c9923c8f38, type: 2}
+  m_sharedMaterial: {fileID: -1299943328951376877, guid: 074ae02f285fc0e4d8c978c9923c8f38, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1773,7 +1773,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  - {fileID: -1299943328951376877, guid: 074ae02f285fc0e4d8c978c9923c8f38, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1968,8 +1968,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.0000095367, y: -94}
-  m_SizeDelta: {x: 49.77, y: 3.58}
+  m_AnchoredPosition: {x: 6.73, y: -103}
+  m_SizeDelta: {x: 50.44, y: 3.58}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1187333978
 MonoBehaviour:
@@ -1994,8 +1994,8 @@ MonoBehaviour:
   m_text: "B\u1EA1n l\xE0 <color=#8B0000><b>Dark Elf</b></color> \u2014 chi\u1EBFn
     binh duy nh\u1EA5t c\xF2n s\xF3t l\u1EA1i."
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 074ae02f285fc0e4d8c978c9923c8f38, type: 2}
+  m_sharedMaterial: {fileID: -1299943328951376877, guid: 074ae02f285fc0e4d8c978c9923c8f38, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -2092,7 +2092,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  - {fileID: -1299943328951376877, guid: 074ae02f285fc0e4d8c978c9923c8f38, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -2429,7 +2429,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -0.000061035156, y: 21}
+  m_AnchoredPosition: {x: -0.000061035156, y: -35}
   m_SizeDelta: {x: 249.5, y: 89.8}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1805319483
@@ -2454,8 +2454,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "Ti\u1EBFp Theo"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 074ae02f285fc0e4d8c978c9923c8f38, type: 2}
+  m_sharedMaterial: {fileID: -1299943328951376877, guid: 074ae02f285fc0e4d8c978c9923c8f38, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -2479,13 +2479,13 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 70
-  m_fontSizeBase: 70
+  m_fontSize: 60
+  m_fontSizeBase: 60
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 1
+  m_fontStyle: 17
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
