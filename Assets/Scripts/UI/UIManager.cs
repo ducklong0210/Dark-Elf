@@ -19,10 +19,7 @@ public class UIManager : MonoBehaviour
     }
 
     // Gọi thông qua instance
-    public void OnClickNewGame()
-    {
-        SaveManager.instance.CreateNewPlayer();
-    }
+    
     public void OnClickLaunch()
     {
         LevelManager.instance.LoadScene("Launch");
