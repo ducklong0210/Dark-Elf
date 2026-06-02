@@ -12,9 +12,13 @@ public class IntroManager : MonoBehaviour
     public float delayBetweenTexts = 0.8f;  // Thời gian chờ sau khi chạy xong 1 câu để sang câu tiếp theo
     
     public GameObject menuButton;
-    void Start()
+    public GameObject skipButton;
+    
+    private Coroutine introCoroutine; //quản lý  Coroutine khi bấm Skip
+    private bool isIntroFinished = false;
+    private void Start()
     {
-        // Bước 1: Ẩn toàn bộ 4 text đi khi vừa vào game
+        //Ẩn toàn bộ 4 text đi khi vừa vào game
         foreach (TextMeshPro txt in introTexts)
         {
             if (txt != null)
@@ -22,51 +26,80 @@ public class IntroManager : MonoBehaviour
                 txt.gameObject.SetActive(false);
             }
         }
-        menuButton.SetActive(false);
+        if (menuButton != null) menuButton.SetActive(false);
+        if (skipButton != null) skipButton.SetActive(true); // Hiện nút skip khi đang chạy intro
         
-        StartCoroutine(PlayIntroSequence());
+        // Lưu Coroutine vào biến để kiểm soát
+        introCoroutine = StartCoroutine(PlayIntroSequence());
     }
 
-    IEnumerator PlayIntroSequence()
+   private IEnumerator PlayIntroSequence()
     {
         // Duyệt qua lần lượt từ Text 1 đến Text 4
         for (int i = 0; i < introTexts.Length; i++)
         {
             TextMeshPro currentText = introTexts[i];
             if (currentText == null) continue;
-
-            // 1. Bật Object Text hiện tại lên
+            // hiển thị
             currentText.gameObject.SetActive(true);
-
-            // 2. Đặt số ký tự nhìn thấy ban đầu bằng 0 (ẩn chữ đi nhưng giữ nguyên format)
+            //  đặt ky tự dau tien = 0
             currentText.maxVisibleCharacters = 0;
 
-            // Ép TextMeshPro cập nhật để tính toán chính xác tổng số ký tự
+            // cập nhật để tính toán chính xác tổng số ký tự
             currentText.ForceMeshUpdate();
             int totalCharacters = currentText.textInfo.characterCount;
 
-            // 3. Tăng dần số ký tự được phép nhìn thấy (Tạo hiệu ứng chữ chạy)
+            // Tăng dần số ký tự được phép nhìn thấy (Tạo hiệu ứng chữ chạy)
             for (int visibleCount = 0; visibleCount <= totalCharacters; visibleCount++)
             {
                 currentText.maxVisibleCharacters = visibleCount;
-                yield return new WaitForSeconds(typingSpeed); // Chờ một chút rồi hiện chữ tiếp theo
+                yield return new WaitForSeconds(typingSpeed);// tốc độ hiển thi
             }
 
-            // 4. Đợi một khoảng thời gian ngắn rồi mới chuyển sang Text tiếp theo
+            // chuyen text
             yield return new WaitForSeconds(delayBetweenTexts);
         }
 
         OnIntroComplete();
     }
-
-    void OnIntroComplete()
+    public void OnClickSkip()
     {
-        menuButton.SetActive(true);
+        if (isIntroFinished) return; // Nếu xong rồi thì không làm gì cả
+
+        // Dừng ngay lập tức tiến trình chữ chạy đang diễn ra
+        if (introCoroutine != null)
+        {
+            StopCoroutine(introCoroutine);
+        }
+
+        // hiện toàn bộ chữ ra 
+        foreach (TextMeshPro txt in introTexts)
+        {
+            if (txt != null)
+            {
+                txt.gameObject.SetActive(true);
+                txt.maxVisibleCharacters = txt.text.Length; // Hiện full chữ
+            }
+        }
+
+        // Kết thúc Intro
+        OnIntroComplete();
+    }
+
+    private void OnIntroComplete()
+    {
+        isIntroFinished = true;
+        
+        if (menuButton != null) menuButton.SetActive(true);
+        if (skipButton != null) skipButton.SetActive(false);
     }
 
     public void StartMenu()
     {
-        LevelManager.instance.LoadScene("Menu");
+        LevelManager.instance.LoadScene("MapMain");
     }
-
+    public void OnClickNewGame()
+    {
+        SaveManager.instance.CreateNewPlayer();
+    }
 }
