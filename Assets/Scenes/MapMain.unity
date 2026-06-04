@@ -11722,7 +11722,7 @@ MonoBehaviour:
   playerRunning: {fileID: 74208317}
   musicClip: {fileID: 8300000, guid: 789a7079048c14cd5b91c2f4e9bae8f0, type: 3}
   coinClip: {fileID: 8300000, guid: 0c034befbf05e412db0bf532d4886ba0, type: 3}
-  clipToButton: {fileID: 0}
+  clipToButton: {fileID: 8300000, guid: c90373f741ecb5047ad81789ad9fe48f, type: 3}
   playerHurtClip: {fileID: 8300000, guid: bf2159a9315054292ba9ba1a4bf6b45d, type: 3}
   playerAttackClip: {fileID: 8300000, guid: 55066f71640a040d6bc1bfac6e69c731, type: 3}
   playerDeathClip: {fileID: 8300000, guid: d7689a8cc49f440b9ac6da6f490f44a5, type: 3}
@@ -18394,7 +18394,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8420308294153592082, guid: be64825f1bd224a0b8650d4895deb80b, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
