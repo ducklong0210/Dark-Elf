@@ -11521,7 +11521,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c2608eb1020125d4690f501fb163afee, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NextScene
-  sceneName: Map2
+  sceneName: Map1
 --- !u!61 &990156885
 BoxCollider2D:
   m_ObjectHideFlags: 0
