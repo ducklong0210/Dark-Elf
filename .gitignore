@@ -52,3 +52,14 @@ sysinfo.txt
 
 # Crashlytics generated file
 crashlytics-build.properties
+# Bỏ qua thư mục cài đặt cá nhân của Unity Editor (Rất quan trọng)
+/[Uu]ser[Ss]ettings/
+
+# Bỏ qua các file Solution và Project autogen gây xung đột khi mở Rider/VS
+*.sln
+
+# Bỏ qua thư mục cấu hình riêng của JetBrains Rider
+.idea/
+
+# Bỏ qua thư mục build local liên quan đến các gói Package (nếu có)
+.plastic/
