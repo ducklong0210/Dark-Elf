@@ -11,16 +11,23 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="5b41b6d3-b63f-4b13-9316-6ab335583a42" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/Assets/Scenes/Map1.unity" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scenes/Map1.unity.meta" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Dark-Elf/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Dark-Elf/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Coin.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Coin.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/MovingPlatforms.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/MovingPlatforms.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Launch.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Launch.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Map2.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Map2.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/MapMain.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/MapMain.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Background/Background_01.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Background/Background_01.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Background/Background_02.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Background/Background_02.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_01.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_01.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_02.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_02.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_03.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_03.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_04.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_04.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_05.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_05.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_06.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_06.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_07.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_07.png.meta" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Dark-Elf.sln" beforeDir="false" afterPath="$PROJECT_DIR$/Dark-Elf.sln" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/CurrentMaximizeLayout.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/CurrentMaximizeLayout.dwlt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserSettings/Search.settings" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Search.settings" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -61,14 +68,13 @@
     }
   ]
 }</component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/ducklong0210/Dark-Elf.git",
-    "accountId": "100151f2-5766-451b-a24b-dbb71b9c2b60"
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/ducklong0210/Dark-Elf.git&quot;,
+    &quot;accountId&quot;: &quot;100151f2-5766-451b-a24b-dbb71b9c2b60&quot;
   }
-}]]></component>
+}</component>
   <component name="HighlightingSettingsPerFile">
-    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/b7840b1dfe7b4a73b466889f96810c49212400/40/44d7ddd6/SceneManager.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/InputSystem_Actions.inputactions" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Joystick Pack/Scripts/Editor/DynamicJoystickEditor.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scenes/MapMain.unity" root0="FORCE_HIGHLIGHTING" />
@@ -107,10 +113,8 @@
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/MoveState.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/PlayerDetectedState.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/RangedAttackState.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Manager/DeleteTextPopup.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Manager/GameManager.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Manager/LevelManager.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Manager/NextScene.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Player/PlayerData/PlayerSpawns.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Player/PlayerFiniteStateMachine/Player.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Player/PlayerFiniteStateMachine/PlayerState.cs" root0="FORCE_HIGHLIGHTING" />

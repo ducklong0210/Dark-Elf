@@ -9,23 +9,18 @@ EditorUserSettings:
       value: 18134705175a055722080a3115371d4a0d55006876786860616b0471b8b07a68ffab74f9ee2a3a30300cea1a11320d0beb1a0c25f7060f494b4cc80018eb09361fc211cb1f862d19c51d19dcc413d6ade0d8ddfcddf9f4d9d29195fcfde6ebeae6f0a9c9afa6f8c5b89ff7a1aacececac4eba4d7c9d28bda
       flags: 0
     RecentlyUsedSceneGuid-0:
-      value: 565507555301580f590c547744260f4440161b7d7b2b7163792b1b66e0b36c6b
-      flags: 0
-    RecentlyUsedSceneGuid-1:
-      value: 5157040707025d5d085c0e7413770a45171641792d2d76317d2c196ae6b4366c
-      flags: 0
-    RecentlyUsedSceneGuid-2:
       value: 51010352510d590c5c0f0d70497709154e15192b2e2920352b2f4436bab0306e
       flags: 0
-    RecentlyUsedSceneGuid-3:
+    RecentlyUsedSceneGuid-1:
       value: 5202065306060a0a595f0d27492507444f4f1b7a797c7f66747f456be7e46361
       flags: 0
-    RecentlyUsedSceneGuid-4:
+    RecentlyUsedSceneGuid-2:
       value: 5550025252575a0b5a5a0d711527594410161a7b2f2c7f627b7f1e36e3e2606f
       flags: 0
-    RecentlyUsedSceneGuid-5:
+    RecentlyUsedSceneGuid-3:
       value: 5009030557015e5a595f0e2145775a4640161929787922322f791c64e1e26768
       flags: 0
+<<<<<<< HEAD
     RecentlyUsedSceneGuid-6:
       value: 5554555e55575b5a585a0e27467a0c4412154b29792c273374281e67b5b86461
       flags: 0
@@ -34,6 +29,22 @@ EditorUserSettings:
       flags: 0
     RecentlyUsedSceneGuid-8:
       value: 5306500252560a03595e0a7344700844144f1c2c2a7b7f66742f496ab6e6656d
+=======
+    RecentlyUsedSceneGuid-4:
+      value: 5554555e55575b5a585a0e27467a0c4412154b29792c273374281e67b5b86461
+      flags: 0
+    RecentlyUsedSceneGuid-5:
+      value: 54005051555358080c0f582445760b44461519282e7925632f284d32e0b2653d
+      flags: 0
+    RecentlyUsedSceneGuid-6:
+      value: 5b520d0503545b0d0c0c0a2715770748154f4d2c7d7d7e627a7d4a35b4e1646a
+>>>>>>> main
+      flags: 0
+    RecentlyUsedSceneGuid-7:
+      value: 5306500252560a03595e0a7344700844144f1c2c2a7b7f66742f496ab6e6656d
+      flags: 0
+    RecentlyUsedSceneGuid-8:
+      value: 0706015303545a090c0f547316710644414e1a727a7c7e31282a446bb0e4663e
       flags: 0
     RecentlyUsedSceneGuid-9:
       value: 5b520d0503545b0d0c0c0a2715770748154f4d2c7d7d7e627a7d4a35b4e1646a
