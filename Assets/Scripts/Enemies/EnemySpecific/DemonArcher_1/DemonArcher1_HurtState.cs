@@ -1,5 +1,3 @@
-using UnityEngine;
-
 public class DemonArcher1_HurtState : HurtState
 {
     private DemonArcher1 demonArcher1;

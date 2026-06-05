@@ -1,21 +1,20 @@
-using UnityEditor;
 using UnityEngine;
-using UnityEditor.Sprites;
-using System.Collections;
-using System.Collections.Generic;
+using UnityEngine.Rendering;
 
 namespace UnityEditor.U2D
 {
     internal class SpriteShapeHandleUtility
     {
-        private class Styles
-        {
-            public Texture playheadTex;
-            public Texture handRightTex;
-            public Texture handLeftTex;
-        }
-
         private static Styles s_Styles;
+
+        private static Material s_HandleWireMaterial;
+
+        private static Material s_FillTextureMaterial;
+
+        private static Mesh s_TextureCapMesh;
+
+        private static readonly Vector3[] s_WireArcPoints = new Vector3[60];
+
         private static Styles styles
         {
             get
@@ -27,7 +26,6 @@ namespace UnityEditor.U2D
             }
         }
 
-        static private Material s_HandleWireMaterial;
         private static Material handleWireMaterial
         {
             get
@@ -39,7 +37,6 @@ namespace UnityEditor.U2D
             }
         }
 
-        private static Material s_FillTextureMaterial;
         private static Material fillTextureMaterial
         {
             get
@@ -49,12 +46,13 @@ namespace UnityEditor.U2D
                     s_FillTextureMaterial = new Material(Shader.Find("Hidden/InternalSpritesInspector"));
                     s_FillTextureMaterial.hideFlags = HideFlags.DontSave;
                 }
-                s_FillTextureMaterial.SetFloat("_AdjustLinearForGamma", PlayerSettings.colorSpace == ColorSpace.Linear ? 1.0f : 0.0f);
+
+                s_FillTextureMaterial.SetFloat("_AdjustLinearForGamma",
+                    PlayerSettings.colorSpace == ColorSpace.Linear ? 1.0f : 0.0f);
                 return s_FillTextureMaterial;
             }
         }
 
-        private static Mesh s_TextureCapMesh;
         private static Mesh textureCapMesh
         {
             get
@@ -63,7 +61,8 @@ namespace UnityEditor.U2D
                 {
                     s_TextureCapMesh = new Mesh();
                     s_TextureCapMesh.hideFlags = HideFlags.DontSave;
-                    s_TextureCapMesh.vertices = new Vector3[] {
+                    s_TextureCapMesh.vertices = new Vector3[]
+                    {
                         new Vector2(-0.5f, -0.5f),
                         new Vector2(-0.5f, 0.5f),
                         new Vector2(0.5f, 0.5f),
@@ -71,7 +70,8 @@ namespace UnityEditor.U2D
                         new Vector2(0.5f, 0.5f),
                         new Vector2(0.5f, -0.5f)
                     };
-                    s_TextureCapMesh.uv = new Vector2[] {
+                    s_TextureCapMesh.uv = new Vector2[]
+                    {
                         Vector3.zero,
                         Vector3.up,
                         Vector3.up + Vector3.right,
@@ -79,14 +79,12 @@ namespace UnityEditor.U2D
                         Vector3.up + Vector3.right,
                         Vector3.right
                     };
-                    s_TextureCapMesh.SetTriangles(new int[] { 0, 1, 2, 3, 4, 5 }, 0);
+                    s_TextureCapMesh.SetTriangles(new[] { 0, 1, 2, 3, 4, 5 }, 0);
                 }
 
                 return s_TextureCapMesh;
             }
         }
-
-        private static readonly Vector3[] s_WireArcPoints = new Vector3[60];
 
         public static float PosToAngle(Vector2 position, Vector2 center, float angleOffset)
         {
@@ -94,15 +92,18 @@ namespace UnityEditor.U2D
             return Mathf.Atan2(dir.y, dir.x) * Mathf.Rad2Deg;
         }
 
-        public static Vector2 Slider2D(int id, Vector2 position, Vector3 capOffset, Quaternion rotation, float size, Handles.CapFunction drawCapFunction)
+        public static Vector2 Slider2D(int id, Vector2 position, Vector3 capOffset, Quaternion rotation, float size,
+            Handles.CapFunction drawCapFunction)
         {
-            return Handles.Slider2D(id, position, capOffset, Vector3.forward, rotation * Vector3.up, rotation * Vector3.right, size, drawCapFunction, Vector2.zero);
+            return Handles.Slider2D(id, position, capOffset, Vector3.forward, rotation * Vector3.up,
+                rotation * Vector3.right, size, drawCapFunction, Vector2.zero);
         }
 
-        public static void DrawRangeOutline(float start, float end, float angleOffset, Vector2 center, float radius, float width)
+        public static void DrawRangeOutline(float start, float end, float angleOffset, Vector2 center, float radius,
+            float width)
         {
-            Vector3 startVec = Quaternion.AngleAxis(start + angleOffset, Vector3.forward) * Vector3.right;
-            Vector3 endVec = Quaternion.AngleAxis(end + angleOffset, Vector3.forward) * Vector3.right;
+            var startVec = Quaternion.AngleAxis(start + angleOffset, Vector3.forward) * Vector3.right;
+            var endVec = Quaternion.AngleAxis(end + angleOffset, Vector3.forward) * Vector3.right;
 
             Handles.DrawWireArc(center, Vector3.forward, startVec, end - start, radius - width);
             Handles.DrawWireArc(center, Vector3.forward, startVec, end - start, radius);
@@ -112,30 +113,32 @@ namespace UnityEditor.U2D
 
         private static void ApplyWireMaterial()
         {
-            UnityEngine.Rendering.CompareFunction zTest = UnityEngine.Rendering.CompareFunction.Always;
+            var zTest = CompareFunction.Always;
             ApplyWireMaterial(zTest);
         }
 
-        private static void ApplyWireMaterial(UnityEngine.Rendering.CompareFunction zTest)
+        private static void ApplyWireMaterial(CompareFunction zTest)
         {
-            Material mat = handleWireMaterial;
+            var mat = handleWireMaterial;
             mat.SetInt("_HandleZTest", (int)zTest);
             mat.SetPass(0);
         }
 
-        static void SetDiscSectionPoints(Vector3[] dest, Vector3 center, Vector3 normal, Vector3 from, float angle, float radius)
+        private static void SetDiscSectionPoints(Vector3[] dest, Vector3 center, Vector3 normal, Vector3 from,
+            float angle, float radius)
         {
-            Vector3 fromn = from.normalized;
-            Quaternion r = Quaternion.AngleAxis(angle / (float)(dest.Length - 1), normal);
-            Vector3 tangent = fromn * radius;
-            for (int i = 0; i < dest.Length; i++)
+            var fromn = from.normalized;
+            var r = Quaternion.AngleAxis(angle / (dest.Length - 1), normal);
+            var tangent = fromn * radius;
+            for (var i = 0; i < dest.Length; i++)
             {
                 dest[i] = center + tangent;
                 tangent = r * tangent;
             }
         }
 
-        public static void DrawSolidArc(Vector3 center, Vector3 normal, Vector3 from, float angle, float radius, float width)
+        public static void DrawSolidArc(Vector3 center, Vector3 normal, Vector3 from, float angle, float radius,
+            float width)
         {
             if (Event.current.type != EventType.Repaint)
                 return;
@@ -147,15 +150,15 @@ namespace UnityEditor.U2D
 
             ApplyWireMaterial(Handles.zTest);
 
-            float widthPercentage = 1f - Mathf.Clamp01(width / radius);
+            var widthPercentage = 1f - Mathf.Clamp01(width / radius);
             // Draw it twice to ensure backface culling doesn't hide any of the faces
             GL.PushMatrix();
             GL.MultMatrix(Handles.matrix);
             GL.Begin(GL.TRIANGLES);
             for (int i = 1, count = s_WireArcPoints.Length; i < count; ++i)
             {
-                Vector3 d1 = s_WireArcPoints[i - 1] - center;
-                Vector3 d2 = s_WireArcPoints[i] - center;
+                var d1 = s_WireArcPoints[i - 1] - center;
+                var d2 = s_WireArcPoints[i] - center;
                 GL.Color(Handles.color);
                 GL.Vertex(d1 * widthPercentage + center);
                 GL.Vertex(s_WireArcPoints[i - 1]);
@@ -171,11 +174,13 @@ namespace UnityEditor.U2D
                 GL.Vertex(d2 * widthPercentage + center);
                 GL.Vertex(s_WireArcPoints[i]);
             }
+
             GL.End();
             GL.PopMatrix();
         }
 
-        public static void DrawTextureArc(Texture texture, float pixelsPerRadius, Vector3 center, Vector3 normal, Vector3 from, float angle, float radius)
+        public static void DrawTextureArc(Texture texture, float pixelsPerRadius, Vector3 center, Vector3 normal,
+            Vector3 from, float angle, float radius)
         {
             if (Event.current.type != EventType.Repaint || !texture)
                 return;
@@ -187,10 +192,10 @@ namespace UnityEditor.U2D
             fillTextureMaterial.mainTextureOffset = Vector2.zero;
             fillTextureMaterial.SetPass(0);
 
-            Matrix4x4 matrix = new Matrix4x4();
+            var matrix = new Matrix4x4();
             matrix.SetTRS(center, Quaternion.identity, new Vector3(radius, radius, 1) * 2f);
             Vector3 texOffset = Vector2.one * 0.5f;
-            float scale = pixelsPerRadius / radius;
+            var scale = pixelsPerRadius / radius;
 
             GL.PushMatrix();
             GL.LoadPixelMatrix();
@@ -212,91 +217,110 @@ namespace UnityEditor.U2D
                 GL.TexCoord(s_WireArcPoints[i - 1] * scale + texOffset);
                 GL.Vertex(s_WireArcPoints[i - 1]);
             }
+
             GL.End();
             GL.PopMatrix();
         }
 
-        public static void PlayHeadCap(int controlID, Vector3 position, Quaternion rotation, float size, EventType eventType)
+        public static void PlayHeadCap(int controlID, Vector3 position, Quaternion rotation, float size,
+            EventType eventType)
         {
             if (styles.playheadTex == null)
-                styles.playheadTex = AssetDatabase.LoadAssetAtPath<Texture2D>("Packages/com.unity.2d.spriteshape/Editor/Handles/ss_playhead.png");
+                styles.playheadTex =
+                    AssetDatabase.LoadAssetAtPath<Texture2D>(
+                        "Packages/com.unity.2d.spriteshape/Editor/Handles/ss_playhead.png");
             GUITextureCap(controlID, styles.playheadTex, position, rotation, size, eventType);
         }
 
-        public static void RangeLeftCap(int controlID, Vector3 position, Quaternion rotation, float size, EventType eventType)
+        public static void RangeLeftCap(int controlID, Vector3 position, Quaternion rotation, float size,
+            EventType eventType)
         {
             if (styles.handLeftTex == null)
-                styles.handLeftTex = AssetDatabase.LoadAssetAtPath<Texture2D>("Packages/com.unity.2d.spriteshape/Editor/Handles/ss_leftrange.png");
+                styles.handLeftTex =
+                    AssetDatabase.LoadAssetAtPath<Texture2D>(
+                        "Packages/com.unity.2d.spriteshape/Editor/Handles/ss_leftrange.png");
             GUITextureCap(controlID, styles.handLeftTex, position, rotation, size, eventType);
         }
 
-        public static void RangeRightCap(int controlID, Vector3 position, Quaternion rotation, float size, EventType eventType)
+        public static void RangeRightCap(int controlID, Vector3 position, Quaternion rotation, float size,
+            EventType eventType)
         {
             if (styles.handRightTex == null)
-                styles.handRightTex = AssetDatabase.LoadAssetAtPath<Texture2D>("Packages/com.unity.2d.spriteshape/Editor/Handles/ss_rightrange.png");
+                styles.handRightTex =
+                    AssetDatabase.LoadAssetAtPath<Texture2D>(
+                        "Packages/com.unity.2d.spriteshape/Editor/Handles/ss_rightrange.png");
             GUITextureCap(controlID, styles.handRightTex, position, rotation, size, eventType);
         }
 
-        public static void GUITextureCap(int controlID, Texture texture, Vector3 position, Quaternion rotation, float size, EventType eventType)
+        public static void GUITextureCap(int controlID, Texture texture, Vector3 position, Quaternion rotation,
+            float size, EventType eventType)
         {
             switch (eventType)
             {
-                case (EventType.Layout):
-                    HandleUtility.AddControl(controlID, DistanceToRectangle(position, rotation, Vector2.one * size * 0.5f));
+                case EventType.Layout:
+                    HandleUtility.AddControl(controlID,
+                        DistanceToRectangle(position, rotation, Vector2.one * size * 0.5f));
                     break;
-                case (EventType.Repaint):
+                case EventType.Repaint:
 
-                    FilterMode filterMode = texture.filterMode;
+                    var filterMode = texture.filterMode;
                     texture.filterMode = FilterMode.Bilinear;
 
                     EditorSpriteGUIUtility.spriteMaterial.mainTexture = texture;
 
-                    float w = (float)texture.width;
-                    float h = (float)texture.height;
-                    float max = Mathf.Max(w, h);
+                    var w = (float)texture.width;
+                    var h = (float)texture.height;
+                    var max = Mathf.Max(w, h);
 
                     Vector3 scale = new Vector2(w / max, h / max) * size;
 
                     if (Camera.current == null)
                         scale.y *= -1f;
 
-                    EditorSpriteGUIUtility.DrawMesh(textureCapMesh, EditorSpriteGUIUtility.spriteMaterial, position, rotation, scale);
+                    EditorSpriteGUIUtility.DrawMesh(textureCapMesh, EditorSpriteGUIUtility.spriteMaterial, position,
+                        rotation, scale);
 
                     texture.filterMode = filterMode;
                     break;
             }
         }
 
-        public static float DistanceToArcWidth(Vector2 position, Vector2 center, float start, float end, float radius, float width, float angleOffet)
+        public static float DistanceToArcWidth(Vector2 position, Vector2 center, float start, float end, float radius,
+            float width, float angleOffet)
         {
-            float innerRadius = radius - width;
-            float angle = PosToAngle(position, center, -angleOffet);
+            var innerRadius = radius - width;
+            var angle = PosToAngle(position, center, -angleOffet);
 
             angle = Mathf.Repeat(angle - start, 360f);
-            float range = end - start;
+            var range = end - start;
 
             if (angle >= 0f && angle <= range)
             {
-                float distanceToCenter = (position - center).magnitude;
+                var distanceToCenter = (position - center).magnitude;
 
                 if (distanceToCenter <= radius && distanceToCenter >= innerRadius)
                     return 0f;
-                else if (distanceToCenter > radius)
+                if (distanceToCenter > radius)
                     return distanceToCenter - radius;
-                else if (distanceToCenter < innerRadius)
+                if (distanceToCenter < innerRadius)
                     return innerRadius - distanceToCenter;
             }
             else if (angle < 0f)
             {
-                Vector2 pos1 = (Vector2)(Quaternion.AngleAxis(start + angleOffet, Vector3.forward) * Vector3.right * radius) + center;
-                Vector2 pos2 = (Vector2)(Quaternion.AngleAxis(start + angleOffet, Vector3.forward) * Vector3.right * innerRadius) + center;
+                var pos1 =
+                    (Vector2)(Quaternion.AngleAxis(start + angleOffet, Vector3.forward) * Vector3.right * radius) +
+                    center;
+                var pos2 = (Vector2)(Quaternion.AngleAxis(start + angleOffet, Vector3.forward) * Vector3.right *
+                                     innerRadius) + center;
 
                 return Mathf.Min((position - pos1).magnitude, (position - pos2).magnitude);
             }
             else if (angle > range)
             {
-                Vector2 pos1 = (Vector2)(Quaternion.AngleAxis(end + angleOffet, Vector3.forward) * Vector3.right * radius) + center;
-                Vector2 pos2 = (Vector2)(Quaternion.AngleAxis(end + angleOffet, Vector3.forward) * Vector3.right * innerRadius) + center;
+                var pos1 = (Vector2)(Quaternion.AngleAxis(end + angleOffet, Vector3.forward) * Vector3.right * radius) +
+                           center;
+                var pos2 = (Vector2)(Quaternion.AngleAxis(end + angleOffet, Vector3.forward) * Vector3.right *
+                                     innerRadius) + center;
 
                 return Mathf.Min((position - pos1).magnitude, (position - pos2).magnitude);
             }
@@ -307,43 +331,50 @@ namespace UnityEditor.U2D
         public static float DistanceToRectangle(Vector3 position, Quaternion rotation, Vector2 size)
         {
             Vector3[] points = { Vector3.zero, Vector3.zero, Vector3.zero, Vector3.zero, Vector3.zero };
-            Vector3 sideways = rotation * new Vector3(size.x, 0, 0);
-            Vector3 up = rotation * new Vector3(0, size.y, 0);
+            var sideways = rotation * new Vector3(size.x, 0, 0);
+            var up = rotation * new Vector3(0, size.y, 0);
             points[0] = HandleUtility.WorldToGUIPoint(position + sideways + up);
             points[1] = HandleUtility.WorldToGUIPoint(position + sideways - up);
             points[2] = HandleUtility.WorldToGUIPoint(position - sideways - up);
             points[3] = HandleUtility.WorldToGUIPoint(position - sideways + up);
             points[4] = points[0];
 
-            Vector2 pos = Event.current.mousePosition;
-            bool oddNodes = false;
-            int j = 4;
-            for (int i = 0; i < 5; i++)
+            var pos = Event.current.mousePosition;
+            var oddNodes = false;
+            var j = 4;
+            for (var i = 0; i < 5; i++)
             {
-                if ((points[i].y > pos.y) != (points[j].y > pos.y))
-                {
-                    if (pos.x < (points[j].x - points[i].x) * (pos.y - points[i].y) / (points[j].y - points[i].y) + points[i].x)
-                    {
+                if (points[i].y > pos.y != points[j].y > pos.y)
+                    if (pos.x < (points[j].x - points[i].x) * (pos.y - points[i].y) / (points[j].y - points[i].y) +
+                        points[i].x)
                         oddNodes = !oddNodes;
-                    }
-                }
+
                 j = i;
             }
+
             if (!oddNodes)
             {
                 // Distance to closest edge (not so fast)
                 float dist, closestDist = -1f;
                 j = 1;
-                for (int i = 0; i < 4; i++)
+                for (var i = 0; i < 4; i++)
                 {
                     dist = HandleUtility.DistancePointToLineSegment(pos, points[i], points[j++]);
                     if (dist < closestDist || closestDist < 0)
                         closestDist = dist;
                 }
+
                 return closestDist;
             }
-            else
-                return 0;
+
+            return 0;
+        }
+
+        private class Styles
+        {
+            public Texture handLeftTex;
+            public Texture handRightTex;
+            public Texture playheadTex;
         }
     }
 }

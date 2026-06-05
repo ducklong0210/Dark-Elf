@@ -1,4 +1,3 @@
-using System;
 using System.Collections;
 using TMPro;
 using UnityEngine;
@@ -6,20 +5,12 @@ using UnityEngine;
 public class Enemy : MonoBehaviour
 {
     public static Enemy instance;
-    [Header("State Machine")] public EnemyStateMachine enemyStateMachine { get; private set; }
-    public AnimationToStateMachine animationToStateMachine { get; private set; }
-    [Header("Core")] public Core core { get; private set; }
     public D_Enemy enemyData;
-    [Header("Components")] public Animator anim { get; private set; }
-    public IdleState enemyIdleState { get; set; }
-    public MoveState enemyMoveState { get; set; }
-    public HurtState enemyHurtState { get; set; } // subclass gán vào đây
-    public DeadState enemyDeadState { get; set; } // subclass gán vào đây
 
     public Vector3 startPos; // vị trí ban đầu
-    [Header("Health")]
-    [SerializeField] private float maxHealth = 30f; // máu tối đa - điền riêng cho từng con 
-    public float MaxHealth => maxHealth; // để các script khác đọc được
+
+    [Header("Health")] [SerializeField] private float maxHealth = 30f; // máu tối đa - điền riêng cho từng con 
+
     public float currentHealth; // máu hiện tại
     [SerializeField] private Transform wallCheck; // kiểm tra quái có chạm tường k
     [SerializeField] private Transform ledgeCheck; // kiểm tra dưới chân có vực k 
@@ -27,13 +18,19 @@ public class Enemy : MonoBehaviour
     [SerializeField] private Transform groundCheck; // kiểm tra mặt đất
     [SerializeField] private GameObject damepopup;
     [SerializeField] private float popupHeight = 1.5f;
+    [Header("State Machine")] public EnemyStateMachine enemyStateMachine { get; private set; }
+    public AnimationToStateMachine animationToStateMachine { get; private set; }
+    [Header("Core")] public Core core { get; private set; }
+    [Header("Components")] public Animator anim { get; private set; }
+    public IdleState enemyIdleState { get; set; }
+    public MoveState enemyMoveState { get; set; }
+    public HurtState enemyHurtState { get; set; } // subclass gán vào đây
+    public DeadState enemyDeadState { get; set; } // subclass gán vào đây
+    public float MaxHealth => maxHealth; // để các script khác đọc được
 
     public virtual void Awake()
     {
-        if (instance == null)
-        {
-            instance = this;
-        }
+        if (instance == null) instance = this;
         startPos = transform.position; // vịtrisis ban dau
 
         anim = GetComponent<Animator>();
@@ -62,44 +59,6 @@ public class Enemy : MonoBehaviour
         enemyStateMachine.CurrentState.FixedUpdate();
     }
 
-    public void OnTakeDamage(int damageAmount)
-    {
-        if (currentHealth <= 0) return;
-
-        currentHealth -= damageAmount;
-
-        // tạo popup trên đầu enemy
-        Vector3 spawnPosition = transform.position + new Vector3(0, popupHeight, 0);
-        GameObject popupClone = Instantiate(damepopup, spawnPosition, Quaternion.identity, this.transform);
-        TMP_Text textOfClone = popupClone.GetComponentInChildren<TMP_Text>();
-        if (textOfClone != null)
-        {
-            textOfClone.text = "-" + damageAmount.ToString();
-        }
-
-        if (currentHealth > 0 && enemyHurtState != null)
-        {
-            enemyStateMachine.ChangeState(enemyHurtState);
-        }
-        else
-        {
-            enemyStateMachine.ChangeState(enemyDeadState);
-            // Destroy(gameObject, 1f);
-            Wait1s();
-            AutoRevive reviver = GetComponent<AutoRevive>();
-            if (reviver != null)
-            {
-                reviver.Revive();
-            }
-        }
-    }
-
-    IEnumerator Wait1s()
-    {
-        yield return new WaitForSecondsRealtime(1f);
-        
-    }
-
 
     public virtual void OnDrawGizmos()
     {
@@ -122,21 +81,52 @@ public class Enemy : MonoBehaviour
         }
     }
 
+    public void OnTakeDamage(int damageAmount)
+    {
+        if (currentHealth <= 0) return;
+
+        currentHealth -= damageAmount;
+        EnemyHealth.instance.UpdateHealthBar(currentHealth, maxHealth);
+        // tạo popup trên đầu enemy
+        var spawnPosition = transform.position + new Vector3(0, popupHeight, 0);
+        var popupClone = Instantiate(damepopup, spawnPosition, Quaternion.identity, transform);
+        var textOfClone = popupClone.GetComponentInChildren<TMP_Text>();
+        if (textOfClone != null) textOfClone.text = "-" + damageAmount;
+
+        if (currentHealth > 0 && enemyHurtState != null)
+        {
+            enemyStateMachine.ChangeState(enemyHurtState);
+        }
+        else
+        {
+            enemyStateMachine.ChangeState(enemyDeadState);
+            // Destroy(gameObject, 1f);
+            Wait1s();
+            var reviver = GetComponent<AutoRevive>();
+            if (reviver != null) reviver.Revive();
+        }
+    }
+
+    private IEnumerator Wait1s()
+    {
+        yield return new WaitForSecondsRealtime(1f);
+    }
+
     public virtual bool CheckPlayerInMinAgroRange()
     {
-        Vector2 direction = Vector2.right * core.Movement.FacingDirection;
+        var direction = Vector2.right * core.Movement.FacingDirection;
         return Physics2D.Raycast(playerCheck.position, direction, enemyData.minAgroDistance, enemyData.whatIsPlayer);
     }
 
     public virtual bool CheckPlayerInMaxAgroRange()
     {
-        Vector2 direction = Vector2.right * core.Movement.FacingDirection;
+        var direction = Vector2.right * core.Movement.FacingDirection;
         return Physics2D.Raycast(playerCheck.position, direction, enemyData.maxAgroDistance, enemyData.whatIsPlayer);
     }
 
     public virtual bool CheckPlayerInCloseRangeAction()
     {
-        Vector2 direction = Vector2.right * core.Movement.FacingDirection;
+        var direction = Vector2.right * core.Movement.FacingDirection;
         return Physics2D.Raycast(playerCheck.position, direction, enemyData.closeRangeActionDistance,
             enemyData.whatIsPlayer);
     }

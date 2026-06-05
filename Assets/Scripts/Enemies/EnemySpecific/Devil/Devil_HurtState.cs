@@ -3,7 +3,9 @@ using UnityEngine;
 public class Devil_HurtState : HurtState
 {
     private Devil devil;
-    public Devil_HurtState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName, D_HurtState stateData, Devil devil) : base(enemy, enemyStateMachine, animBoolName, stateData)
+
+    public Devil_HurtState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName, D_HurtState stateData,
+        Devil devil) : base(enemy, enemyStateMachine, animBoolName, stateData)
     {
         this.devil = devil;
     }

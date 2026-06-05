@@ -57,10 +57,10 @@ public class AudioManager : MonoBehaviour
             audioSource.clip = musicClip;
             audioSource.Play();
         }
+
         LoadSettings();
     }
 
-    
 
     public void StartRunPlayer()
     {

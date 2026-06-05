@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class PlayerData 
+public class PlayerData
 {
     public int currentHP; // máu hiện tại
     public int currentMP;

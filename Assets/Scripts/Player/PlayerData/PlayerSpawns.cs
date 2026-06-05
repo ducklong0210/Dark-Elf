@@ -5,12 +5,13 @@ public class PlayerSpawns : MonoBehaviour
 {
     public GameObject playerPrefab;
     public Transform playerSpawnPoint;
-    
+
     void Start()
     {
         SpawnPlayer();
         CoinManager.instance.SetCoin(SaveManager.instance.currentPlayerData.coins);
     }
+
     public void SpawnPlayer()
     {
         Vector3 spawnPosition = playerSpawnPoint.position;
@@ -25,6 +26,7 @@ public class PlayerSpawns : MonoBehaviour
                 spawnPosition = new Vector3(x, y, z);
             }
         }
+
         GameObject player = Instantiate(playerPrefab, spawnPosition, Quaternion.identity);
         CinemachineCamera camScript = FindAnyObjectByType<CinemachineCamera>();
         if (camScript != null)

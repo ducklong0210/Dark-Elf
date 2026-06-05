@@ -11,8 +11,8 @@ public class CoinManager : MonoBehaviour
         {
             instance = this;
         }
-       
     }
+
     void Start()
     {
         if (GameManager.instance != null)
@@ -37,4 +37,3 @@ public class CoinManager : MonoBehaviour
         GameManager.instance.CoinAdd(coin);
     }
 }
-

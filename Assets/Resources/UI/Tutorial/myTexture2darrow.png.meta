@@ -1,13 +1,10 @@
 fileFormatVersion: 2
-guid: 2a0d12578b6d00540a90dfc5ceb68947
+guid: 2efd27f9a942b4a86aafe50b398c93d7
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -855298285791758126
-    second: 1_0
-  - first:
-      213: 9180251791023625898
-    second: 1_1
+      213: -2938051412995169360
+    second: myTexture2darrow_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -40,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -129,13 +126,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 1_0
+      name: myTexture2darrow_0
       rect:
         serializedVersion: 2
-        x: 229
-        y: 3846
-        width: 3763
-        height: 3724
+        x: 7
+        y: 0
+        width: 34
+        height: 48
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -144,30 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2d8b16a9dbe5124f0800000000000000
-      internalID: -855298285791758126
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 1_1
-      rect:
-        serializedVersion: 2
-        x: 229
-        y: 286
-        width: 3763
-        height: 3355
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: aa65b986d5ec66f70800000000000000
-      internalID: 9180251791023625898
+      spriteID: 0b3a69c6ec1f937d0800000000000000
+      internalID: -2938051412995169360
       vertices: []
       indices: 
       edges: []
@@ -186,8 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      1_0: -855298285791758126
-      1_1: 9180251791023625898
+      myTexture2darrow_0: -2938051412995169360
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

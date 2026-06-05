@@ -1,96 +1,66 @@
 using System;
+using Unity.Collections;
 using Unity.Jobs;
 using UnityEngine;
 using UnityEngine.U2D;
-using Unity.Collections;
 
 [Serializable]
 internal struct SpriteShapeGeometryInfo
 {
-    [SerializeField]
-    internal int geomIndex;
-    [SerializeField]
-    internal int indexCount;
-    [SerializeField]
-    internal int vertexCount;
-    [SerializeField]
-    internal int spriteIndex;
+    [SerializeField] internal int geomIndex;
+    [SerializeField] internal int indexCount;
+    [SerializeField] internal int vertexCount;
+    [SerializeField] internal int spriteIndex;
 }
 
 // Simple Cache for SpriteShape Geometry Data.
 [AddComponentMenu("")]
 internal class SpriteShapeGeometryCache : MonoBehaviour
 {
-
     // Serialized Data.
-    [SerializeField]
-    [HideInInspector]
-    int m_MaxArrayCount;
-    [SerializeField]
-    [HideInInspector]
-    Vector3[] m_PosArray = null;
-    [SerializeField]
-    [HideInInspector]
-    Vector2[] m_Uv0Array = null;
-    [SerializeField]
-    [HideInInspector]
-    Vector4[] m_TanArray = null;
-    [SerializeField]
-    [HideInInspector]
-    ushort[] m_IndexArray = null;
-    [SerializeField]
-    [HideInInspector]
-    SpriteShapeGeometryInfo[] m_GeomArray = null;
+    [SerializeField] [HideInInspector] private int m_MaxArrayCount;
+
+    [SerializeField] [HideInInspector] private Vector3[] m_PosArray;
+
+    [SerializeField] [HideInInspector] private Vector2[] m_Uv0Array;
+
+    [SerializeField] [HideInInspector] private Vector4[] m_TanArray;
+
+    [SerializeField] [HideInInspector] private ushort[] m_IndexArray;
+
+    [SerializeField] [HideInInspector] private SpriteShapeGeometryInfo[] m_GeomArray;
+
+    private NativeArray<SpriteShapeSegment> m_GeomArrayCache;
+    private NativeArray<ushort> m_IndexArrayCache;
+    private NativeSlice<Vector3> m_PosArrayCache;
 
     // Update set.
-    bool m_RequiresUpdate = false;
-    bool m_RequiresUpload = false;
-    NativeSlice<Vector3> m_PosArrayCache;
-    NativeSlice<Vector2> m_Uv0ArrayCache;
-    NativeSlice<Vector4> m_TanArrayCache;
-    NativeArray<ushort> m_IndexArrayCache;
-    NativeArray<SpriteShapeSegment> m_GeomArrayCache;
+    private NativeSlice<Vector4> m_TanArrayCache;
+    private NativeSlice<Vector2> m_Uv0ArrayCache;
 
-    internal ushort[] indexArray
-    {
-        get => m_IndexArray;
-    }
+    internal ushort[] indexArray => m_IndexArray;
 
-    internal Vector3[] posArray
-    {
-        get => m_PosArray;
-    }
+    internal Vector3[] posArray => m_PosArray;
 
-    public Vector4[] tanArray
-    {
-        get => m_TanArray;
-    }
+    public Vector4[] tanArray => m_TanArray;
 
-    internal int maxArrayCount
-    {
-        get { return m_MaxArrayCount; }
-    }
+    internal int maxArrayCount => m_MaxArrayCount;
 
-    internal bool requiresUpdate
-    {
-        get { return m_RequiresUpdate; }
-    }
+    internal bool requiresUpdate { get; private set; }
 
-    internal bool requiresUpload
-    {
-        get { return m_RequiresUpload; }
-    }
+    internal bool requiresUpload { get; private set; }
 
-    void OnEnable()
+    private void OnEnable()
     {
-        m_RequiresUpload = true;
-        m_RequiresUpdate = false;
+        requiresUpload = true;
+        requiresUpdate = false;
     }
 
     // Set Geometry Cache. Fix Tangent Cache.
-    internal void SetGeometryCache(int _maxArrayCount, NativeSlice<Vector3> _posArray, NativeSlice<Vector2> _uv0Array, NativeSlice<Vector4> _tanArray, NativeArray<ushort> _indexArray, NativeArray<UnityEngine.U2D.SpriteShapeSegment> _geomArray)
+    internal void SetGeometryCache(int _maxArrayCount, NativeSlice<Vector3> _posArray, NativeSlice<Vector2> _uv0Array,
+        NativeSlice<Vector4> _tanArray, NativeArray<ushort> _indexArray, NativeArray<SpriteShapeSegment> _geomArray)
     {
-        m_RequiresUpdate = true;
+        requiresUpdate = true;
         m_PosArrayCache = _posArray;
         m_Uv0ArrayCache = _uv0Array;
         m_TanArrayCache = _tanArray;
@@ -102,15 +72,15 @@ internal class SpriteShapeGeometryCache : MonoBehaviour
     // Update GeometryCache.
     internal void UpdateGeometryCache()
     {
-        bool updateCache = m_RequiresUpdate && m_GeomArrayCache.IsCreated;
+        var updateCache = requiresUpdate && m_GeomArrayCache.IsCreated;
         updateCache = updateCache && m_IndexArrayCache.IsCreated;
         if (updateCache)
         {
-            int geomCount = 0;
-            int indexCount = 0;
-            int vertexCount = 0;
+            var geomCount = 0;
+            var indexCount = 0;
+            var vertexCount = 0;
 
-            for (int i = 0; (i < m_GeomArrayCache.Length); ++i)
+            for (var i = 0; i < m_GeomArrayCache.Length; ++i)
             {
                 var geom = m_GeomArrayCache[i];
                 indexCount += geom.indexCount;
@@ -120,7 +90,7 @@ internal class SpriteShapeGeometryCache : MonoBehaviour
             }
 
             m_GeomArray = new SpriteShapeGeometryInfo[geomCount];
-            NativeArray<SpriteShapeGeometryInfo> geomInfoArray = m_GeomArrayCache.Reinterpret<SpriteShapeGeometryInfo>();
+            var geomInfoArray = m_GeomArrayCache.Reinterpret<SpriteShapeGeometryInfo>();
             SpriteShapeCopyUtility<SpriteShapeGeometryInfo>.Copy(m_GeomArray, geomInfoArray, geomCount);
 
             m_PosArray = new Vector3[vertexCount];
@@ -132,25 +102,23 @@ internal class SpriteShapeGeometryCache : MonoBehaviour
             SpriteShapeCopyUtility<Vector2>.Copy(m_Uv0Array, m_Uv0ArrayCache, vertexCount);
 
             // Do not store Tangent data if not enabled. Just store a stub.
-            m_TanArray = new Vector4[(m_TanArrayCache.Length >= vertexCount) ? vertexCount : 1];
+            m_TanArray = new Vector4[m_TanArrayCache.Length >= vertexCount ? vertexCount : 1];
             if (m_TanArrayCache.Length >= vertexCount)
                 SpriteShapeCopyUtility<Vector4>.Copy(m_TanArray, m_TanArrayCache, vertexCount);
 
-            m_MaxArrayCount = (vertexCount > indexCount) ? vertexCount : indexCount;
-            m_RequiresUpdate = false;
+            m_MaxArrayCount = vertexCount > indexCount ? vertexCount : indexCount;
+            requiresUpdate = false;
         }
     }
 
     internal JobHandle Upload(SpriteShapeRenderer sr, SpriteShapeController sc)
     {
-
-        JobHandle jobHandle = (default);
-        if (m_RequiresUpload)
+        JobHandle jobHandle = default;
+        if (requiresUpload)
         {
-
             // Update Geometries.
-            NativeArray<SpriteShapeSegment> geomArray = sr.GetSegments(m_GeomArray.Length);
-            NativeArray<SpriteShapeGeometryInfo> geomInfoArray = geomArray.Reinterpret<SpriteShapeGeometryInfo>();
+            var geomArray = sr.GetSegments(m_GeomArray.Length);
+            var geomInfoArray = geomArray.Reinterpret<SpriteShapeGeometryInfo>();
             geomInfoArray.CopyFrom(m_GeomArray);
 
             // Update Mesh Data.
@@ -173,11 +141,9 @@ internal class SpriteShapeGeometryCache : MonoBehaviour
             SpriteShapeCopyUtility<Vector2>.Copy(uv0Array, m_Uv0Array, m_Uv0Array.Length);
             SpriteShapeCopyUtility<ushort>.Copy(indexArray, m_IndexArray, m_IndexArray.Length);
             sr.Prepare(jobHandle, sc.spriteShapeParameters, sc.spriteArray);
-            m_RequiresUpload = false;
-
+            requiresUpload = false;
         }
+
         return jobHandle;
-
     }
-
 }

@@ -2,12 +2,12 @@ using UnityEngine;
 
 public class AttackState : EnemyState
 {
+    public float attackCoolDown = 1.5f; // delay quái đánh 1 lần
     protected Transform attackPosition;
     public bool isAnimationFinished; // kiểm tra xem animation đã kết thúc chưa
     public bool isPlayerIsMinAgroRange; // kiểm tra xem player có nằm trong tầm đánh không
 
     public float lastTimeAttack;
-    public float attackCoolDown = 1.5f; // delay quái đánh 1 lần
 
     public AttackState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName, Transform attackPosition)
         : base(enemy, enemyStateMachine, animBoolName)

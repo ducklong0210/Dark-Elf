@@ -1,56 +1,56 @@
 ﻿using System;
 using System.Collections.Generic;
-using UnityEngine.Analytics;
+using System.IO;
 using UnityEngine;
-using UnityEngine.U2D;
+using UnityEngine.Analytics;
 using UnityEngine.Events;
+using UnityEngine.U2D;
 
 namespace UnityEditor.U2D
 {
     internal class SpriteShapeAnalyticsEvents
     {
-        public class SpriteShapeEvent : UnityEvent<UnityEngine.U2D.SpriteShape> { }
-
-        public class SpriteShapeRendererEvent : UnityEvent<SpriteShapeRenderer> { }
-
-        private SpriteShapeEvent m_SpriteShape = new SpriteShapeEvent();
-        private SpriteShapeRendererEvent m_SpriteShapeRenderer = new SpriteShapeRendererEvent();
+        private readonly SpriteShapeEvent m_SpriteShape = new();
+        private readonly SpriteShapeRendererEvent m_SpriteShapeRenderer = new();
 
         public virtual SpriteShapeEvent spriteShapeEvent => m_SpriteShape;
 
         public virtual SpriteShapeRendererEvent spriteShapeRendererEvent => m_SpriteShapeRenderer;
+
+        public class SpriteShapeEvent : UnityEvent<UnityEngine.U2D.SpriteShape>
+        {
+        }
+
+        public class SpriteShapeRendererEvent : UnityEvent<SpriteShapeRenderer>
+        {
+        }
     }
 
     [Serializable]
-    enum SpriteShapeAnalyticsEventType
+    internal enum SpriteShapeAnalyticsEventType
     {
         SpriteShapeProfileCreated = 0,
         SpriteShapeRendererCreated = 1
     }
 
     [Serializable]
-    struct SpriteShapeAnalyticsEvent
+    internal struct SpriteShapeAnalyticsEvent
 #if USE_NEW_EDITOR_ANALYTICS
         : IAnalytic.IData
 #endif
     {
         public const string name = "u2dSpriteShapeToolUsage";
 
-        [SerializeField]
-        public SpriteShapeAnalyticsEventType sub_type;
-        [SerializeField]
-        public string data;
+        [SerializeField] public SpriteShapeAnalyticsEventType sub_type;
+        [SerializeField] public string data;
     }
 
 #if USE_NEW_EDITOR_ANALYTICS
-    [AnalyticInfo(eventName: SpriteShapeAnalyticsEvent.name,
-        vendorKey: SpriteShapeUnityAnalyticsStorage.vendorKey,
-        version: SpriteShapeUnityAnalyticsStorage.version,
-        maxEventsPerHour: SpriteShapeAnalyticConstant.k_MaxEventsPerHour,
-        maxNumberOfElements: SpriteShapeAnalyticConstant.k_MaxNumberOfElements)]
+    [AnalyticInfo(SpriteShapeAnalyticsEvent.name,
+        SpriteShapeUnityAnalyticsStorage.vendorKey)]
     internal class SpriteShapeAnalyticsEventAnalytic : IAnalytic
     {
-        SpriteShapeAnalyticsEvent m_EvtData;
+        private readonly SpriteShapeAnalyticsEvent m_EvtData;
 
         public SpriteShapeAnalyticsEventAnalytic(SpriteShapeAnalyticsEvent evtData)
         {
@@ -81,10 +81,17 @@ namespace UnityEditor.U2D
     [Serializable]
     internal class SpriteShapeAnalytics
     {
-        const int k_SpriteShapeEventElementCount = 2;
-        ISpriteShapeAnalyticsStorage m_AnalyticsStorage;
-        [SerializeField]
-        SpriteShapeAnalyticsEvents m_EventBus = null;
+        private const int k_SpriteShapeEventElementCount = 2;
+        private ISpriteShapeAnalyticsStorage m_AnalyticsStorage;
+
+        [SerializeField] private SpriteShapeAnalyticsEvents m_EventBus;
+
+        public SpriteShapeAnalytics(ISpriteShapeAnalyticsStorage analyticsStorage)
+        {
+            m_AnalyticsStorage = analyticsStorage;
+            eventBus.spriteShapeEvent.AddListener(OnSpriteShapeCreated);
+            eventBus.spriteShapeRendererEvent.AddListener(OnSpriteShapeRendererCreated);
+        }
 
         internal SpriteShapeAnalyticsEvents eventBus
         {
@@ -96,13 +103,6 @@ namespace UnityEditor.U2D
             }
         }
 
-        public SpriteShapeAnalytics(ISpriteShapeAnalyticsStorage analyticsStorage)
-        {
-            m_AnalyticsStorage = analyticsStorage;
-            eventBus.spriteShapeEvent.AddListener(OnSpriteShapeCreated);
-            eventBus.spriteShapeRendererEvent.AddListener(OnSpriteShapeRendererCreated);
-        }
-
         public void Dispose()
         {
             eventBus.spriteShapeEvent.RemoveListener(OnSpriteShapeCreated);
@@ -110,18 +110,18 @@ namespace UnityEditor.U2D
             m_AnalyticsStorage.Dispose();
         }
 
-        void OnSpriteShapeCreated(UnityEngine.U2D.SpriteShape shape)
+        private void OnSpriteShapeCreated(UnityEngine.U2D.SpriteShape shape)
         {
-            SendUsageEvent(new SpriteShapeAnalyticsEvent()
+            SendUsageEvent(new SpriteShapeAnalyticsEvent
             {
                 sub_type = SpriteShapeAnalyticsEventType.SpriteShapeProfileCreated,
                 data = ""
             });
         }
 
-        void OnSpriteShapeRendererCreated(SpriteShapeRenderer renderer)
+        private void OnSpriteShapeRendererCreated(SpriteShapeRenderer renderer)
         {
-            SendUsageEvent(new SpriteShapeAnalyticsEvent()
+            SendUsageEvent(new SpriteShapeAnalyticsEvent
             {
                 sub_type = SpriteShapeAnalyticsEventType.SpriteShapeRendererCreated,
                 data = ""
@@ -132,20 +132,12 @@ namespace UnityEditor.U2D
         {
             m_AnalyticsStorage.SendUsageEvent(evt);
         }
-
     }
 
     // For testing.
     internal class SpriteShapeJsonAnalyticsStorage : ISpriteShapeAnalyticsStorage
     {
-        [Serializable]
-        struct SpriteShapeToolEvents
-        {
-            [SerializeField]
-            public List<SpriteShapeAnalyticsEvent> events;
-        }
-
-        SpriteShapeToolEvents m_TotalEvents = new SpriteShapeToolEvents()
+        private readonly SpriteShapeToolEvents m_TotalEvents = new()
         {
             events = new List<SpriteShapeAnalyticsEvent>()
         };
@@ -160,10 +152,10 @@ namespace UnityEditor.U2D
         {
             try
             {
-                string file = string.Format("analytics_{0}.json", System.DateTime.Now.ToString("yyyy-dd-M--HH-mm-ss"));
-                if (System.IO.File.Exists(file))
-                    System.IO.File.Delete(file);
-                System.IO.File.WriteAllText(file, JsonUtility.ToJson(m_TotalEvents, true));
+                var file = string.Format("analytics_{0}.json", DateTime.Now.ToString("yyyy-dd-M--HH-mm-ss"));
+                if (File.Exists(file))
+                    File.Delete(file);
+                File.WriteAllText(file, JsonUtility.ToJson(m_TotalEvents, true));
             }
             catch (Exception ex)
             {
@@ -174,9 +166,14 @@ namespace UnityEditor.U2D
                 m_TotalEvents.events.Clear();
             }
         }
+
+        [Serializable]
+        private struct SpriteShapeToolEvents
+        {
+            [SerializeField] public List<SpriteShapeAnalyticsEvent> events;
+        }
     }
 
-    [InitializeOnLoad]
     internal class SpriteShapeUnityAnalyticsStorage : ISpriteShapeAnalyticsStorage
     {
         public const string vendorKey = "unity.2d.spriteshape";
@@ -198,6 +195,8 @@ namespace UnityEditor.U2D
 #endif
         }
 
-        public void Dispose() { }
+        public void Dispose()
+        {
+        }
     }
 }

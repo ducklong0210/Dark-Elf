@@ -4,21 +4,20 @@ using TMPro; // Đảm bảo bạn đang dùng TextMeshPro
 
 public class IntroManager : MonoBehaviour
 {
-    [Header("Kéo thả Text 1, 2, 3, 4 vào đây theo thứ tự")]
-    public TextMeshPro[] introTexts; 
+    [Header("Số luong chu hiển thị ")] public TextMeshPro[] introTexts;
 
-    [Header("Cấu hình tốc độ")]
-    public float typingSpeed = 0.04f;       // Tốc độ xuất hiện từng ký tự (giây)
-    public float delayBetweenTexts = 0.8f;  // Thời gian chờ sau khi chạy xong 1 câu để sang câu tiếp theo
-    
+    [Header("Cấu hình tốc độ")] public float typingSpeed = 0.04f; // Tốc độ xuất hiện từng ký tự (giây)
+    public float delayBetweenTexts = 0.8f; // Thời gian chờ sau khi chạy xong 1 câu để sang câu tiếp theo
+
     public GameObject menuButton;
     public GameObject skipButton;
-    
+
     private Coroutine introCoroutine; //quản lý  Coroutine khi bấm Skip
     private bool isIntroFinished = false;
+
     private void Start()
     {
-        //Ẩn toàn bộ 4 text đi khi vừa vào game
+        //Ẩn toàn bộ text đi khi vừa vào game
         foreach (TextMeshPro txt in introTexts)
         {
             if (txt != null)
@@ -26,16 +25,17 @@ public class IntroManager : MonoBehaviour
                 txt.gameObject.SetActive(false);
             }
         }
+
         if (menuButton != null) menuButton.SetActive(false);
         if (skipButton != null) skipButton.SetActive(true); // Hiện nút skip khi đang chạy intro
-        
+
         // Lưu Coroutine vào biến để kiểm soát
         introCoroutine = StartCoroutine(PlayIntroSequence());
     }
 
-   private IEnumerator PlayIntroSequence()
+    private IEnumerator PlayIntroSequence()
     {
-        // Duyệt qua lần lượt từ Text 1 đến Text 4
+        // Duyệt qua lần lượt từ Text 1 đến Hết
         for (int i = 0; i < introTexts.Length; i++)
         {
             TextMeshPro currentText = introTexts[i];
@@ -53,7 +53,7 @@ public class IntroManager : MonoBehaviour
             for (int visibleCount = 0; visibleCount <= totalCharacters; visibleCount++)
             {
                 currentText.maxVisibleCharacters = visibleCount;
-                yield return new WaitForSeconds(typingSpeed);// tốc độ hiển thi
+                yield return new WaitForSeconds(typingSpeed); // tốc độ hiển thi
             }
 
             // chuyen text
@@ -62,6 +62,7 @@ public class IntroManager : MonoBehaviour
 
         OnIntroComplete();
     }
+
     public void OnClickSkip()
     {
         if (isIntroFinished) return; // Nếu xong rồi thì không làm gì cả
@@ -89,7 +90,7 @@ public class IntroManager : MonoBehaviour
     private void OnIntroComplete()
     {
         isIntroFinished = true;
-        
+
         if (menuButton != null) menuButton.SetActive(true);
         if (skipButton != null) skipButton.SetActive(false);
     }
@@ -98,6 +99,7 @@ public class IntroManager : MonoBehaviour
     {
         LevelManager.instance.LoadScene("MapMain");
     }
+
     public void OnClickNewGame()
     {
         SaveManager.instance.CreateNewPlayer();

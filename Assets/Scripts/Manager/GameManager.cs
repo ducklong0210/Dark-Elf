@@ -7,13 +7,15 @@ using UnityEngine.UI;
 public class GameManager : MonoBehaviour
 {
     public static GameManager instance;
-    
+
     // pause game
     private bool isPaused = false;
     public GameObject pauseMenu;
+    public GameObject informationMenu;
     public GameObject btnPause;
     public GameObject btnResume;
-
+    public GameObject btnInformation;
+    
     // button game mobile
     public GameObject btnControl;
     private Player player;
@@ -27,6 +29,7 @@ public class GameManager : MonoBehaviour
         {
             instance = this;
         }
+
         Time.timeScale = 1f;
 
         // btnControl.SetActive(Application.isMobilePlatform);
@@ -60,6 +63,7 @@ public class GameManager : MonoBehaviour
         btnResume.SetActive(false);
         pauseMenu.SetActive(false);
         btnControl.SetActive(true);
+        informationMenu.SetActive(false);
         AudioManager.instance.ResumGame();
         isPaused = false;
         Time.timeScale = 1f;
@@ -72,11 +76,23 @@ public class GameManager : MonoBehaviour
         btnResume.SetActive(true);
         pauseMenu.SetActive(true);
         btnControl.SetActive(false);
+        
         AudioManager.instance.PauseGame();
         isPaused = true;
         Time.timeScale = 0;
     }
 
+    public void ShowInformation()
+    {
+        btnInformation.SetActive(true);
+        informationMenu.SetActive(true);
+        btnPause.SetActive(false);
+        btnControl.SetActive(false);
+        btnResume.SetActive(true);
+        AudioManager.instance.PauseGame();
+        isPaused = true;
+        Time.timeScale = 0;
+    }
     public void ReturnToMainMenu()
     {
         player = FindObjectOfType<Player>();
@@ -85,6 +101,7 @@ public class GameManager : MonoBehaviour
         {
             player.SaveDataPlayer();
         }
+
         Time.timeScale = 1f;
         LevelManager.instance.LoadScene("Menu");
     }
@@ -117,5 +134,4 @@ public class GameManager : MonoBehaviour
             coin.text = coinTxt.ToString();
         }
     }
-
 }

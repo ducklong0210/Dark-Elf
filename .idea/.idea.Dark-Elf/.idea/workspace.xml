@@ -10,24 +10,129 @@
     <configurations />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5b41b6d3-b63f-4b13-9316-6ab335583a42" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Assets/Scenes/Map1.unity" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scenes/Map1.unity.meta" afterDir="false" />
+    <list default="true" id="5b41b6d3-b63f-4b13-9316-6ab335583a42" name="Changes" comment="thêm hướng dẫn khi bắt đầu chơi game, upload map2v2 thêm thanh máu trên đầu cho quái">
+      <change afterPath="$PROJECT_DIR$/Assets/Animation/Tutorial.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Animation/Tutorial/2dup.anim" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Animation/Tutorial/2dup.anim.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Animation/Tutorial/Attack.controller" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Animation/Tutorial/Attack.controller.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Animation/Tutorial/BanTay.anim" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Animation/Tutorial/BanTay.anim.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Animation/Tutorial/Bantay.controller" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Animation/Tutorial/Bantay.controller.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Animation/Tutorial/Darrow.anim" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Animation/Tutorial/Darrow.anim.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Animation/Tutorial/Darrow.controller" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Animation/Tutorial/Darrow.controller.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Animation/Tutorial/RawImage.controller" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Animation/Tutorial/RawImage.controller.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Prefabs/Bantay_Tutor.prefab" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Prefabs/Bantay_Tutor.prefab.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Resources/UI/Tutorial.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Resources/UI/Tutorial/myTexture2darrow.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Resources/UI/Tutorial/myTexture2darrow.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Resources/UI/Tutorial/myTexture2darrow2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Resources/UI/Tutorial/myTexture2darrow2.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Resources/UI/Tutorial/myTexture2dbantay.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Resources/UI/Tutorial/myTexture2dbantay.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Resources/UI/Tutorial/myTexture2ddown.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Resources/UI/Tutorial/myTexture2ddown.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Resources/UI/Tutorial/myTexture2dup.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Resources/UI/Tutorial/myTexture2dup.png.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Boss.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Boss/Boss_ChargeState.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Boss/Boss_ChargeState.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Boss/Boss_DeadState.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Boss/Boss_DeadState.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Boss/Boss_HurtState.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Boss/Boss_HurtState.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Boss/Boss_IdleState.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Boss/Boss_IdleState.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Boss/Boss_LookForPlayerState.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Boss/Boss_LookForPlayerState.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Boss/Boss_MeleeAttackState.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Boss/Boss_MeleeAttackState.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Boss/Boss_MoveState.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Boss/Boss_MoveState.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Boss/Boss_PlayerDectecedState.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Boss/Boss_PlayerDectecedState.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Boss/Boss_RangedAttackState.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Boss/Boss_RangedAttackState.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Boss/Data.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Boss/Data/BaseData.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Boss/Data/BaseData.asset.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemyStats.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemyStats/EnemyHealth.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemyStats/EnemyHealth.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemyStats/FlipHealth.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemyStats/FlipHealth.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Manager/TutorialManager.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Manager/TutorialManager.cs.meta" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Dark-Elf/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Dark-Elf/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Background/Background_01.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Background/Background_01.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Background/Background_02.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Background/Background_02.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_01.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_01.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_02.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_02.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_03.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_03.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_04.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_04.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_05.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_05.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_06.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_06.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_07.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_07.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Joystick Pack/Scripts/Editor/VariableJoystickEditor.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Joystick Pack/Scripts/Editor/VariableJoystickEditor.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Coin.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Coin.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Enemy_Demon_Acher2.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Enemy_Demon_Acher2.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Enemy_Demon_Archer1.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Enemy_Demon_Archer1.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Enemy_Devil.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Enemy_Devil.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Enemy_Succubus.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Enemy_Succubus.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/Other/1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/Other/1.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/information/hd_restoration_result_image.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/information/hd_restoration_result_image.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Map2.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Map2.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/MapMain.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/MapMain.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Audio/AudioManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Audio/AudioManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Audio/ButtonClick.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Audio/ButtonClick.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Coin/CoinCollision.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Coin/CoinCollision.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Coin/CoinManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Coin/CoinManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Core/Component/Combat.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Core/Component/Combat.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/DataPersistence/Data/GameSettingsData.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/DataPersistence/Data/GameSettingsData.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/DataPersistence/Data/PlayerData.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/DataPersistence/Data/PlayerData.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/DataPersistence/SaveManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/DataPersistence/SaveManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/Core/Enemy.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/Core/Enemy.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemonArcher_1/DemonArcher1_HurtState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemonArcher_1/DemonArcher1_HurtState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemonArcher_1/DemonArcher1_IdleState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemonArcher_1/DemonArcher1_IdleState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemonArcher_2/DemonArcher2.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/DemonArcher_2/DemonArcher2.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Devil/Devil.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Devil/Devil.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Devil/Devil_ChargeState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Devil/Devil_ChargeState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Devil/Devil_DeadState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Devil/Devil_DeadState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Devil/Devil_HurtState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Devil/Devil_HurtState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Devil/Devil_IdleState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Devil/Devil_IdleState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Devil/Devil_LookForPlayerState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Devil/Devil_LookForPlayerState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Devil/Devil_MeleeAttackState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Devil/Devil_MeleeAttackState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Devil/Devil_MoveState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Devil/Devil_MoveState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Devil/Devil_PlayerDetectedState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Devil/Devil_PlayerDetectedState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Succubus/Succubus_HurtState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Succubus/Succubus_HurtState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Succubus/Succubus_IdleState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Succubus/Succubus_IdleState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/AttackState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/AttackState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/AutoRevive.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/AutoRevive.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/Data/D_Enemy.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/Data/D_Enemy.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Environment/JumpPad.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Environment/JumpPad.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Environment/MovingPlatforms.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Environment/MovingPlatforms.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Environment/NextScene.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Environment/NextScene.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Manager/GameManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Manager/GameManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Manager/IntroManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Manager/IntroManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Manager/LevelManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Manager/LevelManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerData/PlayerSpawns.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerData/PlayerSpawns.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerFiniteStateMachine/Player.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerFiniteStateMachine/Player.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Player/SubStates/PlayerIdleState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Player/SubStates/PlayerIdleState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/PlayerInputHandler/PlayerInputHandler.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/PlayerInputHandler/PlayerInputHandler.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/UI/UIManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/UI/UIManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Fonts &amp; Materials/LiberationSans SDF - Fallback.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Fonts &amp; Materials/LiberationSans SDF - Fallback.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Sprites/EmojiOne.json" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/TextMesh Pro/Sprites/EmojiOne.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Dark-Elf.sln" beforeDir="false" afterPath="$PROJECT_DIR$/Dark-Elf.sln" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/EditorSpriteGUIUtility.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/EditorSpriteGUIUtility.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SpriteShapeAnalytics.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SpriteShapeAnalytics.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SpriteShapeEditorAnalytics.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SpriteShapeEditorAnalytics.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SpriteShapeHandleUtility.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/SpriteShapeHandleUtility.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/Unity.2D.SpriteShape.Editor.asmdef" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Editor/Unity.2D.SpriteShape.Editor.asmdef" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/SpriteShapeGenerator.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/SpriteShapeGenerator.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/SpriteShapeGeometryCache.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Runtime/SpriteShapeGeometryCache.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Tests/Editor/Unity.2D.SpriteShape.EditorTests.asmdef" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/com.unity.2d.spriteshape/Tests/Editor/Unity.2D.SpriteShape.EditorTests.asmdef" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/CurrentMaximizeLayout.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/CurrentMaximizeLayout.dwlt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/UserSettings/Search.settings" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Search.settings" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -141,6 +246,65 @@
     <urls />
   </component>
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.4380226109237073" />
+      <entry key="MS500" value="3.18283207494032" />
+      <entry key="S2" value="6.0578632291669425" />
+      <entry key="S5" value="10.769341118539169" />
+      <entry key="S10" value="17.209989897947466" />
+      <entry key="S30" value="30.610555482385415" />
+      <entry key="S60" value="37.12736886134804" />
+      <entry key="M2" value="41.22872736712319" />
+      <entry key="M5" value="44.801335774604226" />
+      <entry key="M10" value="50.16083090130431" />
+      <entry key="M15" value="56.141067866277766" />
+      <entry key="M30" value="70.82038055875746" />
+      <entry key="H1" value="88.56961428811387" />
+      <entry key="H2" value="112.42521372518223" />
+      <entry key="H4" value="144.51374748860147" />
+      <entry key="D1" value="206.1546159224262" />
+      <entry key="W1" value="222.94988896069924" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="3.7774690659604596E-168" />
+      <entry key="S5" value="1.0736936054762837E-67" />
+      <entry key="S10" value="3.2767264235457326E-34" />
+      <entry key="S30" value="6.894139410652545E-12" />
+      <entry key="S60" value="2.62576392838021E-6" />
+      <entry key="M2" value="0.0016420669686050087" />
+      <entry key="M5" value="0.12256496269072076" />
+      <entry key="M10" value="0.9497534881979401" />
+      <entry key="M15" value="2.221284297776784" />
+      <entry key="M30" value="6.272306245612429" />
+      <entry key="H1" value="12.368692364188547" />
+      <entry key="H2" value="21.175492982235006" />
+      <entry key="H4" value="32.8746549324942" />
+      <entry key="D1" value="54.95173427311533" />
+      <entry key="W1" value="60.9180398550741" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.4080252669501359" />
+      <entry key="MS500" value="3.16833433741991" />
+      <entry key="S2" value="6.0510534993477645" />
+      <entry key="S5" value="10.76447001582357" />
+      <entry key="S10" value="17.20589134622388" />
+      <entry key="S30" value="30.607967406672508" />
+      <entry key="S60" value="37.12577503869363" />
+      <entry key="M2" value="41.22941754900743" />
+      <entry key="M5" value="44.92183936274906" />
+      <entry key="M10" value="51.10464485701984" />
+      <entry key="M15" value="58.353793608906706" />
+      <entry key="M30" value="77.08122427947714" />
+      <entry key="H1" value="100.92685552241649" />
+      <entry key="H2" value="133.59045265281094" />
+      <entry key="H4" value="177.38016285904268" />
+      <entry key="D1" value="261.1039985642255" />
+      <entry key="W1" value="283.86755530044815" />
+    </decayedShown>
+  </component>
   <component name="ProblemsViewState">
     <option name="selectedTabId" value="CurrentFile" />
   </component>
@@ -290,6 +454,9 @@
       <workItem from="1779952040868" duration="1592000" />
       <workItem from="1780285712051" duration="4509000" />
       <workItem from="1780454723764" duration="4260000" />
+      <workItem from="1780629680374" duration="9341000" />
+      <workItem from="1780656988880" duration="4138000" />
+      <workItem from="1780672384616" duration="85000" />
     </task>
     <task id="LOCAL-00001" summary="Commit thử">
       <option name="closed" value="true" />
@@ -542,8 +709,6 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
-    <MESSAGE value="Edit file PlayerController" />
-    <MESSAGE value="Demo lên git" />
     <MESSAGE value="sửa size ảnh quái" />
     <MESSAGE value="tạo file enemy và thêm các chức năng cho quái lần 1" />
     <MESSAGE value="sửa lỗi attack player" />
@@ -567,7 +732,9 @@
     <MESSAGE value="thêm quái tấn công cận chiến và thêm đi xuyên qua quái, thêm jumpad và di chuyển giữa 2 vị trí đưa player di chuyển" />
     <MESSAGE value="thêm quái bắn tầm xa và sửa lại thời gian của animation playerdetected" />
     <MESSAGE value="vẽ lại map 2 và thêm font chữ" />
-    <option name="LAST_COMMIT_MESSAGE" value="vẽ lại map 2 và thêm font chữ" />
+    <MESSAGE value="Merge pull request #54 from ducklong0210/Nguyễn-Văn-Hưởng&#10;&#10;Nguyễn văn hưởng" />
+    <MESSAGE value="thêm hướng dẫn khi bắt đầu chơi game, upload map2v2 thêm thanh máu trên đầu cho quái" />
+    <option name="LAST_COMMIT_MESSAGE" value="thêm hướng dẫn khi bắt đầu chơi game, upload map2v2 thêm thanh máu trên đầu cho quái" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

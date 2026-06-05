@@ -1,19 +1,7 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
 public class DemonArcher2 : Enemy
 {
-    public DemonArcher2_DeadState deadState { get; private set; }
-    public DemonArcher2_HurtState hurtState { get; private set; }
-    public DemonArcher2_IdleState idleState { get; private set; }
-    public DemonArcher2_MoveState moveState { get; private set; }
-    public DemonArcher2_PlayerDetectedState playerDetectedState { get; private set; }
-    public DemonArcher2_LookForPlayerState lookForPlayerState { get; private set; }
-    public DemonArcher2_MeleeAttackState meleeAttackState { get; private set; }
-    public DemonArcher2_ChargeState chargeState { get; private set; }
-    public DemonArcher2_RangedAttackState rangedAttackState { get; private set; }
-
     [SerializeField] private D_IdleState idleStateData;
     [SerializeField] private D_MoveState moveStateData;
     [SerializeField] private D_RangedAttackState rangedAttackStateData;
@@ -26,6 +14,15 @@ public class DemonArcher2 : Enemy
 
     [SerializeField] private Transform meleeAttackPosition;
     [SerializeField] private Transform rangedAttackPosition;
+    public DemonArcher2_DeadState deadState { get; private set; }
+    public DemonArcher2_HurtState hurtState { get; private set; }
+    public DemonArcher2_IdleState idleState { get; private set; }
+    public DemonArcher2_MoveState moveState { get; private set; }
+    public DemonArcher2_PlayerDetectedState playerDetectedState { get; private set; }
+    public DemonArcher2_LookForPlayerState lookForPlayerState { get; private set; }
+    public DemonArcher2_MeleeAttackState meleeAttackState { get; private set; }
+    public DemonArcher2_ChargeState chargeState { get; private set; }
+    public DemonArcher2_RangedAttackState rangedAttackState { get; private set; }
 
     public override void Awake()
     {
@@ -45,10 +42,10 @@ public class DemonArcher2 : Enemy
         rangedAttackState = new DemonArcher2_RangedAttackState(this, enemyStateMachine, "isRangedAttacking",
             rangedAttackPosition, rangedAttackStateData, this);
 
-        base.enemyIdleState = this.idleState;
-        base.enemyMoveState = this.moveState;
-        base.enemyHurtState = this.hurtState;
-        base.enemyDeadState = this.deadState;
+        enemyIdleState = idleState;
+        enemyMoveState = moveState;
+        enemyHurtState = hurtState;
+        enemyDeadState = deadState;
     }
 
     public override void Start()

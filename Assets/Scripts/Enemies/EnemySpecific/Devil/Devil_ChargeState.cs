@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class Devil_ChargeState : ChargeState
 {
-    private Devil devil;
+    private readonly Devil devil;
 
     public Devil_ChargeState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName,
         D_ChargeState stateData, Devil devil) : base(enemy, enemyStateMachine, animBoolName, stateData)
@@ -21,14 +21,10 @@ public class Devil_ChargeState : ChargeState
         if (performCloseRangeAction)
         {
             if (Time.time >= devil.meleeAttackState.lastTimeAttack + devil.meleeAttackState.attackCoolDown)
-            {
                 enemyStateMachine.ChangeState(devil.meleeAttackState);
-            }
             else
-            {
                 // chưa đủ thời gian sẽ chuyển vào cái này
                 enemyStateMachine.ChangeState(devil.playerDetectedState);
-            }
         }
         else if (!isDetectingLedge && isDetectingWall)
         {
@@ -37,13 +33,9 @@ public class Devil_ChargeState : ChargeState
         else if (isChargeTimeOver)
         {
             if (isPlayerInMinAgroRange)
-            {
                 enemyStateMachine.ChangeState(devil.playerDetectedState);
-            }
             else
-            {
                 enemyStateMachine.ChangeState(devil.lookForPlayerState);
-            }
         }
     }
 
