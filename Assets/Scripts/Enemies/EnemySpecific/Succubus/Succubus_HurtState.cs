@@ -1,5 +1,3 @@
-using UnityEngine;
-
 public class Succubus_HurtState : HurtState
 {
     private Succubus succubus;

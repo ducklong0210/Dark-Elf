@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 98c5712e502d14978ad737c487fd2756
+guid: 2efd27f9a942b4a86aafe50b398c93d7
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 7554159392960486186
-    second: movingpl_0
+      213: -2938051412995169360
+    second: myTexture2darrow_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -126,13 +126,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: movingpl_0
+      name: myTexture2darrow_0
       rect:
         serializedVersion: 2
-        x: 140
-        y: 181
-        width: 718
-        height: 433
+        x: 7
+        y: 0
+        width: 34
+        height: 48
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -141,8 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a2b171ab1f3c5d860800000000000000
-      internalID: 7554159392960486186
+      spriteID: 0b3a69c6ec1f937d0800000000000000
+      internalID: -2938051412995169360
       vertices: []
       indices: 
       edges: []
@@ -161,7 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      movingpl_0: 7554159392960486186
+      myTexture2darrow_0: -2938051412995169360
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

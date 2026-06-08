@@ -1,19 +1,10 @@
 fileFormatVersion: 2
-guid: fa38be5ebb7c1434bb54203c6047ee56
+guid: d7a316e15f53d4bd9aa463ac78922d84
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7570986889122909192
-    second: hd_restoration_result_image_0
-  - first:
-      213: -5502773767140626701
-    second: hd_restoration_result_image_1
-  - first:
-      213: 7291459312333274355
-    second: hd_restoration_result_image_2
-  - first:
-      213: -6797268242407207027
-    second: hd_restoration_result_image_3
+      213: -8077289438314006835
+    second: myTexture2dup_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -135,89 +126,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: hd_restoration_result_image_0
+      name: myTexture2dup_0
       rect:
         serializedVersion: 2
-        x: 34
-        y: 236
-        width: 589
-        height: 386
+        x: 3
+        y: 0
+        width: 31
+        height: 32
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8f370b289837ee690800000000000000
-      internalID: -7570986889122909192
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: hd_restoration_result_image_1
-      rect:
-        serializedVersion: 2
-        x: 625
-        y: 231
-        width: 585
-        height: 393
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3feae3ae96832a3b0800000000000000
-      internalID: -5502773767140626701
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: hd_restoration_result_image_2
-      rect:
-        serializedVersion: 2
-        x: 1213
-        y: 233
-        width: 583
-        height: 391
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3fcb6dddc97703560800000000000000
-      internalID: 7291459312333274355
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: hd_restoration_result_image_3
-      rect:
-        serializedVersion: 2
-        x: 1803
-        y: 233
-        width: 1175
-        height: 391
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d8f46480c804ba1a0800000000000000
-      internalID: -6797268242407207027
+      spriteID: dc677491d04b7ef80800000000000000
+      internalID: -8077289438314006835
       vertices: []
       indices: 
       edges: []
@@ -226,7 +151,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: d4f315a6d4ac9487294a5f870efdbac5
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -234,16 +159,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries:
-      - key: SpriteEditor.SliceOnImport
-        value: False
-      - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+      entries: []
     nameFileIdTable:
-      hd_restoration_result_image_0: -7570986889122909192
-      hd_restoration_result_image_1: -5502773767140626701
-      hd_restoration_result_image_2: 7291459312333274355
-      hd_restoration_result_image_3: -6797268242407207027
+      myTexture2dup_0: -8077289438314006835
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

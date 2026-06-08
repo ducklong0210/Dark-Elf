@@ -4,13 +4,13 @@ using UnityEngine;
 public class MovingPlatforms : MonoBehaviour
 {
     [SerializeField] private float speed;
-    [SerializeField] private Transform  posA;
-    [SerializeField] private Transform  posB;
+    [SerializeField] private Transform posA;
+    [SerializeField] private Transform posB;
     private Vector3 targetPos;
 
     void Start()
     {
-        targetPos = posA.transform.position;   
+        targetPos = posA.transform.position;
     }
 
     void Update()
@@ -20,7 +20,7 @@ public class MovingPlatforms : MonoBehaviour
 
         if (Vector3.Distance(transform.position, targetPos) < 0.1f)
         {
-            if(targetPos == posA.position) // tới A di chuyển về B
+            if (targetPos == posA.position) // tới A di chuyển về B
             {
                 targetPos = posB.position;
             }
@@ -39,7 +39,7 @@ public class MovingPlatforms : MonoBehaviour
             collision2D.transform.SetParent(transform);
         }
     }
-    
+
     private void OnCollisionExit2D(Collision2D collision)
     {
         if (collision.gameObject.CompareTag("Player"))

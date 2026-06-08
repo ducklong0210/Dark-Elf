@@ -2,16 +2,15 @@ using UnityEngine;
 
 public class Devil : Enemy
 {
-    
     public Devil_DeadState deadState { get; private set; }
     public Devil_MeleeAttackState meleeAttackState { get; private set; }
     public Devil_ChargeState chargeState { get; private set; }
-    public Devil_HurtState hurtState{ get; private set; }
-    public Devil_IdleState idleState{ get; private set; }
-    public Devil_LookForPlayerState lookForPlayerState{ get; private set; }
-    public Devil_MoveState moveState{get; private set;}
-    public Devil_PlayerDectectedState playerDetectedState{get; private set;}
-    
+    public Devil_HurtState hurtState { get; private set; }
+    public Devil_IdleState idleState { get; private set; }
+    public Devil_LookForPlayerState lookForPlayerState { get; private set; }
+    public Devil_MoveState moveState { get; private set; }
+    public Devil_PlayerDectectedState playerDetectedState { get; private set; }
+
     [SerializeField] private D_ChargeState chargeStateData;
     [SerializeField] private D_DeadState deadStateData;
     [SerializeField] private D_HurtState hurtStateData;
@@ -56,5 +55,4 @@ public class Devil : Enemy
         Gizmos.color = Color.red;
         Gizmos.DrawWireSphere(meleeAttackPosition.position, meleeAttackStateData.attackRadius);
     }
-    
 }

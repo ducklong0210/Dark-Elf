@@ -17,15 +17,15 @@ public class PlayerIdleState : PlayerState
     public override void Update()
     {
         base.Update();
-
-        if (AttackPressed)
+        
+        if (AttackPressed )
         {
             AttackPressed = false;
             stateMachine.ChangeState(player.attackState);
             return;
         }
 
-        if (KickPressed)
+        if (KickPressed )
         {
             KickPressed = false;
             stateMachine.ChangeState(player.kickState);
@@ -39,7 +39,7 @@ public class PlayerIdleState : PlayerState
             return;
         }
 
-        if (Mathf.Abs(player.moveInput.x) > 0.1f)
+        if (Mathf.Abs(player.moveInput.x) > 0.1f )
         {
             stateMachine.ChangeState(player.runState);
         }
@@ -48,10 +48,6 @@ public class PlayerIdleState : PlayerState
     public override void FixedUpdate()
     {
         base.FixedUpdate();
-        // if (player.isGrounded)
-        // {
-        //     rb.linearVelocity = Vector2.zero; 
-        // }
         if (core.CollisionSenses.Ground)
         {
             core.Movement.SetVelocityX(0f);

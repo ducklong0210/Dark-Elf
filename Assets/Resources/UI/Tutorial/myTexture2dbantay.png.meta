@@ -1,16 +1,10 @@
 fileFormatVersion: 2
-guid: 2a768f3d4ef7847c58eda45f8f5c9baf
+guid: 24722a77762024752990bc29498c86fb
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5621643149657251061
-    second: movingplatform_0
-  - first:
-      213: 1384077332709256222
-    second: movingplatform_1
-  - first:
-      213: 9017094081393142944
-    second: movingplatform_2
+      213: 2361042931250366978
+    second: myTexture2dbantay_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -43,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -132,111 +126,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: movingplatform_0
+      name: myTexture2dbantay_0
       rect:
         serializedVersion: 2
-        x: 7
-        y: 77
-        width: 199
-        height: 176
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b03eba21759ebf1b0800000000000000
-      internalID: -5621643149657251061
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: movingplatform_1
-      rect:
-        serializedVersion: 2
-        x: 617
-        y: 77
-        width: 199
-        height: 176
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e1c2ecd300b353310800000000000000
-      internalID: 1384077332709256222
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: movingplatform_2
-      rect:
-        serializedVersion: 2
-        x: 821
-        y: 77
-        width: 199
-        height: 176
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0ac27bbda47232d70800000000000000
-      internalID: 9017094081393142944
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: movingplatform_3
-      rect:
-        serializedVersion: 2
-        x: 211
-        y: 77
-        width: 199
-        height: 176
+        x: 0
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 40bb8685124d94a9ea89df3f7b11edc4
-      internalID: 1730171652
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: movingplatform_4
-      rect:
-        serializedVersion: 2
-        x: 414
-        y: 77
-        width: 199
-        height: 176
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: fbef35ab15cea4bd88715b3068323698
-      internalID: 246472012
+      spriteID: 20a00a0690c14c020800000000000000
+      internalID: 2361042931250366978
       vertices: []
       indices: 
       edges: []
@@ -245,7 +151,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 344e77ec8b2544c598aa9f2515baf5a5
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -253,17 +159,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries:
-      - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
-      - key: SpriteEditor.SliceOnImport
-        value: False
+      entries: []
     nameFileIdTable:
-      movingplatform_0: -5621643149657251061
-      movingplatform_1: 1384077332709256222
-      movingplatform_2: 9017094081393142944
-      movingplatform_3: 1730171652
-      movingplatform_4: 246472012
+      myTexture2dbantay_0: 2361042931250366978
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

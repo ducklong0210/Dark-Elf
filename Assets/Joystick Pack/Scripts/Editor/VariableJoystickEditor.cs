@@ -1,13 +1,11 @@
-﻿using System.Collections;
-using System.Collections.Generic;
+﻿using UnityEditor;
 using UnityEngine;
-using UnityEditor;
 
 [CustomEditor(typeof(VariableJoystick))]
 public class VariableJoystickEditor : JoystickEditor
 {
-    private SerializedProperty moveThreshold;
     private SerializedProperty joystickType;
+    private SerializedProperty moveThreshold;
 
     protected override void OnEnable()
     {
@@ -22,7 +20,7 @@ public class VariableJoystickEditor : JoystickEditor
 
         if (background != null)
         {
-            RectTransform backgroundRect = (RectTransform)background.objectReferenceValue;
+            var backgroundRect = (RectTransform)background.objectReferenceValue;
             backgroundRect.pivot = center;
         }
     }

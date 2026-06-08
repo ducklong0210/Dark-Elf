@@ -1,19 +1,10 @@
-﻿using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
-using UnityEngine.U2D;
-using UnityEditor;
-
-namespace UnityEditor.U2D
+﻿namespace UnityEditor.U2D
 {
     internal class SpriteShapeEditorAnalytics : ScriptableSingleton<SpriteShapeEditorAnalytics>
     {
-        SpriteShapeAnalytics m_Analytics = null;
+        private SpriteShapeAnalytics m_Analytics;
 
-        internal SpriteShapeAnalyticsEvents eventBus
-        {
-            get { return analytics.eventBus; }
-        }
+        internal SpriteShapeAnalyticsEvents eventBus => analytics.eventBus;
 
         private SpriteShapeAnalytics analytics
         {
@@ -21,7 +12,7 @@ namespace UnityEditor.U2D
             {
                 if (m_Analytics == null)
                     m_Analytics = new SpriteShapeAnalytics(new SpriteShapeUnityAnalyticsStorage());
-                
+
                 return m_Analytics;
             }
         }
