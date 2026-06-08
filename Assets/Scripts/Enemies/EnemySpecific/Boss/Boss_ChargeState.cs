@@ -1,16 +1,13 @@
 using UnityEngine;
 
-public class Boss_ChargeState : MonoBehaviour
+public class Boss_ChargeState : D_ChargeState
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
+    private Boss boss;
+    //
+    // public Boss_ChargeState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName,
+    //     D_ChargeState stateData, Boss boss) : base(enemy, enemyStateMachine, animBoolName, stateData)
+    // {   
+    //     this.boss = boss;
+    // }
+    
 }

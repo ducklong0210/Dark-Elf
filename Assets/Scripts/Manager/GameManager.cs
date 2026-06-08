@@ -28,6 +28,11 @@ public class GameManager : MonoBehaviour
         if (instance == null)
         {
             instance = this;
+            // DontDestroyOnLoad(gameObject);
+        }
+        else
+        {
+            Destroy(gameObject);
         }
 
         Time.timeScale = 1f;

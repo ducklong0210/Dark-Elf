@@ -56,7 +56,15 @@ public class Player : MonoBehaviour
     {
         // khởi taạo intance
         if (instance == null)
+        {
             instance = this;
+            DontDestroyOnLoad(gameObject);
+        }
+        else
+        {
+            Destroy(gameObject);
+            return;
+        }
 
         anim = GetComponent<Animator>();
         rb = GetComponent<Rigidbody2D>();
@@ -128,12 +136,24 @@ public class Player : MonoBehaviour
         SaveManager.instance.currentPlayerData.x = transform.position.x;
         SaveManager.instance.currentPlayerData.y = transform.position.y;
         SaveManager.instance.currentPlayerData.z = transform.position.z;
-        SaveManager.instance.currentPlayerData.currentHP = playerHealth.currentHealthHP;
-        SaveManager.instance.currentPlayerData.currentMP = playerHealth.currentHealthMP;
-        SaveManager.instance.currentPlayerData.coins = CoinManager.instance.GetCoin();
-        SaveManager.instance.currentPlayerData.level = SceneManager.GetActiveScene().buildIndex;
+        SaveDataPlayerInMemory();
         // lưu lại data
         SaveManager.instance.SavePlayerData();
         Debug.Log("Lưu daata thành công");
+    }
+
+    public void SaveDataPlayerInMemory()
+    {
+        if (SaveManager.instance != null && SaveManager.instance.currentPlayerData != null)
+        {
+            SaveManager.instance.currentPlayerData.currentHP = playerHealth.currentHealthHP;
+            SaveManager.instance.currentPlayerData.currentMP = playerHealth.currentHealthMP;
+            if (CoinManager.instance != null)
+            {
+                SaveManager.instance.currentPlayerData.coins = CoinManager.instance.GetCoin();
+            }
+            SaveManager.instance.currentPlayerData.level = SceneManager.GetActiveScene().buildIndex;
+            Debug.Log("Lưu dữ liệu Player vào bộ nhớ tạm thành công");
+        }
     }
 }
