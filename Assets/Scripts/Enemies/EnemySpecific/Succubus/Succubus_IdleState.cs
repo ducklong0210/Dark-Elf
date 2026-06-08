@@ -1,5 +1,3 @@
-using UnityEngine;
-
 public class Succubus_IdleState : IdleState
 {
     private Succubus succubus;

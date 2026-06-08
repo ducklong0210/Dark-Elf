@@ -5,7 +5,8 @@ public class Devil_MeleeAttackState : MeleeAttackState
     private Devil devil;
 
     public Devil_MeleeAttackState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName,
-       Transform attackPosition, D_MeleeAttackState stateData, Devil devil) : base(enemy, enemyStateMachine, animBoolName,attackPosition, stateData)
+        Transform attackPosition, D_MeleeAttackState stateData, Devil devil) : base(enemy, enemyStateMachine,
+        animBoolName, attackPosition, stateData)
     {
         this.devil = devil;
     }

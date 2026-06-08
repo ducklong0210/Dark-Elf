@@ -2,10 +2,10 @@ using UnityEngine;
 
 public class Devil_LookForPlayerState : LookForPlayerState
 {
-    private Devil devil;
-    private float checkTime = 0.2f;
+    private readonly float checkTime = 0.2f;
+    private readonly Devil devil;
     private float lastCheckTime; // mốc tgian cuối cùng khi thấy player
-    
+
     public Devil_LookForPlayerState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName,
         D_LookForPlayerState stateData, Devil devil) : base(enemy, enemyStateMachine, animBoolName, stateData)
     {
@@ -27,13 +27,9 @@ public class Devil_LookForPlayerState : LookForPlayerState
             isPlayerInMinAgroRange = enemy.CheckPlayerInMinAgroRange();
 
             if (isPlayerInMinAgroRange)
-            {
                 enemyStateMachine.ChangeState(devil.playerDetectedState);
-            }
             else
-            {
                 enemyStateMachine.ChangeState(devil.enemyMoveState);
-            }
         }
     }
 

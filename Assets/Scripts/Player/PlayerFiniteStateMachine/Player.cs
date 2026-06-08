@@ -1,27 +1,9 @@
-using System;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class Player : MonoBehaviour
 {
-    [Header("State Machine")]
-    // Các trạng thái của nhân vật trong FSM
-    public PlayerStateMachine stateMachine;
-
-    public PlayerIdleState idleState { get; private set; }
-    public PlayerJumpState jumpState { get; private set; }
-    public PlayerRunState runState { get; private set; }
-    public PlayerAttackState attackState { get; private set; }
-    public PlayerKickState kickState { get; private set; }
-    public PlayerHurtState hurtState { get; private set; }
-    public PlayerDeathState deathState { get; private set; }
-
-    [Header("Components")] public Rigidbody2D rb { get; private set; }
-    public CapsuleCollider2D playerCollider { get; private set; }
-    public Animator anim { get; private set; }
-    public Core core { get; private set; }
-    public BoxCollider2D MovementCollider { get; private set; }
-    public PlayerHealth playerHealth { get; private set; }
-    public AudioManager audioManager { get; private set; }
+    public static Player instance;
 
     [Header("Movement Stats")] public float runSpeed;
     public float jumpForce;
@@ -47,15 +29,43 @@ public class Player : MonoBehaviour
     public float jumpGravity;
     public float fallGravity;
 
-    public static Player instance;
+    [Header("State Machine")]
+    // Các trạng thái của nhân vật trong FSM
+    public PlayerStateMachine stateMachine;
+
+    public PlayerIdleState idleState { get; private set; }
+    public PlayerJumpState jumpState { get; private set; }
+    public PlayerRunState runState { get; private set; }
+    public PlayerAttackState attackState { get; private set; }
+    public PlayerKickState kickState { get; private set; }
+    public PlayerHurtState hurtState { get; private set; }
+    public PlayerDeathState deathState { get; private set; }
+
+    [Header("Components")] public Rigidbody2D rb { get; private set; }
+    public CapsuleCollider2D playerCollider { get; private set; }
+    public Animator anim { get; private set; }
+    public Core core { get; private set; }
+    public BoxCollider2D MovementCollider { get; private set; }
+    public PlayerHealth playerHealth { get; private set; }
+    public AudioManager audioManager { get; private set; }
+
+    public TutorialManager tutorialManager { get; private set; }
 
     // Khởi tạo các component
     private void Awake()
     {
         // khởi taạo intance
-        if (instance == null) 
+        if (instance == null)
+        {
             instance = this;
-        
+            DontDestroyOnLoad(gameObject);
+        }
+        else
+        {
+            Destroy(gameObject);
+            return;
+        }
+
         anim = GetComponent<Animator>();
         rb = GetComponent<Rigidbody2D>();
         playerCollider = GetComponent<CapsuleCollider2D>();
@@ -64,7 +74,6 @@ public class Player : MonoBehaviour
         audioManager = GameObject.FindGameObjectWithTag("Audio").GetComponent<AudioManager>();
         core = GetComponentInChildren<Core>();
         stateMachine = new PlayerStateMachine();
-
         // Khởi tạo các state
         idleState = new PlayerIdleState(this, stateMachine);
         jumpState = new PlayerJumpState(this, stateMachine);
@@ -81,22 +90,6 @@ public class Player : MonoBehaviour
         stateMachine.Initialize(idleState);
     }
 
-    // Được gọi tự động bởi Combat
-    public void OnTakeDamage(int damage)
-    {
-        if (playerHealth.currentHealthHP <= 0) return;
-        playerHealth.TakeDamage(damage);
-        if (playerHealth.currentHealthHP > 0 && hurtState != null)
-        {
-            stateMachine.ChangeState(hurtState);
-        }
-        else
-        {
-            stateMachine.ChangeState(deathState);
-            // Destroy(gameObject,1f);
-        }
-    }
-
     private void Update()
     {
         core.LogicUpdate();
@@ -104,10 +97,22 @@ public class Player : MonoBehaviour
         HandleAnimation();
     }
 
-    void FixedUpdate()
+    private void FixedUpdate()
     {
         //xử lý vật lý của trạng thái hiện tại
         stateMachine.CurrentState.FixedUpdate();
+    }
+
+    // Được gọi tự động bởi Combat
+    public void OnTakeDamage(int damage)
+    {
+        if (playerHealth.currentHealthHP <= 0) return;
+        playerHealth.TakeDamage(damage);
+        if (playerHealth.currentHealthHP > 0 && hurtState != null)
+            stateMachine.ChangeState(hurtState);
+        else
+            stateMachine.ChangeState(deathState);
+        // Destroy(gameObject,1f);
     }
 
     private void HandleAnimation()
@@ -119,17 +124,11 @@ public class Player : MonoBehaviour
     public void ApplyVariableGravity()
     {
         if (rb.linearVelocity.y < -0.1f)
-        {
             rb.gravityScale = fallGravity;
-        }
         else if (rb.linearVelocity.y > 0.1f)
-        {
             rb.gravityScale = jumpGravity;
-        }
         else
-        {
             rb.gravityScale = normalGravity;
-        }
     }
 
     public void SaveDataPlayer()
@@ -137,12 +136,24 @@ public class Player : MonoBehaviour
         SaveManager.instance.currentPlayerData.x = transform.position.x;
         SaveManager.instance.currentPlayerData.y = transform.position.y;
         SaveManager.instance.currentPlayerData.z = transform.position.z;
-        SaveManager.instance.currentPlayerData.currentHP = playerHealth.currentHealthHP;
-        SaveManager.instance.currentPlayerData.currentMP = playerHealth.currentHealthMP;
-        SaveManager.instance.currentPlayerData.coins = CoinManager.instance.GetCoin();
-        SaveManager.instance.currentPlayerData.level = UnityEngine.SceneManagement.SceneManager.GetActiveScene().buildIndex;
+        SaveDataPlayerInMemory();
         // lưu lại data
         SaveManager.instance.SavePlayerData();
         Debug.Log("Lưu daata thành công");
+    }
+
+    public void SaveDataPlayerInMemory()
+    {
+        if (SaveManager.instance != null && SaveManager.instance.currentPlayerData != null)
+        {
+            SaveManager.instance.currentPlayerData.currentHP = playerHealth.currentHealthHP;
+            SaveManager.instance.currentPlayerData.currentMP = playerHealth.currentHealthMP;
+            if (CoinManager.instance != null)
+            {
+                SaveManager.instance.currentPlayerData.coins = CoinManager.instance.GetCoin();
+            }
+            SaveManager.instance.currentPlayerData.level = SceneManager.GetActiveScene().buildIndex;
+            Debug.Log("Lưu dữ liệu Player vào bộ nhớ tạm thành công");
+        }
     }
 }

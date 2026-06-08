@@ -24,6 +24,7 @@ public class Devil_PlayerDectectedState : PlayerDetectedState
             {
                 enemyStateMachine.ChangeState(devil.meleeAttackState);
             }
+
             return;
         }
         else if (performLongRangeAction)
@@ -50,4 +51,4 @@ public class Devil_PlayerDectectedState : PlayerDetectedState
     {
         base.Exit();
     }
- }
+}

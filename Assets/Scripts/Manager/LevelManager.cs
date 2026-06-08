@@ -1,31 +1,38 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
-
 public class LevelManager : MonoBehaviour
 {
     public static LevelManager instance;
 
-    void Awake()
+    public string targetSpawnPointID { get; set; }
+
+    public CanvasGroup fadeCanvasGroup;
+
+    private void Awake()
     {
         if (instance == null)
         {
             instance = this;
             DontDestroyOnLoad(gameObject);
+            
+            // Tìm CanvasGroup (kể cả đang ẩn) trong scene khởi đầu
+            CanvasGroup[] groups = FindObjectsOfType<CanvasGroup>(true);
+            if (groups.Length > 0)
+            {
+                fadeCanvasGroup = groups[0];
+            }
+            
+            // Ẩn Canvas lúc bắt đầu game
+            if (fadeCanvasGroup != null)
+            {
+                fadeCanvasGroup.gameObject.SetActive(false);
+            }
         }
         else
         {
             Destroy(gameObject);
         }
-    }
-
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
     }
 
     public void GameStart()
@@ -36,20 +43,172 @@ public class LevelManager : MonoBehaviour
     public void LoadScene(string sceneName)
     {
         Time.timeScale = 1f;
-        SceneManager.LoadScene(sceneName);
+        StartCoroutine(LoadSceneRoutine(sceneName));
     }
 
     public void LoadSceneByIndex(int sceneIndex)
     {
         Time.timeScale = 1f;
-        SceneManager.LoadScene(sceneIndex);
+        StartCoroutine(LoadSceneRoutine(sceneIndex));
     }
 
     public void ReloadScene()
     {
         Time.timeScale = 1f;
-        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+        StartCoroutine(LoadSceneRoutine(SceneManager.GetActiveScene().name));
     }
-    
-    
+
+    private IEnumerator LoadSceneRoutine(string sceneName)
+    {
+        float duration = 0.4f;
+
+        // Nếu fadeCanvasGroup bị mất reference (do đổi cảnh), tự động tìm lại trong scene hiện tại
+        if (fadeCanvasGroup == null)
+        {
+            CanvasGroup[] groups = FindObjectsOfType<CanvasGroup>(true);
+            if (groups.Length > 0)
+            {
+                fadeCanvasGroup = groups[0];
+            }
+        }
+
+        // Kích hoạt canvas và bắt đầu Fade Out (Tối màn hình dần)
+        if (fadeCanvasGroup != null)
+        {
+            fadeCanvasGroup.gameObject.SetActive(true);
+            fadeCanvasGroup.blocksRaycasts = true;
+            fadeCanvasGroup.alpha = 0f;
+            
+            float elapsed = 0f;
+            while (elapsed < duration)
+            {
+                elapsed += Time.unscaledDeltaTime;
+                fadeCanvasGroup.alpha = Mathf.Clamp01(elapsed / duration);
+                yield return null;
+            }
+            fadeCanvasGroup.alpha = 1f;
+        }
+        yield return new WaitForSecondsRealtime(0.1f);
+
+        // Load ngầm Scene
+        AsyncOperation asyncLoad = SceneManager.LoadSceneAsync(sceneName);
+        asyncLoad.allowSceneActivation = false;
+        while (asyncLoad.progress < 0.9f)
+        {
+            yield return null;
+        }
+        asyncLoad.allowSceneActivation = true;
+        while (!asyncLoad.isDone)
+        {
+            yield return null;
+        }
+
+        yield return new WaitForSecondsRealtime(0.1f);
+
+        // Sau khi load xong scene mới, tìm lại CanvasGroup của scene mới nếu có
+        CanvasGroup[] newGroups = FindObjectsOfType<CanvasGroup>(true);
+        if (newGroups.Length > 0)
+        {
+            fadeCanvasGroup = newGroups[0];
+        }
+
+        // Sáng màn hình dần (Fade In)
+        if (fadeCanvasGroup != null)
+        {
+            fadeCanvasGroup.gameObject.SetActive(true);
+            fadeCanvasGroup.blocksRaycasts = true;
+            
+            float elapsed = 0f;
+            while (elapsed < duration)
+            {
+                elapsed += Time.unscaledDeltaTime;
+                fadeCanvasGroup.alpha = 1f - Mathf.Clamp01(elapsed / duration);
+                yield return null;
+            }
+            fadeCanvasGroup.alpha = 0f;
+            fadeCanvasGroup.blocksRaycasts = false;
+            
+            // Tắt active của canvas khi hoàn tất chuyển cảnh
+            fadeCanvasGroup.gameObject.SetActive(false);
+        }
+    }
+
+    private System.Collections.IEnumerator LoadSceneRoutine(int sceneIndex)
+    {
+        float duration = 0.4f;
+
+        // Nếu fadeCanvasGroup bị mất reference, tự tìm lại
+        if (fadeCanvasGroup == null)
+        {
+            CanvasGroup[] groups = FindObjectsOfType<CanvasGroup>(true);
+            if (groups.Length > 0)
+            {
+                fadeCanvasGroup = groups[0];
+            }
+        }
+
+        // Kích hoạt canvas và bắt đầu Fade Out
+        if (fadeCanvasGroup != null)
+        {
+            fadeCanvasGroup.gameObject.SetActive(true);
+            fadeCanvasGroup.blocksRaycasts = true;
+            fadeCanvasGroup.alpha = 0f;
+            
+            float elapsed = 0f;
+            while (elapsed < duration)
+            {
+                elapsed += Time.unscaledDeltaTime;
+                fadeCanvasGroup.alpha = Mathf.Clamp01(elapsed / duration);
+                yield return null;
+            }
+            fadeCanvasGroup.alpha = 1f;
+        }
+
+        yield return new WaitForSecondsRealtime(0.1f);
+
+        // Load ngầm Scene
+        AsyncOperation asyncLoad = SceneManager.LoadSceneAsync(sceneIndex);
+        asyncLoad.allowSceneActivation = false;
+
+        while (asyncLoad.progress < 0.9f)
+        {
+            yield return null;
+        }
+
+        asyncLoad.allowSceneActivation = true;
+
+        while (!asyncLoad.isDone)
+        {
+            yield return null;
+        }
+
+        yield return new WaitForSecondsRealtime(0.1f);
+
+        // Sau khi load xong scene mới, tìm lại CanvasGroup của scene mới nếu có
+        CanvasGroup[] newGroups = FindObjectsOfType<CanvasGroup>(true);
+        if (newGroups.Length > 0)
+        {
+            fadeCanvasGroup = newGroups[0];
+        }
+
+        // Sáng màn hình dần (Fade In)
+        if (fadeCanvasGroup != null)
+        {
+            fadeCanvasGroup.gameObject.SetActive(true);
+            fadeCanvasGroup.blocksRaycasts = true;
+            
+            float elapsed = 0f;
+            while (elapsed < duration)
+            {
+                elapsed += Time.unscaledDeltaTime;
+                fadeCanvasGroup.alpha = 1f - Mathf.Clamp01(elapsed / duration);
+                yield return null;
+            }
+            fadeCanvasGroup.alpha = 0f;
+            fadeCanvasGroup.blocksRaycasts = false;
+            
+            // Tắt active của canvas khi hoàn tất chuyển cảnh
+            fadeCanvasGroup.gameObject.SetActive(false);
+        }
+    }
 }

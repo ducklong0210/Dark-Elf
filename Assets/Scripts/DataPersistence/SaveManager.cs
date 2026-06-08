@@ -8,6 +8,7 @@ public class SaveManager : MonoBehaviour
     public PlayerData currentPlayerData;
 
     public string filePathData;
+
     void Awake()
     {
         if (instance == null)
@@ -75,7 +76,6 @@ public class SaveManager : MonoBehaviour
 
     public void LoadPlayerData()
     {
-       
         if (File.Exists(filePathData))
         {
             currentPlayerData = JsonUtility.FromJson<PlayerData>(File.ReadAllText(filePathData));

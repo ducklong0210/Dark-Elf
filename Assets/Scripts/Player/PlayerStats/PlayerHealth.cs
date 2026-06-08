@@ -21,6 +21,23 @@ public class PlayerHealth : MonoBehaviour
         }
     }
 
+    private void OnEnable()
+    {
+        UnityEngine.SceneManagement.SceneManager.sceneLoaded += OnSceneLoaded;
+    }
+
+    private void OnDisable()
+    {
+        UnityEngine.SceneManagement.SceneManager.sceneLoaded -= OnSceneLoaded;
+    }
+
+    private void OnSceneLoaded(UnityEngine.SceneManagement.Scene scene, UnityEngine.SceneManagement.LoadSceneMode mode)
+    {
+        // Khi tải scene mới, tự động tìm UI thanh máu trong scene đó
+        playerStats = FindObjectOfType<PlayerStats>();
+        UpdateUIHealth();
+    }
+
     // update  hp
     private void Start()
     {
@@ -29,8 +46,12 @@ public class PlayerHealth : MonoBehaviour
             playerStats = FindObjectOfType<PlayerStats>();
         }
 
-        currentHealthHP = SaveManager.instance.currentPlayerData.currentHP;
-        currentHealthMP = SaveManager.instance.currentPlayerData.currentMP;
+        // Chỉ nạp dữ liệu từ SaveManager ở lần chạy đầu tiên (nếu máu chưa được khởi tạo)
+        if (currentHealthHP == 0 && SaveManager.instance != null && SaveManager.instance.currentPlayerData != null)
+        {
+            currentHealthHP = SaveManager.instance.currentPlayerData.currentHP;
+            currentHealthMP = SaveManager.instance.currentPlayerData.currentMP;
+        }
 
         UpdateUIHealth();
     }

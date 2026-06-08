@@ -11,23 +11,88 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="5b41b6d3-b63f-4b13-9316-6ab335583a42" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Assets/Scenes/Map1.unity" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scenes/Map1.unity.meta" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Dark-Elf/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Dark-Elf/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Background/Background_01.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Background/Background_01.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Background/Background_02.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Background/Background_02.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_01.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_01.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_02.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_02.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_03.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_03.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_04.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_04.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_05.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_05.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_06.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_06.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_07.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground-Additional_07.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Dark-Elf.sln" beforeDir="false" afterPath="$PROJECT_DIR$/Dark-Elf.sln" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Enemy_Demon_Acher2.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Enemy_Demon_Acher2.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Enemy_Demon_Archer1.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Enemy_Demon_Archer1.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Enemy_Devil.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Enemy_Devil.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Enemy_Succubus.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Enemy_Succubus.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/MovingPlatforms.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/MovingPlatforms.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Player.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Player.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Environment/Decor_Rock_01.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Environment/Decor_Rock_01.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground_04.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map1/Platformer/Ground_04.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/information/1.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/information/1.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/information/2.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/information/2.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/information/3.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/information/3.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/information/avt.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/information/avt.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/information/bg_lauch_next.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/information/bg_lauch_next.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/information/bg_lauch_start.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/information/bg_lauch_start.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/information/bg_title.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/information/bg_title.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/information/intro_lanch.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/information/intro_lanch.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/information/logo.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/information/logo.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/information/logo_intro.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/information/logo_intro.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/information/movingpl.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/information/movingpl.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/information/movingplatform.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/information/movingplatform.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/information/v0031.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/information/v0031.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/information/v0032.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/information/v0032.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/information/v0033.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/information/v0033.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/information/v0035.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/information/v0035.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/information/v0037.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/information/v0037.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/information/v3E76B.jpg.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/information/v3E76B.jpg.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/inventory/1.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/inventory/1.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/inventory/10.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/inventory/10.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/inventory/11.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/inventory/11.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/inventory/12.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/inventory/12.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/inventory/13.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/inventory/13.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/inventory/14.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/inventory/14.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/inventory/15.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/inventory/15.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/inventory/16.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/inventory/16.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/inventory/17.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/inventory/17.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/inventory/18.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/inventory/18.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/inventory/19.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/inventory/19.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/inventory/2.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/inventory/2.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/inventory/20.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/inventory/20.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/inventory/21.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/inventory/21.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/inventory/3.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/inventory/3.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/inventory/4.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/inventory/4.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/inventory/5.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/inventory/5.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/inventory/6.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/inventory/6.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/inventory/7.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/inventory/7.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/inventory/8.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/inventory/8.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/inventory/9.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/inventory/9.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/pause/2.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/pause/2.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/pause/3.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/pause/3.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/shop/1.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/shop/1.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/shop/10.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/shop/10.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/shop/11.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/shop/11.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/shop/12.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/shop/12.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/shop/2.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/shop/2.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/shop/3.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/shop/3.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/shop/4.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/shop/4.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/shop/5.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/shop/5.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/shop/6.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/shop/6.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/shop/7.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/shop/7.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/shop/8.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/shop/8.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/UI/shop/9.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/UI/shop/9.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Map1.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Map1.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Map2.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Map2.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/MapMain.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/MapMain.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Menu.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Menu.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Boss/Boss_ChargeState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Enemies/EnemySpecific/Boss/Boss_ChargeState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Environment/NextScene.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Environment/NextScene.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Manager/GameManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Manager/GameManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Manager/LevelManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Manager/LevelManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerData/PlayerSpawns.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerData/PlayerSpawns.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerFiniteStateMachine/Player.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerFiniteStateMachine/Player.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerStats/PlayerHealth.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerStats/PlayerHealth.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Fonts &amp; Materials/LiberationSans SDF - Fallback.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Fonts &amp; Materials/LiberationSans SDF - Fallback.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Tilemap/Map1/TileMap1.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Tilemap/Map1/TileMap1.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/EditorBuildSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/EditorBuildSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/CurrentMaximizeLayout.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/CurrentMaximizeLayout.dwlt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/UserSettings/Search.settings" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Search.settings" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,7 +103,7 @@
     <option name="firstShow" value="false" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="8" />
+    <option name="cachedIndexableFilesCount" value="6" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="Git.Settings">
@@ -78,6 +143,8 @@
     <setting file="file://$PROJECT_DIR$/Assets/InputSystem_Actions.inputactions" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Joystick Pack/Scripts/Editor/DynamicJoystickEditor.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scenes/MapMain.unity" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Audio/AudioManager.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Audio/ButtonClick.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Audio/SliderMusic.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Coin/CoinCollision.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Coin/CoinManager.cs" root0="FORCE_HIGHLIGHTING" />
@@ -106,18 +173,22 @@
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/AttackState.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/AutoRevive.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/ChargeState.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/Data/D_Enemy.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/Data/D_MeleeAttackState.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/Data/D_RangedAttackState.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/HurtState.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/IdleState.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/MeleeAttackState.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/MoveState.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/PlayerDetectedState.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Enemies/SubStates/RangedAttackState.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Manager/GameManager.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Manager/IntroManager.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Manager/LevelManager.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Player/PlayerData/PlayerSpawns.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Player/PlayerFiniteStateMachine/Player.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Player/PlayerFiniteStateMachine/PlayerState.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Player/PlayerFiniteStateMachine/PlayerStateMachine.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Player/PlayerStats/PlayerHealth.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Player/PlayerStats/PlayerStats.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Player/SubStates/PlayerAttackState.cs" root0="FORCE_HIGHLIGHTING" />
@@ -141,6 +212,65 @@
     <urls />
   </component>
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000027480678808" />
+      <entry key="S5" value="1.0080234876906866" />
+      <entry key="S10" value="1.1587695316371458" />
+      <entry key="S30" value="2.6149309064416904" />
+      <entry key="S60" value="4.126360136705351" />
+      <entry key="M2" value="5.77965017969904" />
+      <entry key="M5" value="8.195502897257338" />
+      <entry key="M10" value="9.944082472361773" />
+      <entry key="M15" value="12.029804342830865" />
+      <entry key="M30" value="25.07705649971872" />
+      <entry key="H1" value="56.51683831068344" />
+      <entry key="H2" value="101.40236401555732" />
+      <entry key="H4" value="153.03721109401297" />
+      <entry key="D1" value="247.2803098099771" />
+      <entry key="W1" value="273.25525020476687" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="3.649446165682202E-227" />
+      <entry key="MS500" value="5.157573102735027E-46" />
+      <entry key="S2" value="4.765531538579765E-12" />
+      <entry key="S5" value="2.9596785107087604E-5" />
+      <entry key="S10" value="0.005440292759201959" />
+      <entry key="S30" value="0.17613969720934114" />
+      <entry key="S60" value="0.4356043697739972" />
+      <entry key="M2" value="0.7749826616005834" />
+      <entry key="M5" value="1.2792786321045326" />
+      <entry key="M10" value="1.6372933156667182" />
+      <entry key="M15" value="2.092720718468133" />
+      <entry key="M30" value="4.846205879268002" />
+      <entry key="H1" value="11.883678886909655" />
+      <entry key="H2" value="23.502180425529126" />
+      <entry key="H4" value="38.74571732013111" />
+      <entry key="D1" value="68.88546249331414" />
+      <entry key="W1" value="77.43212072098403" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="3.5346529460539657E-6" />
+      <entry key="MS500" value="0.08122119140346498" />
+      <entry key="S2" value="0.5338503725868357" />
+      <entry key="S5" value="0.785855962049087" />
+      <entry key="S10" value="1.0430564235948188" />
+      <entry key="S30" value="2.7335630647258693" />
+      <entry key="S60" value="4.522953382940254" />
+      <entry key="M2" value="6.527488564160145" />
+      <entry key="M5" value="9.458196570738838" />
+      <entry key="M10" value="11.569705919934133" />
+      <entry key="M15" value="14.107437609885887" />
+      <entry key="M30" value="29.88745235835712" />
+      <entry key="H1" value="68.35121512554637" />
+      <entry key="H2" value="124.8609422992166" />
+      <entry key="H4" value="191.75233840912242" />
+      <entry key="D1" value="316.1585000429854" />
+      <entry key="W1" value="350.6862548006993" />
+    </decayedShown>
+  </component>
   <component name="ProblemsViewState">
     <option name="selectedTabId" value="CurrentFile" />
   </component>
@@ -290,6 +420,13 @@
       <workItem from="1779952040868" duration="1592000" />
       <workItem from="1780285712051" duration="4509000" />
       <workItem from="1780454723764" duration="4260000" />
+      <workItem from="1780629680374" duration="9341000" />
+      <workItem from="1780656988880" duration="4138000" />
+      <workItem from="1780672384616" duration="85000" />
+      <workItem from="1780719905206" duration="6063000" />
+      <workItem from="1780746952141" duration="3025000" />
+      <workItem from="1780758628163" duration="2010000" />
+      <workItem from="1780763272645" duration="3820000" />
     </task>
     <task id="LOCAL-00001" summary="Commit thử">
       <option name="closed" value="true" />
@@ -542,8 +679,6 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
-    <MESSAGE value="Edit file PlayerController" />
-    <MESSAGE value="Demo lên git" />
     <MESSAGE value="sửa size ảnh quái" />
     <MESSAGE value="tạo file enemy và thêm các chức năng cho quái lần 1" />
     <MESSAGE value="sửa lỗi attack player" />
@@ -567,7 +702,9 @@
     <MESSAGE value="thêm quái tấn công cận chiến và thêm đi xuyên qua quái, thêm jumpad và di chuyển giữa 2 vị trí đưa player di chuyển" />
     <MESSAGE value="thêm quái bắn tầm xa và sửa lại thời gian của animation playerdetected" />
     <MESSAGE value="vẽ lại map 2 và thêm font chữ" />
-    <option name="LAST_COMMIT_MESSAGE" value="vẽ lại map 2 và thêm font chữ" />
+    <MESSAGE value="Merge pull request #54 from ducklong0210/Nguyễn-Văn-Hưởng&#10;&#10;Nguyễn văn hưởng" />
+    <MESSAGE value="thêm hướng dẫn khi bắt đầu chơi game, upload map2v2 thêm thanh máu trên đầu cho quái" />
+    <option name="LAST_COMMIT_MESSAGE" value="thêm hướng dẫn khi bắt đầu chơi game, upload map2v2 thêm thanh máu trên đầu cho quái" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

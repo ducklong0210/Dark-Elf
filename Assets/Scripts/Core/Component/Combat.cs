@@ -5,30 +5,18 @@ public class Combat : CoreComponent, IDamageable, IKnockbackable
 {
     private bool isKnokbackActive;
     private float knokbackStartTime;
-    public event Action OnDie;
-
-    public void LogicUpdate()
-    {
-        CheckKnokback();
-    }
 
     public void Damage(int damage)
     {
         Debug.Log(core.transform.parent.name + " Damaged: " + damage);
 
         // Nếu Entity này là Player
-        Player player = core.transform.parent.GetComponent<Player>();
-        if (player != null)
-        {
-            player.OnTakeDamage(damage);
-        }
+        var player = core.transform.parent.GetComponent<Player>();
+        if (player != null) player.OnTakeDamage(damage);
 
         // Nếu Entity này là Enemy
-        Enemy parentEnemy = core.transform.parent.GetComponent<Enemy>();
-        if (parentEnemy != null)
-        {
-            parentEnemy.OnTakeDamage(damage); // Gọi thẳng hàm xử lý do bạn tạo
-        }
+        var parentEnemy = core.transform.parent.GetComponent<Enemy>();
+        if (parentEnemy != null) parentEnemy.OnTakeDamage(damage); // Gọi thẳng hàm xử lý do bạn tạo
     }
 
     public void Die()
@@ -42,6 +30,13 @@ public class Combat : CoreComponent, IDamageable, IKnockbackable
         core.Movement.CanSetVelocity = false;
         isKnokbackActive = true;
         knokbackStartTime = Time.time;
+    }
+
+    public event Action OnDie;
+
+    public void LogicUpdate()
+    {
+        CheckKnokback();
     }
 
     private void CheckKnokback()

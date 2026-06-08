@@ -2,15 +2,15 @@ using System;
 using UnityEngine;
 
 public class JumpPad : MonoBehaviour
-{ 
+{
     [SerializeField] private float doNay = 10f;
     private Animator anim;
-    
+
     void Start()
     {
         anim = GetComponent<Animator>();
     }
-    
+
     private void OnTriggerEnter2D(Collider2D collision2D)
     {
         if (collision2D.CompareTag("Player"))
