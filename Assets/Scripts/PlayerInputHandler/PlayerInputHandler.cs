@@ -4,30 +4,57 @@ using UnityEngine.InputSystem;
 public class PlayerInputHandler : MonoBehaviour
 {
     // tạm thời không dùng joystick
-    // [Header("UI Components")] public Joystick Joystick;
+    [Header("UI Components")] public Joystick Joystick;
     private PlayerInput playerInput;
+    private Player player;
+    private bool wasJoystickActive = false;
+    private bool wasKeyboardActive = false;
+    private bool isUIBtnMoving = false;
 
     private void Awake()
     {
-        // Lấy component Player và PlayerInput nằm trên cùng 1 GameObject
-        // player = FindObjectOfType<Player>();
         playerInput = GetComponent<PlayerInput>();
+        AssignPlayer();
+    }
+
+    private void AssignPlayer()
+    {
+        if (Player.instance != null)
+        {
+            player = Player.instance;
+        }
+        else
+        {
+            player = FindObjectOfType<Player>();
+        }
     }
 
     private void Update()
     {
-        // JoyStickInput();
+        if (player == null)
+        {
+            AssignPlayer();
+            if (player == null) return;
+        }
+
+        if (playerInput == null)
+        {
+            playerInput = GetComponent<PlayerInput>();
+            if (playerInput == null && player != null)
+            {
+                playerInput = player.GetComponent<PlayerInput>();
+            }
+        }
+
+        JoyStickInput();
         if (IsInputBlocked())
         {
-            if (Player.instance != null)
-            {
-                Player.instance.moveInput = Vector2.zero;
-                Player.instance.runPressed = false;
-                Player.instance.jumpPressed = false;
-                Player.instance.jumpReleased = true;
-                Player.instance.attackPressed = false;
-                Player.instance.kickPressed = false;
-            }
+            player.moveInput = Vector2.zero;
+            player.runPressed = false;
+            player.jumpPressed = false;
+            player.jumpReleased = true;
+            player.attackPressed = false;
+            player.kickPressed = false;
         }
     }
 
@@ -39,123 +66,180 @@ public class PlayerInputHandler : MonoBehaviour
     }
 
     // Joy Stick di chuyển ngang ở trên màn hình
-    // private void JoyStickInput()
-    // {
-    //     if (Joystick != null)
-    //     {
-    //         Vector2 joyInput = new Vector2(Joystick.Horizontal, Joystick.Vertical);
-    //         // Nếu ngón tay đang kéo Joystick
-    //         if (joyInput.magnitude > 0.1f)
-    //         {
-    //             player.moveInput = joyInput;
-    //         }
-    //         else
-    //         {
-    //             // Ưu tiên dùng joy 
-    //             Vector2 keyboardInput = playerInput.actions["Move"].ReadValue<Vector2>();
-    //             player.moveInput = keyboardInput;
-    //         }
-    //     }
-    // }
+    private void JoyStickInput()
+    {
+        if (player == null) return;
+        if (isUIBtnMoving) return; // Ưu tiên nút bấm UI di chuyển, không ghi đè
+
+        // 1. Kiểm tra Joystick
+        if (Joystick != null)
+        {
+            Vector2 joyInput = new Vector2(Joystick.Horizontal, Joystick.Vertical);
+            if (joyInput.magnitude > 0.1f)
+            {
+                player.moveInput = joyInput;
+                wasJoystickActive = true;
+                wasKeyboardActive = false;
+                return;
+            }
+            else if (wasJoystickActive)
+            {
+                player.moveInput = Vector2.zero;
+                wasJoystickActive = false;
+                return;
+            }
+        }
+
+        // 2. Kiểm tra bàn phím nếu không dùng Joystick hoặc Joystick đang ở tâm
+        if (playerInput != null && playerInput.actions != null)
+        {
+            var moveAction = playerInput.actions.FindAction("Move");
+            if (moveAction != null)
+            {
+                Vector2 keyboardInput = moveAction.ReadValue<Vector2>();
+                if (keyboardInput.magnitude > 0.1f)
+                {
+                    player.moveInput = keyboardInput;
+                    wasKeyboardActive = true;
+                }
+                else if (wasKeyboardActive)
+                {
+                    player.moveInput = Vector2.zero;
+                    wasKeyboardActive = false;
+                }
+            }
+        }
+    }
+
     public void MoveRight()
     {
+        if (player == null) AssignPlayer();
+        if (player == null) return;
         if (IsInputBlocked()) return;
-        Player.instance.moveInput = new Vector2(1f, 0f);
+        isUIBtnMoving = true;
+        player.moveInput = new Vector2(1f, 0f);
     }
 
     public void MoveLeft()
     {
+        if (player == null) AssignPlayer();
+        if (player == null) return;
         if (IsInputBlocked()) return;
-        Player.instance.moveInput = new Vector2(-1f, 0f);
+        isUIBtnMoving = true;
+        player.moveInput = new Vector2(-1f, 0f);
     }
 
     public void StopMove()
     {
-        Player.instance.moveInput = Vector2.zero;
+        if (player == null) AssignPlayer();
+        if (player == null) return;
+        isUIBtnMoving = false;
+        player.moveInput = Vector2.zero;
     }
 
     // Hàm này setup cái player input ở inspector
     public void OnMove(InputValue inputValue)
     {
+        if (player == null) AssignPlayer();
+        if (player == null) return;
+
         if (IsInputBlocked())
         {
-            Player.instance.moveInput = Vector2.zero;
+            player.moveInput = Vector2.zero;
             return;
         }
-        Player.instance.moveInput = inputValue.Get<Vector2>();
+        player.moveInput = inputValue.Get<Vector2>();
     }
 
     public void OnJump(InputValue inputValue)
     {
+        if (player == null) AssignPlayer();
+        if (player == null) return;
+
         if (IsInputBlocked())
         {
-            Player.instance.jumpPressed = false;
-            Player.instance.jumpReleased = true;
+            player.jumpPressed = false;
+            player.jumpReleased = true;
             return;
         }
         if (inputValue.isPressed)
         {
-            Player.instance.jumpPressed = true;
-            Player.instance.jumpReleased = false;
+            player.jumpPressed = true;
+            player.jumpReleased = false;
         }
         else
         {
-            Player.instance.jumpPressed = false;
-            Player.instance.jumpReleased = true;
+            player.jumpPressed = false;
+            player.jumpReleased = true;
         }
     }
 
     public void OnAttack(InputValue inputValue)
     {
+        if (player == null) AssignPlayer();
+        if (player == null) return;
+
         if (IsInputBlocked())
         {
-            Player.instance.attackPressed = false;
+            player.attackPressed = false;
             return;
         }
         if (inputValue.isPressed)
         {
-            Player.instance.attackPressed = true;
+            player.attackPressed = true;
         }
         else
         {
-            Player.instance.attackPressed = false;
+            player.attackPressed = false;
         }
     }
 
     public void OnKick(InputValue inputValue)
     {
+        if (player == null) AssignPlayer();
+        if (player == null) return;
+
         if (IsInputBlocked())
         {
-            Player.instance.kickPressed = false;
+            player.kickPressed = false;
             return;
         }
         if (inputValue.isPressed)
         {
-            Player.instance.kickPressed = true;
+            player.kickPressed = true;
         }
         else
         {
-            Player.instance.kickPressed = false;
+            player.kickPressed = false;
         }
     }
 
     // Khi Click vào nút bấm trên màn hình
     public void ClickBtnAttack()
     {
+        if (player == null) AssignPlayer();
+        if (player == null) return;
+
         if (IsInputBlocked()) return;
-        Player.instance.attackPressed = true;
+        player.attackPressed = true;
     }
 
     public void ClickBtnJump()
     {
+        if (player == null) AssignPlayer();
+        if (player == null) return;
+
         if (IsInputBlocked()) return;
-        Player.instance.jumpPressed = true;
-        Player.instance.jumpReleased = false;
+        player.jumpPressed = true;
+        player.jumpReleased = false;
     }
 
     public void ClickBtnKick()
     {
+        if (player == null) AssignPlayer();
+        if (player == null) return;
+
         if (IsInputBlocked()) return;
-        Player.instance.kickPressed = true;
+        player.kickPressed = true;
     }
 }

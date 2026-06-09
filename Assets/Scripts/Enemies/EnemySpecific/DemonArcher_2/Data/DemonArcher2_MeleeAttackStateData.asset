@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: DemonArcher2_MeleeAttackStateData
   m_EditorClassIdentifier: Assembly-CSharp::D_MeleeAttackState
   attackRadius: 0.8
-  attackDame: 10
-  knocknackAngle: {x: 1, y: 1}
+  attackDame: 12
+  knocknackAngle: {x: 1, y: 0.5}
   knockbackStrength: 10
   whatIsPlayer:
     serializedVersion: 2

@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: Devil_LookForPlayerData
   m_EditorClassIdentifier: Assembly-CSharp::D_LookForPlayerState
   amountOfTurns: 2
-  timeBetweenTurns: 0.75
+  timeBetweenTurns: 0.6

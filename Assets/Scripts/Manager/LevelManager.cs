@@ -83,6 +83,7 @@ public class LevelManager : MonoBehaviour
             while (elapsed < duration)
             {
                 elapsed += Time.unscaledDeltaTime;
+                if (fadeCanvasGroup == null) break;
                 fadeCanvasGroup.alpha = Mathf.Clamp01(elapsed / duration);
                 yield return null;
             }
@@ -122,6 +123,7 @@ public class LevelManager : MonoBehaviour
             while (elapsed < duration)
             {
                 elapsed += Time.unscaledDeltaTime;
+                if (fadeCanvasGroup == null) break;
                 fadeCanvasGroup.alpha = 1f - Mathf.Clamp01(elapsed / duration);
                 yield return null;
             }
@@ -158,6 +160,7 @@ public class LevelManager : MonoBehaviour
             while (elapsed < duration)
             {
                 elapsed += Time.unscaledDeltaTime;
+                if (fadeCanvasGroup == null) break;
                 fadeCanvasGroup.alpha = Mathf.Clamp01(elapsed / duration);
                 yield return null;
             }
@@ -201,6 +204,7 @@ public class LevelManager : MonoBehaviour
             while (elapsed < duration)
             {
                 elapsed += Time.unscaledDeltaTime;
+                if (fadeCanvasGroup == null) break;
                 fadeCanvasGroup.alpha = 1f - Mathf.Clamp01(elapsed / duration);
                 yield return null;
             }

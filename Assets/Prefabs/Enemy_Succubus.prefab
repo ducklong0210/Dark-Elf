@@ -68,7 +68,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 943.18, y: 533.42}
+  m_AnchoredPosition: {x: 0, y: 2.13}
   m_SizeDelta: {x: 1920.0001, y: 1080}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!223 &7606163627037261293
@@ -514,7 +514,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -943.11, y: -531.16}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 1364, y: 257}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1822058969588011910
@@ -821,14 +821,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Succubus
   enemyData: {fileID: 11400000, guid: 7e359d0ec176eca45aadc7bb607a8781, type: 2}
   startPos: {x: 0, y: 0, z: 0}
-  maxHealth: 30
-  currentHealth: 33
+  maxHealth: 50
+  currentHealth: 0
   wallCheck: {fileID: 6670283884628795620}
   ledgeCheck: {fileID: 5730546740269382706}
   playerCheck: {fileID: 7132309955409888924}
   groundCheck: {fileID: 1010263558994179652}
   damepopup: {fileID: 5310724377882061727, guid: a5ce53f0704ca24449e1fda42eb1466e, type: 3}
   popupHeight: 3
+  bloodEffect: {fileID: 6823200998282874702, guid: a31c3001a97d6eb4a9f359a1b1072a2f, type: 3}
   idleStateData: {fileID: 11400000, guid: 90f5f036eb816bb43a257117a8f4a184, type: 2}
   moveStateData: {fileID: 11400000, guid: 9ff800d952d25c5449f16d4b7f4448b7, type: 2}
   hurtStateData: {fileID: 11400000, guid: a61459ee29bdf0f4d9c29d1863aae7d2, type: 2}

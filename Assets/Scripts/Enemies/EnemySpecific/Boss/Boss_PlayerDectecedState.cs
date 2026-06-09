@@ -1,16 +1,54 @@
 using UnityEngine;
 
-public class Boss_PlayerDectecedState : MonoBehaviour
+public class Boss_PlayerDectecedState : PlayerDetectedState
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    private Boss boss;
+
+    public Boss_PlayerDectecedState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName,
+        D_PlayerDetectedState stateData, Boss boss) : base(enemy, enemyStateMachine, animBoolName,
+        stateData)
     {
-        
+        this.boss = boss;
     }
 
-    // Update is called once per frame
-    void Update()
+    public override void Enter()
     {
-        
+        base.Enter();
+    }
+
+    public override void Update()
+    {
+        base.Update();
+
+        if (performCloseRangeAction)
+        {
+            if (Time.time >= boss.meleeAttackState.lastTimeAttack +
+                boss.meleeAttackState.attackCoolDown)
+            {
+                enemyStateMachine.ChangeState(boss.meleeAttackState);
+            }
+        }
+        else if (performLongRangeAction)
+        {
+            if (Time.time >= boss.meleeAttackState.lastTimeAttack +
+                boss.meleeAttackState.attackCoolDown)
+            {
+                enemyStateMachine.ChangeState(boss.rangedAttackState);
+            }
+        }
+        else if (!isPlayerInMaxAgroRange)
+        {
+            enemyStateMachine.ChangeState(boss.lookForPlayerState);
+        }
+    }
+
+    public override void Exit()
+    {
+        base.Exit();
+    }
+
+    public override void FixedUpdate()
+    {
+        base.FixedUpdate();
     }
 }

@@ -13,16 +13,16 @@ MonoBehaviour:
   m_Name: BaseData
   m_EditorClassIdentifier: Assembly-CSharp::D_Enemy
   damageHopSpeed: 3
-  wallCheckDistance: 0.2
-  ledgeCheckDistance: 0.4
-  groundCheckRadius: 0.3
-  minAgroDistance: 3
-  maxAgroDistance: 4
-  reviveTime: 120
-  closeRangeActionDistance: 1
+  wallCheckDistance: 0.3
+  ledgeCheckDistance: 0.5
+  groundCheckRadius: 0.4
+  minAgroDistance: 11
+  maxAgroDistance: 13
+  reviveTime: 999
+  closeRangeActionDistance: 2
   whatIsGround:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 64
   whatIsPlayer:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 256

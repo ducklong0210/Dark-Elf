@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: DemonArcher1_RangedAttackState
   m_EditorClassIdentifier: Assembly-CSharp::D_RangedAttackState
   projectile: {fileID: 5731023390325734564, guid: 148b99aed4f8d8e4e998bf8b2f231e11, type: 3}
-  projectileDamage: 11
-  projectileSpeed: 12
+  projectileDamage: 8
+  projectileSpeed: 10
   projectileTravelDistance: 8

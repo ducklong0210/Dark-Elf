@@ -1,16 +1,30 @@
-using UnityEngine;
-
-public class Boss_IdleState : MonoBehaviour
+public class Boss_IdleState : IdleState
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    private Boss boss;
+
+    public Boss_IdleState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName,
+        D_IdleState stateData, Boss boss) : base(enemy, enemyStateMachine, animBoolName, stateData)
     {
-        
+        this.boss = boss;
     }
 
-    // Update is called once per frame
-    void Update()
+    public override void Enter()
     {
-        
+        base.Enter();
+    }
+
+    public override void Update()
+    {
+        base.Update();
+    }
+
+    public override void Exit()
+    {
+        base.Exit();
+    }
+
+    public override void FixedUpdate()
+    {
+        base.FixedUpdate();
     }
 }

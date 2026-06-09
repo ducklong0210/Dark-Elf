@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Weapon
   m_EditorClassIdentifier: Assembly-CSharp::SO_AggressiveWeaponData
   attackDetails:
-    damageAmount: 10
-    knockbackStrength: 10
+    damageAmount: 15
+    knockbackStrength: 8
     knockbackAngle: {x: 1, y: 2}

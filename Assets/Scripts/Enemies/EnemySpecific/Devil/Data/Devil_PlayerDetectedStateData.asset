@@ -12,4 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 26e4539405b34714d8941e8189309fd2, type: 3}
   m_Name: Devil_PlayerDetectedStateData
   m_EditorClassIdentifier: Assembly-CSharp::D_PlayerDetectedState
-  longRangeActionTime: 0.3
+  longRangeActionTime: 1.2

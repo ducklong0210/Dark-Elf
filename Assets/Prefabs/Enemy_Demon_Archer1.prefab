@@ -255,7 +255,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DemonArcher1
   enemyData: {fileID: 11400000, guid: 102155edbe72d674b87bc79201e9a95d, type: 2}
   startPos: {x: 0, y: 0, z: 0}
-  maxHealth: 30
+  maxHealth: 35
   currentHealth: 10
   wallCheck: {fileID: 4244927234359212652}
   ledgeCheck: {fileID: 4163548844636808979}
@@ -263,6 +263,7 @@ MonoBehaviour:
   groundCheck: {fileID: 5556784149447124785}
   damepopup: {fileID: 5310724377882061727, guid: a5ce53f0704ca24449e1fda42eb1466e, type: 3}
   popupHeight: 3
+  bloodEffect: {fileID: 6823200998282874702, guid: a31c3001a97d6eb4a9f359a1b1072a2f, type: 3}
   idleStateData: {fileID: 11400000, guid: e2a681d9fa5687c4a809ba11e18e77cf, type: 2}
   moveStateData: {fileID: 11400000, guid: e204772ed6a896147baee8d3f8153eae, type: 2}
   rangedAttackStateData: {fileID: 11400000, guid: 9c676860ced54b84c8c42af6a5d1bb4f, type: 2}

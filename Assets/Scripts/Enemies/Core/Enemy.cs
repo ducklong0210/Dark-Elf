@@ -18,6 +18,7 @@ public class Enemy : MonoBehaviour
     [SerializeField] private Transform groundCheck; // kiểm tra mặt đất
     [SerializeField] private GameObject damepopup;
     [SerializeField] private float popupHeight = 1.5f;
+    [SerializeField] private GameObject bloodEffect;
     [Header("State Machine")] public EnemyStateMachine enemyStateMachine { get; private set; }
     public AnimationToStateMachine animationToStateMachine { get; private set; }
     [Header("Core")] public Core core { get; private set; }
@@ -86,6 +87,8 @@ public class Enemy : MonoBehaviour
         if (currentHealth <= 0) return;
 
         currentHealth -= damageAmount;
+        GameObject blood = Instantiate(bloodEffect, transform.position, Quaternion.identity);
+        blood.SetActive(true);
         EnemyHealth.instance.UpdateHealthBar(currentHealth, maxHealth);
         // tạo popup trên đầu enemy
         var spawnPosition = transform.position + new Vector3(0, popupHeight, 0);

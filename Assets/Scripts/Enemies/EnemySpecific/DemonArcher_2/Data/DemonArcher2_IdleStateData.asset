@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: DemonArcher2_IdleStateData
   m_EditorClassIdentifier: Assembly-CSharp::D_IdleState
   minIdleTime: 1
-  maxIdleTime: 2
+  maxIdleTime: 2.5

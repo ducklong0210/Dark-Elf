@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3f40ecf86ce057b42b24f8268a464c16, type: 3}
   m_Name: DemonArcher1_Charge
   m_EditorClassIdentifier: Assembly-CSharp::D_ChargeState
-  chargeSpeed: 6
+  chargeSpeed: 7
   chargeTime: 2

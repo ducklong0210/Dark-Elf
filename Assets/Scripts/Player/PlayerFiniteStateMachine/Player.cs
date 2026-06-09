@@ -32,6 +32,7 @@ public class Player : MonoBehaviour
     [Header("State Machine")]
     // Các trạng thái của nhân vật trong FSM
     public PlayerStateMachine stateMachine;
+    public GameObject CFXR;
 
     public PlayerIdleState idleState { get; private set; }
     public PlayerJumpState jumpState { get; private set; }
@@ -108,11 +109,16 @@ public class Player : MonoBehaviour
     {
         if (playerHealth.currentHealthHP <= 0) return;
         playerHealth.TakeDamage(damage);
+        GameObject blood =Instantiate(CFXR, transform.position, Quaternion.identity, this.transform);
+        blood.SetActive(true); 
         if (playerHealth.currentHealthHP > 0 && hurtState != null)
+        {
             stateMachine.ChangeState(hurtState);
+            // CFXR.SetActive(false);
+        }
         else
             stateMachine.ChangeState(deathState);
-        // Destroy(gameObject,1f);
+            // Destroy(gameObject,1f);
     }
 
     private void HandleAnimation()

@@ -23,6 +23,8 @@ public class GameManager : MonoBehaviour
     //Coin
     public TextMeshProUGUI coin;
 
+    // Over
+    public GameObject over;
     public void Start()
     {
         if (instance == null)
@@ -97,6 +99,16 @@ public class GameManager : MonoBehaviour
         AudioManager.instance.PauseGame();
         isPaused = true;
         Time.timeScale = 0;
+    }
+
+    public void ShowOver()
+    {
+        over.SetActive(true);
+        Time.timeScale = 0;
+        AudioManager.instance.PauseGame();
+        isPaused = true;
+        btnControl.SetActive(false);
+        
     }
     public void ReturnToMainMenu()
     {

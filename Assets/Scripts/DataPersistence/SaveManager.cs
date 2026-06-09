@@ -52,7 +52,7 @@ public class SaveManager : MonoBehaviour
     public void CreateNewPlayer()
     {
         currentPlayerData = new PlayerData();
-        currentPlayerData.hpMax = 110;
+        currentPlayerData.hpMax = 120;
         currentPlayerData.mpMax = 120;
         currentPlayerData.currentHP = currentPlayerData.hpMax;
         currentPlayerData.currentMP = currentPlayerData.mpMax;

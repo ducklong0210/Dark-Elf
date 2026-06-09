@@ -12,4 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4dc133c722ae696409e6db102db1f59c, type: 3}
   m_Name: DemonArcher2_HurtStateData
   m_EditorClassIdentifier: Assembly-CSharp::D_HurtState
-  hurtTime: 0.4
+  hurtTime: 0.3

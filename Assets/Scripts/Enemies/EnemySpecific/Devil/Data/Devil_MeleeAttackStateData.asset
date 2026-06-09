@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Devil_MeleeAttackStateData
   m_EditorClassIdentifier: Assembly-CSharp::D_MeleeAttackState
   attackRadius: 1.3
-  attackDame: 10
-  knocknackAngle: {x: 1, y: 1}
+  attackDame: 25
+  knocknackAngle: {x: 1, y: 0.7}
   knockbackStrength: 10
   whatIsPlayer:
     serializedVersion: 2
