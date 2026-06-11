@@ -15,7 +15,10 @@ public class PlayerJumpState : PlayerState
         core.Movement.SetVelocityY(player.jumpForce);
         JumpPressed = false;
         JumpReleased = false;
-        player.audioManager.PlaySFX(player.audioManager.playerJumpClip);
+        if (player.audioManager != null)
+        {
+            player.audioManager.PlaySFX(player.audioManager.playerJumpClip);
+        }
     }
 
     public override void Update()

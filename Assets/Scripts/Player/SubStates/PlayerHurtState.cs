@@ -12,7 +12,10 @@ public class PlayerHurtState : PlayerState
         isAbilityDone = false;
         anim.SetTrigger("isHurt");
         core.Movement.SetVelocityX(0f);
-        player.audioManager.PlaySFX(player.audioManager.playerHurtClip);
+        if (player.audioManager != null)
+        {
+            player.audioManager.PlaySFX(player.audioManager.playerHurtClip);
+        }
     }
 
     public override void Update()

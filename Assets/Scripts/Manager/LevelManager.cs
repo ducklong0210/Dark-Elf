@@ -9,6 +9,8 @@ public class LevelManager : MonoBehaviour
 
     public CanvasGroup fadeCanvasGroup;
 
+    private bool isTransitioning = false; // Cờ kiểm tra trạng thái chuyển cảnh
+
     private void Awake()
     {
         if (instance == null)
@@ -42,27 +44,31 @@ public class LevelManager : MonoBehaviour
 
     public void LoadScene(string sceneName)
     {
+        if (isTransitioning) return; // Không cho phép chạy chồng chéo
         Time.timeScale = 1f;
         StartCoroutine(LoadSceneRoutine(sceneName));
     }
 
     public void LoadSceneByIndex(int sceneIndex)
     {
+        if (isTransitioning) return; // Không cho phép chạy chồng chéo
         Time.timeScale = 1f;
         StartCoroutine(LoadSceneRoutine(sceneIndex));
     }
 
     public void ReloadScene()
     {
+        if (isTransitioning) return; // Không cho phép chạy chồng chéo
         Time.timeScale = 1f;
         StartCoroutine(LoadSceneRoutine(SceneManager.GetActiveScene().name));
     }
 
     private IEnumerator LoadSceneRoutine(string sceneName)
     {
+        isTransitioning = true;
         float duration = 0.4f;
 
-        // Nếu fadeCanvasGroup bị mất reference (do đổi cảnh), tự động tìm lại trong scene hiện tại
+        // Nếu fadeCanvasGroup bị mất reference (do đổi cảnh), tự tìm lại trong scene hiện tại
         if (fadeCanvasGroup == null)
         {
             CanvasGroup[] groups = FindObjectsOfType<CanvasGroup>(true);
@@ -72,7 +78,7 @@ public class LevelManager : MonoBehaviour
             }
         }
 
-        // Kích hoạt canvas và bắt đầu Fade Out (Tối màn hình dần)
+        // Tối màn hình dần
         if (fadeCanvasGroup != null)
         {
             fadeCanvasGroup.gameObject.SetActive(true);
@@ -87,7 +93,10 @@ public class LevelManager : MonoBehaviour
                 fadeCanvasGroup.alpha = Mathf.Clamp01(elapsed / duration);
                 yield return null;
             }
-            fadeCanvasGroup.alpha = 1f;
+            if (fadeCanvasGroup != null)
+            {
+                fadeCanvasGroup.alpha = 1f;
+            }
         }
         yield return new WaitForSecondsRealtime(0.1f);
 
@@ -112,8 +121,12 @@ public class LevelManager : MonoBehaviour
         {
             fadeCanvasGroup = newGroups[0];
         }
+        else
+        {
+            fadeCanvasGroup = null; // Tránh giữ tham chiếu tới CanvasGroup cũ bị hủy
+        }
 
-        // Sáng màn hình dần (Fade In)
+        // Sáng màn hình dần
         if (fadeCanvasGroup != null)
         {
             fadeCanvasGroup.gameObject.SetActive(true);
@@ -127,16 +140,21 @@ public class LevelManager : MonoBehaviour
                 fadeCanvasGroup.alpha = 1f - Mathf.Clamp01(elapsed / duration);
                 yield return null;
             }
-            fadeCanvasGroup.alpha = 0f;
-            fadeCanvasGroup.blocksRaycasts = false;
-            
-            // Tắt active của canvas khi hoàn tất chuyển cảnh
-            fadeCanvasGroup.gameObject.SetActive(false);
+            if (fadeCanvasGroup != null)
+            {
+                fadeCanvasGroup.alpha = 0f;
+                fadeCanvasGroup.blocksRaycasts = false;
+                
+                // Tắt active của canvas khi hoàn tất chuyển cảnh
+                fadeCanvasGroup.gameObject.SetActive(false);
+            }
         }
+        isTransitioning = false;
     }
 
     private System.Collections.IEnumerator LoadSceneRoutine(int sceneIndex)
     {
+        isTransitioning = true;
         float duration = 0.4f;
 
         // Nếu fadeCanvasGroup bị mất reference, tự tìm lại
@@ -164,7 +182,10 @@ public class LevelManager : MonoBehaviour
                 fadeCanvasGroup.alpha = Mathf.Clamp01(elapsed / duration);
                 yield return null;
             }
-            fadeCanvasGroup.alpha = 1f;
+            if (fadeCanvasGroup != null)
+            {
+                fadeCanvasGroup.alpha = 1f;
+            }
         }
 
         yield return new WaitForSecondsRealtime(0.1f);
@@ -193,8 +214,12 @@ public class LevelManager : MonoBehaviour
         {
             fadeCanvasGroup = newGroups[0];
         }
+        else
+        {
+            fadeCanvasGroup = null; // Tránh giữ tham chiếu tới CanvasGroup cũ bị hủy
+        }
 
-        // Sáng màn hình dần (Fade In)
+        // Sáng màn hình dần
         if (fadeCanvasGroup != null)
         {
             fadeCanvasGroup.gameObject.SetActive(true);
@@ -208,11 +233,15 @@ public class LevelManager : MonoBehaviour
                 fadeCanvasGroup.alpha = 1f - Mathf.Clamp01(elapsed / duration);
                 yield return null;
             }
-            fadeCanvasGroup.alpha = 0f;
-            fadeCanvasGroup.blocksRaycasts = false;
-            
-            // Tắt active của canvas khi hoàn tất chuyển cảnh
-            fadeCanvasGroup.gameObject.SetActive(false);
+            if (fadeCanvasGroup != null)
+            {
+                fadeCanvasGroup.alpha = 0f;
+                fadeCanvasGroup.blocksRaycasts = false;
+                
+                // Tắt active của canvas khi hoàn tất chuyển cảnh
+                fadeCanvasGroup.gameObject.SetActive(false);
+            }
         }
+        isTransitioning = false;
     }
 }

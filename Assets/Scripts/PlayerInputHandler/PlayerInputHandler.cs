@@ -60,9 +60,21 @@ public class PlayerInputHandler : MonoBehaviour
 
     private bool IsInputBlocked()
     {
-        return TutorialManager.instance != null && 
-               TutorialManager.instance.tutorialPanel != null && 
-               TutorialManager.instance.tutorialPanel.activeSelf;
+        if (TutorialManager.instance != null && 
+            TutorialManager.instance.tutorialPanel != null && 
+            TutorialManager.instance.tutorialPanel.activeSelf)
+        {
+            return true;
+        }
+
+        if (LevelManager.instance != null && 
+            LevelManager.instance.fadeCanvasGroup != null && 
+            LevelManager.instance.fadeCanvasGroup.gameObject.activeSelf)
+        {
+            return true;
+        }
+
+        return false;
     }
 
     // Joy Stick di chuyển ngang ở trên màn hình

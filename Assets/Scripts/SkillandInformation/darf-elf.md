@@ -7,7 +7,268 @@
 ## 🗂️ Cấu trúc thư mục Scripts (Toàn bộ)
 
 ```
-c
+Assets/Scripts/
+├── Audio/
+│   ├── AudioManager.cs
+│   ├── ButtonClick.cs
+│   └── SliderMusic.cs
+├── CFXR/
+│   ├── CFXR_Effect.CameraShake.cs
+│   ├── CFXR_Effect.cs
+│   ├── CFXR_EmissionBySurface.cs
+│   ├── CFXR_ParticleText.cs
+│   └── CFXR_ParticleTextFontAsset.cs
+├── Coin/
+│   ├── CoinCollision.cs
+│   ├── CoinManager.cs
+│   └── DiamonManager.cs
+├── Core/
+│   ├── Component/
+│   │   ├── CollisionSenses.cs
+│   │   ├── Combat.cs
+│   │   ├── CoreComponent.cs
+│   │   └── Movement.cs
+│   ├── Core.cs
+│   ├── IState.cs
+│   └── StateMachine.cs
+├── DataPersistence/
+│   ├── Data/
+│   │   ├── GameSettingsData.cs
+│   │   └── PlayerData.cs
+│   └── SaveManager.cs
+├── Enemies/
+│   ├── Core/
+│   │   ├── Enemy.cs
+│   │   ├── EnemyState.cs
+│   │   └── EnemyStateMachine.cs
+│   ├── EnemySpecific/
+│   │   ├── DemonArcher_1/
+│   │   │   ├── Data/
+│   │   │   │   ├── BaseData.asset
+│   │   │   │   ├── DemonArcher1_Charge.asset
+│   │   │   │   ├── DemonArcher1_DeadState.asset
+│   │   │   │   ├── DemonArcher1_HurtState.asset
+│   │   │   │   ├── DemonArcher1_IdleState.asset
+│   │   │   │   ├── DemonArcher1_LookForPlayer.asset
+│   │   │   │   ├── DemonArcher1_MeleeAttackState.asset
+│   │   │   │   ├── DemonArcher1_MoveState.asset
+│   │   │   │   ├── DemonArcher1_PlayerDetectedState.asset
+│   │   │   │   └── DemonArcher1_RangedAttackState.asset
+│   │   │   ├── DemonArcher1.cs
+│   │   │   ├── DemonArcher1_ChargeState.cs
+│   │   │   ├── DemonArcher1_DeadState.cs
+│   │   │   ├── DemonArcher1_HurtState.cs
+│   │   │   ├── DemonArcher1_IdleState.cs
+│   │   │   ├── DemonArcher1_LookForPlayerState.cs
+│   │   │   ├── DemonArcher1_MeleeAttackState.cs
+│   │   │   ├── DemonArcher1_MoveState.cs
+│   │   │   ├── DemonArcher1_PlayerDetectedState.cs
+│   │   │   └── DemonArcher1_RangedAttackState.cs
+│   │   ├── DemonArcher_2/
+│   │   │   ├── Data/
+│   │   │   │   ├── BaseData.asset
+│   │   │   │   ├── DemonArcher2_ChargeData.asset
+│   │   │   │   ├── DemonArcher2_DeadStateData.asset
+│   │   │   │   ├── DemonArcher2_HurtStateData.asset
+│   │   │   │   ├── DemonArcher2_IdleStateData.asset
+│   │   │   │   ├── DemonArcher2_LookForPlayerData.asset
+│   │   │   │   ├── DemonArcher2_MeleeAttackStateData.asset
+│   │   │   │   ├── DemonArcher2_MoveStateData.asset
+│   │   │   │   ├── DemonArcher2_PlayerDetectedStateData.asset
+│   │   │   │   └── DemonArcher2_RangedAttackStateData.asset
+│   │   │   ├── DemonArcher2.cs
+│   │   │   ├── DemonArcher2_Charge.cs
+│   │   │   ├── DemonArcher2_DeadState.cs
+│   │   │   ├── DemonArcher2_HurtState.cs
+│   │   │   ├── DemonArcher2_IdleState.cs
+│   │   │   ├── DemonArcher2_LookForPlayer.cs
+│   │   │   ├── DemonArcher2_MeleeAttackState.cs
+│   │   │   ├── DemonArcher2_MoveState.cs
+│   │   │   ├── DemonArcher2_PlayerDetectedState.cs
+│   │   │   └── DemonArcher2_RangedAttackState.cs
+│   │   ├── Devil/
+│   │   │   ├── Data/
+│   │   │   │   ├── BaseData.asset
+│   │   │   │   ├── Devil_ChargeData.asset
+│   │   │   │   ├── Devil_DeadStateData.asset
+│   │   │   │   ├── Devil_HurtStateData.asset
+│   │   │   │   ├── Devil_IdleStateData.asset
+│   │   │   │   ├── Devil_LookForPlayerData.asset
+│   │   │   │   ├── Devil_MeleeAttackStateData.asset
+│   │   │   │   ├── Devil_MoveStateData.asset
+│   │   │   │   └── Devil_PlayerDetectedStateData.asset
+│   │   │   ├── Devil.cs
+│   │   │   ├── Devil_ChargeState.cs
+│   │   │   ├── Devil_DeadState.cs
+│   │   │   ├── Devil_HurtState.cs
+│   │   │   ├── Devil_IdleState.cs
+│   │   │   ├── Devil_LookForPlayerState.cs
+│   │   │   ├── Devil_MeleeAttackState.cs
+│   │   │   ├── Devil_MoveState.cs
+│   │   │   └── Devil_PlayerDetectedState.cs
+│   │   ├── Enemy2/
+│   │   │   └── Enemy2.cs
+│   │   ├── HellKnight/
+│   │   │   ├── Data/
+│   │   │   │   ├── BaseData.asset
+│   │   │   │   ├── HellKnight_ChargeData.asset
+│   │   │   │   ├── HellKnight_DeadStateData.asset
+│   │   │   │   ├── HellKnight_HurtStateData.asset
+│   │   │   │   ├── HellKnight_IdleStateData.asset
+│   │   │   │   ├── HellKnight_LookForPlayerData.asset
+│   │   │   │   ├── HellKnight_MeleeAttackStateData.asset
+│   │   │   │   ├── HellKnight_MoveStateData.asset
+│   │   │   │   └── HellKnight_PlayerDetectedStateData.asset
+│   │   │   ├── HellKnight.cs
+│   │   │   ├── HellKnight_ChargeState.cs
+│   │   │   ├── HellKnight_DeadState.cs
+│   │   │   ├── HellKnight_HurtState.cs
+│   │   │   ├── HellKnight_IdleState.cs
+│   │   │   ├── HellKnight_LookForPlayerState.cs
+│   │   │   ├── HellKnight_MeleeAttackState.cs
+│   │   │   ├── HellKnight_MoveState.cs
+│   │   │   └── HellKnight_PlayerDetectedState.cs
+│   │   ├── Magician_1/
+│   │   ├── Boss/
+│   │   │   ├── Data/
+│   │   │   │   ├── BaseData.asset
+│   │   │   │   ├── Boss_ChargeData.asset
+│   │   │   │   ├── Boss_DeadStateData.asset
+│   │   │   │   ├── Boss_HurtStateData.asset
+│   │   │   │   ├── Boss_IdleStateData.asset
+│   │   │   │   ├── Boss_LookForPlayerData.asset
+│   │   │   │   ├── Boss_MeleeAttackStateData.asset
+│   │   │   │   ├── Boss_MoveStateData.asset
+│   │   │   │   ├── Boss_PlayerDetectedStateData.asset
+│   │   │   │   └── Boss_RangedAttackStateData.asset
+│   │   │   ├── Boss.cs
+│   │   │   ├── Boss_ChargeState.cs
+│   │   │   ├── Boss_DeadState.cs
+│   │   │   ├── Boss_HurtState.cs
+│   │   │   ├── Boss_IdleState.cs
+│   │   │   ├── Boss_LookForPlayerState.cs
+│   │   │   ├── Boss_MeleeAttackState.cs
+│   │   │   ├── Boss_MoveState.cs
+│   │   │   ├── Boss_PlayerDectecedState.cs
+│   │   │   └── Boss_RangedAttackState.cs
+│   │   └── Succubus/
+│   │       ├── Data/
+│   │       │   ├── BaseData.asset
+│   │       │   ├── Succubus_ChargeData.asset
+│   │       │   ├── Succubus_DeadStateData.asset
+│   │       │   ├── Succubus_HurtStateData.asset
+│   │       │   ├── Succubus_IdleStateData.asset
+│   │       │   ├── Succubus_LookForPlayerData.asset
+│   │       │   ├── Succubus_MeleeAttackStateData.asset
+│   │       │   ├── Succubus_MoveStateData.asset
+│   │       │   └── Succubus_PlayerDetectedStateData.asset
+│   │       ├── Succubus.cs
+│   │       ├── Succubus_ChargeState.cs
+│   │       ├── Succubus_DeadState.cs
+│   │       ├── Succubus_HurtState.cs
+│   │       ├── Succubus_IdleState.cs
+│   │       ├── Succubus_LookForPlayerState.cs
+│   │       ├── Succubus_MeleeAttackState.cs
+│   │       ├── Succubus_MoveState.cs
+│   │       └── Succubus_PlayerDetectedState.cs
+│   ├── EnemyStats/
+│   │   ├── EnemyHealth.cs
+│   │   └── FlipHealth.cs
+│   ├── Interfaces/
+│   │   ├── IDamageable.cs
+│   │   └── IKnockbackable.cs
+│   └── SubStates/
+│       ├── Data/
+│       │   ├── D_ChargeState.cs
+│       │   ├── D_DeadState.cs
+│       │   ├── D_Enemy.cs
+│       │   ├── D_HurtState.cs
+│       │   ├── D_IdleState.cs
+│       │   ├── D_LookForPlayerState.cs
+│       │   ├── D_MeleeAttackState.cs
+│       │   ├── D_MoveState.cs
+│       │   ├── D_PlayerDetectedState.cs
+│       │   └── D_RangedAttackState.cs
+│       ├── AttackState.cs
+│       ├── AutoRevive.cs
+│       ├── ChargeState.cs
+│       ├── DeadState.cs
+│       ├── HurtState.cs
+│       ├── IdleState.cs
+│       ├── LookForPlayerState.cs
+│       ├── MeleeAttackState.cs
+│       ├── MoveState.cs
+│       ├── PlayerDetectedState.cs
+│       └── RangedAttackState.cs
+├── Environment/
+│   ├── JumpPad.cs
+│   ├── MovingPlatforms.cs
+│   ├── NextScene.cs
+│   ├── SpawnPoint.cs
+│   └── Trap.cs
+├── Generics/
+│   └── GenericNotImplementedError.cs
+├── Intermediaries/
+│   ├── AnimationToStateMachine.cs
+│   ├── WeaponAnimationToWeapon.cs
+│   └── WeaponHitboxToWeapon.cs
+├── Manager/
+│   ├── GameManager.cs
+│   ├── IntroManager.cs
+│   ├── LevelManager.cs
+│   └── TutorialManager.cs
+├── Player/
+│   ├── Data/
+│   │   └── Weapons/
+│   │       ├── Weapon.asset
+│   │       └── Weapon1.asset
+│   ├── PlayerFiniteStateMachine/
+│   │   ├── Player.cs
+│   │   ├── PlayerState.cs
+│   │   └── PlayerStateMachine.cs
+│   ├── PlayerData/
+│   │   └── PlayerSpawns.cs
+│   ├── PlayerStats/
+│   │   ├── PlayerHealth.cs
+│   │   └── PlayerStats.cs
+│   └── SubStates/
+│       ├── PlayerAttackState.cs
+│       ├── PlayerDeathState.cs
+│       ├── PlayerHurtState.cs
+│       ├── PlayerIdleState.cs
+│       ├── PlayerJumpState.cs
+│       ├── PlayerKickState.cs
+│       └── PlayerRunState.cs
+├── PlayerInputHandler/
+│   └── PlayerInputHandler.cs
+├── Projectiles/
+│   └── Projectile.cs
+├── Scene/
+│   ├── LoadingApp.cs
+│   └── SceneTransitionState.cs
+├── ScriptableObjects/
+│   └── Weapons/
+│       ├── SO_AggressiveWeaponData.cs
+│       └── SO_Data.cs
+├── Shop/
+│   ├── Diamon/
+│   │   └── DiamondShopManager.cs
+│   ├── Gold/
+│   │   └── GoldShopManager.cs
+│   ├── Products/
+│   │   └── DiamondShopProduct.cs
+│   ├── Weapons/
+│   │   └── WeaponShopManager.cs
+│   ├── ShopGemUIController.cs
+│   └── ShopWeaponUIController.cs
+├── Structs/
+│   └── WeaponAttackDetails.cs
+├── UI/
+│   └── UIManager.cs
+└── Weapons/
+    ├── AggressiveWeapon.cs
+    └── Weapon.cs
+```
 
 ---
 

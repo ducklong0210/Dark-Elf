@@ -1,0 +1,49 @@
+{
+    "products": [
+        {
+            "id": "item_001",
+            "name": "Kiếm Tuyệt Thế",
+            "type": "Vũ khí",
+            "rarity": "2",
+            "stats": {
+                "damage": 45
+            },
+            "description": "Tăng mạnh 50 sát thương vật lý và hiệu ứng chí mạng.",
+            "image_name": "Medieval icons_0",
+            "price_golds": 100,
+            "price_diamonds": 0,
+            "is_best_seller": true,
+            "is_featured": false
+        },
+        {
+            "id": "item_002",
+            "name": "Giày s",
+            "type": "Kiếm",
+            "rarity": 0,
+            "stats": {
+                "damage": 4
+            },
+            "description": "Vật phẩm thời trang cao cấp, tăng tốc độ di chuyển thêm 20%.",
+            "image_name": "Medieval icons_1",
+            "price_golds": 0,
+            "price_diamonds": 10,
+            "is_best_seller": false,
+            "is_featured": true
+        },
+        {
+            "id": "item_003",
+            "name": "Giáp Bạch Kim",
+            "type": "Áo Giáp",
+            "rarity": 0,
+            "stats": {
+                "hp": 45
+            },
+            "description": "Bộ giáp siêu cứng cáp chống chịu mọi đòn đánh từ quái vật.",
+            "image_name": "Medieval icons_2",
+            "price_golds": 10,
+            "price_diamonds": 10,
+            "is_best_seller": true,
+            "is_featured": true
+        }
+    ]
+}

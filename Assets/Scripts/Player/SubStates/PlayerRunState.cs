@@ -10,7 +10,10 @@ public class PlayerRunState : PlayerState
     {
         base.Enter();
         anim.SetBool("isRunning", true);
-        player.audioManager.StartRunPlayer();
+        if (player.audioManager != null)
+        {
+            player.audioManager.StartRunPlayer();
+        }
     }
 
     public override void Update()
@@ -36,7 +39,10 @@ public class PlayerRunState : PlayerState
         if (JumpPressed && core.CollisionSenses.Ground)
         {
             stateMachine.ChangeState(player.jumpState);
-            player.audioManager.StopRunPlayer();
+            if (player.audioManager != null)
+            {
+                player.audioManager.StopRunPlayer();
+            }
             return;
         }
 
@@ -57,7 +63,10 @@ public class PlayerRunState : PlayerState
     public override void Exit()
     {
         base.Exit();
-        player.audioManager.StopRunPlayer();
+        if (player.audioManager != null)
+        {
+            player.audioManager.StopRunPlayer();
+        }
         anim.SetBool("isRunning", false);
     }
 }

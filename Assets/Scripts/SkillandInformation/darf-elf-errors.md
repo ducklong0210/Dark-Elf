@@ -42,6 +42,18 @@
 
 ---
 
+### [2026-06-11] - Fix Currency Sync, Shop UI, Scale, and Scene Loading
+
+| # | File bị lỗi | Mô tả lỗi | Cách sửa |
+|:-:|-------------|-----------|----------|
+| 16 | `GameManager.cs` | Không ẩn UI gameplay khi chuyển về MenuNew, làm đè nút ảo và hiển thị tiền lên Menu chính. | Thêm `"MenuNew"` vào danh sách kiểm tra các scene dạng Menu trong `OnSceneLoaded()`. |
+| 17 | `UIManager.cs` | Không hiển thị tiền ở Menu chính do phụ thuộc `CoinManager.instance` / `DiamonManager.instance` (chỉ có ở Gameplay). | Đổi sang đọc trực tiếp từ dữ liệu bền vững `SaveManager.instance.currentPlayerData`. |
+| 18 | `ShopGemUIController.cs` | Gói hàng nhân bản bị tàng hình vì Prefab lưu Local Scale mặc định là `(0, 0, 0)`. | Thêm dòng code ép buộc `localScale = Vector3.one` ngay sau khi `Instantiate()`. |
+| 19 | `DiamondShopManager.cs` / `GoldShopManager.cs` | Yêu cầu phải có `Player.instance` và gameplay managers mới cộng tiền và lưu game, lỗi khi gọi ở màn Menu. | Thay thế bằng việc cộng/trừ trực tiếp vào `SaveManager.instance.currentPlayerData` và tự động ghi đè file lưu trữ `SaveManager.instance.SavePlayerData()` lập tức. |
+| 20 | `UIManager.cs` | Nguy cơ crash NullReferenceException khi truy xuất HP của người chơi trước khi null-check dữ liệu lưu trữ. | Đặt điều kiện chặn `if (SaveManager.instance == null || SaveManager.instance.currentPlayerData == null) return;` ở đầu `Start()`. |
+
+---
+
 ## 🚧 TODO / Chưa hoàn thiện
 
 | Ưu tiên | File/Tính năng | Việc cần làm |
@@ -49,12 +61,11 @@
 | 🔴 Cao | `PlayerDeathState.cs` | Implement logic chết: trigger `isDeath` animation, disable input, hiện Game Over UI |
 | ✅ Đã xong | Player Attack Animation | Animation Event `AnimationActionTrigger` + `AnimationFinishTrigger` đã được thêm đúng |
 | 🟡 Trung | `RangedAttackState.cs` | Implement logic bắn projectile + tích hợp D_RangedAttackState data |
-| 🟡 Trung | `GameManager.cs` | Implement: quản lý scene, điểm số, game state (Playing/Paused/GameOver) |
 | 🟡 Trung | `Weapon.cs` | Fix typo: `AnimationTurnOnFlipTigger` → `AnimationTurnOnFlipTrigger` |
 | 🟡 Trung | `Combat.cs` | Phân biệt Player Combat vs Enemy Combat rõ hơn (hiện tại check PlayerHealth singleton) |
 | 🟡 Trung | Enemy Hurt/Dead | Succubus_HurtState và Succubus_DeadState chưa có logic chuyển state (trống) |
 | 🟢 Thấp | `Enemy2.cs` | Implement enemy thứ 2 |
-| 🟢 Thấp | `PlayerCollision.cs` | Thêm coin counter, UI hiển thị số coin |
+| ✅ Đã xong | `PlayerCollision.cs` | Đã có CoinManager/DiamonManager và liên kết UI hiển thị đầy đủ |
 | 🟢 Thấp | `StateMachine.cs` | Tích hợp Stat Modifier System vào PlayerStats/Enemy |
 
 ---
