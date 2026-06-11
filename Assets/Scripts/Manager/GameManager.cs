@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class GameManager : MonoBehaviour
@@ -22,21 +23,23 @@ public class GameManager : MonoBehaviour
 
     //Coin
     public TextMeshProUGUI coin;
+    public TextMeshProUGUI diamon;
 
     // Over
     public GameObject over;
-    public void Start()
+    public void Awake()
     {
         if (instance == null)
         {
             instance = this;
-            // DontDestroyOnLoad(gameObject);
+            DontDestroyOnLoad(gameObject);
         }
-        else
+        else if (instance != this)
         {
             Destroy(gameObject);
+            return;
         }
-
+        SceneManager.sceneLoaded += OnSceneLoaded;
         Time.timeScale = 1f;
 
         // btnControl.SetActive(Application.isMobilePlatform);
@@ -100,7 +103,35 @@ public class GameManager : MonoBehaviour
         isPaused = true;
         Time.timeScale = 0;
     }
+    // hàm này dùng để ẩn các gamemanager ở menu và launch tránh lỗi hiển thị ui ở 2 màn menu
+    private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+    {
+        bool isMenu = scene.name == "Menu" || scene.name == "MenuNew" || scene.name == "Launch" || scene.name == "";
+        bool isGameplay = !isMenu;
 
+        // Bật/tắt toàn bộ các GameObject để ẩn/hiện UI 
+        for (int i = 0; i < transform.childCount; i++)
+        {
+            Transform child = transform.GetChild(i);
+            if (child != null)
+            {
+                child.gameObject.SetActive(isGameplay);
+            }
+        }
+
+        // Nếu là màn chơi gameplay, ẩn các menu phụ ban đầu (Pause, Information, Game Over)
+        if (isGameplay)
+        {
+            if (pauseMenu != null) pauseMenu.SetActive(false);
+            if (informationMenu != null) informationMenu.SetActive(false);
+            if (over != null) over.SetActive(false);
+        }
+    }
+
+    private void OnDestroy()
+    {
+        SceneManager.sceneLoaded -= OnSceneLoaded;
+    }
     public void ShowOver()
     {
         over.SetActive(true);
@@ -117,6 +148,7 @@ public class GameManager : MonoBehaviour
         if (player != null)
         {
             player.SaveDataPlayer();
+            Destroy(player.gameObject);
         }
 
         Time.timeScale = 1f;
@@ -151,4 +183,14 @@ public class GameManager : MonoBehaviour
             coin.text = coinTxt.ToString();
         }
     }
+    
+    public void DiamonAdd(int diamonTxt)
+    {
+        if (diamon != null)
+        {
+            diamon.text = diamonTxt.ToString();
+        }
+    }
+    
+    
 }

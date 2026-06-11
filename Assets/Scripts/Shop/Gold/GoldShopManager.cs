@@ -1,0 +1,102 @@
+using System.Collections.Generic;
+using System.IO;
+using UnityEngine;
+
+public class GoldShopManager : MonoBehaviour
+{
+    public static GoldShopManager instance;
+
+    [Header("Products Configuration")]
+    public List<GoldShopProduct> products = new List<GoldShopProduct>();
+
+    private string configFilePath;
+
+    private void Awake()
+    {
+        if (instance == null)
+        {
+            instance = this;
+            DontDestroyOnLoad(gameObject);
+        }
+        else
+        {
+            Destroy(gameObject);
+            return;
+        }
+
+        configFilePath = Path.Combine(Application.dataPath, "Data/gold_shop_products.json");
+        LoadProducts();
+    }
+
+    private void LoadProducts()
+    {
+        if (File.Exists(configFilePath))
+        {
+            try
+            {
+                string jsonText = File.ReadAllText(configFilePath);
+                GoldShopListWrapper wrapper = JsonUtility.FromJson<GoldShopListWrapper>(jsonText);
+                if (wrapper != null && wrapper.products != null)
+                {
+                    products = wrapper.products;
+                    Debug.Log("GoldShopManager: Nạp danh sách đổi Vàng thành công! Tổng số gói: " + products.Count);
+                }
+            }
+            catch (System.Exception e)
+            {
+                Debug.LogError("GoldShopManager: Lỗi khi đọc file JSON: " + e.Message);
+            }
+        }
+        else
+        {
+            Debug.LogError("GoldShopManager: Không tìm thấy file cấu hình tại: " + configFilePath);
+        }
+    }
+
+    public void BuyGoldPack(string productId)
+    {
+        GoldShopProduct product = products.Find(p => p.id == productId);
+        if (product == null)
+        {
+            Debug.LogError("GoldShopManager: Không tìm thấy gói đổi Vàng có ID = " + productId);
+            return;
+        }
+
+        if (SaveManager.instance == null || SaveManager.instance.currentPlayerData == null)
+        {
+            Debug.LogError("GoldShopManager: Không tìm thấy SaveManager hoặc dữ liệu người chơi chưa được nạp!");
+            return;
+        }
+
+        int currentDiamonds = SaveManager.instance.currentPlayerData.diamons;
+
+        // Kiểm tra xem người chơi có đủ kim cương không
+        if (currentDiamonds < product.price_diamonds)
+        {
+            Debug.LogWarning("GoldShopManager: Không đủ Kim Cương! Yêu cầu: " + product.price_diamonds + ", Hiện tại: " + currentDiamonds);
+            return;
+        }
+
+        // Thực hiện giao dịch: Trừ kim cương và Cộng vàng trực tiếp trên Save Data
+        int newDiamonds = currentDiamonds - product.price_diamonds;
+        int newGold = SaveManager.instance.currentPlayerData.coins + product.gold_reward;
+
+        SaveManager.instance.currentPlayerData.diamons = newDiamonds;
+        SaveManager.instance.currentPlayerData.coins = newGold;
+
+        // Lưu dữ liệu vào file lưu trữ ngay lập tức
+        SaveManager.instance.SavePlayerData();
+
+        // Đồng bộ lên các Manager trong màn chơi Gameplay (nếu có trong Scene hiện tại)
+        if (DiamonManager.instance != null)
+        {
+            DiamonManager.instance.SetDiamon(newDiamonds);
+        }
+        if (CoinManager.instance != null)
+        {
+            CoinManager.instance.SetCoin(newGold);
+        }
+
+        Debug.Log("GoldShopManager: Đổi vàng thành công! Trừ " + product.price_diamonds + " Kim Cương, Cộng " + product.gold_reward + " Vàng. Vàng hiện tại: " + newGold);
+    }
+}

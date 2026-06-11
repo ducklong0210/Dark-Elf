@@ -11,7 +11,14 @@ public class PlayerDeathState : PlayerState
         base.Enter();
 
         anim.SetTrigger("isDeath");
-        player.audioManager.PlaySFX(player.audioManager.playerDeathClip);
+        if (player.audioManager != null)
+        {
+            player.audioManager.PlaySFX(player.audioManager.playerDeathClip);
+        }
+        if (GameManager.instance != null)
+        {
+            GameManager.instance.ShowOver();
+        }
     }
 
     public override void Update()

@@ -59,12 +59,12 @@
     }
   ]
 }</component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/ducklong0210/Dark-Elf.git",
-    "accountId": "7dec94b2-ad18-42c6-abe7-51c76e074b8e"
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/ducklong0210/Dark-Elf.git&quot;,
+    &quot;accountId&quot;: &quot;7dec94b2-ad18-42c6-abe7-51c76e074b8e&quot;
   }
-}]]></component>
+}</component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/Assets/InputSystem_Actions.inputactions" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Joystick Pack/Scripts/Editor/DynamicJoystickEditor.cs" root0="FORCE_HIGHLIGHTING" />
@@ -158,61 +158,61 @@
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.2069199018511596" />
-      <entry key="MS500" value="2.8046295383179065" />
-      <entry key="S2" value="5.341523928742165" />
-      <entry key="S5" value="6.671931597449372" />
-      <entry key="S10" value="7.397388204504402" />
-      <entry key="S30" value="9.225906817458087" />
-      <entry key="S60" value="10.86518478262195" />
-      <entry key="M2" value="12.612882629904432" />
-      <entry key="M5" value="15.1078387325563" />
-      <entry key="M10" value="16.892702256025636" />
-      <entry key="M15" value="18.98958996443677" />
-      <entry key="M30" value="32.03834929156697" />
-      <entry key="H1" value="63.47507616370673" />
-      <entry key="H2" value="108.36548523063799" />
-      <entry key="H4" value="160.00956973841082" />
-      <entry key="D1" value="254.27290365232946" />
-      <entry key="W1" value="280.2540819632079" />
+      <entry key="MS100" value="1.0000761920501045" />
+      <entry key="MS500" value="1.151660842453588" />
+      <entry key="S2" value="2.093889979196682" />
+      <entry key="S5" value="3.6693115257466795" />
+      <entry key="S10" value="4.9152562859528235" />
+      <entry key="S30" value="6.1796223405450394" />
+      <entry key="S60" value="6.573571199259779" />
+      <entry key="M2" value="6.956863201688377" />
+      <entry key="M5" value="9.784051558228475" />
+      <entry key="M10" value="14.469849848499855" />
+      <entry key="M15" value="17.37633571609995" />
+      <entry key="M30" value="23.624623977273277" />
+      <entry key="H1" value="55.29560764123311" />
+      <entry key="H2" value="147.1825063022901" />
+      <entry key="H4" value="279.74662277770784" />
+      <entry key="D1" value="595.3268576184495" />
+      <entry key="W1" value="875.9822942123726" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="2.618764965070059E-238" />
-      <entry key="MS500" value="3.045224424426462E-48" />
-      <entry key="S2" value="1.3210061092719917E-12" />
-      <entry key="S5" value="1.771584738859906E-5" />
-      <entry key="S10" value="0.00420901977989628" />
-      <entry key="S30" value="0.16170004619407777" />
-      <entry key="S60" value="0.4173675471367589" />
-      <entry key="M2" value="0.758586676976714" />
-      <entry key="M5" value="1.2683830676180199" />
-      <entry key="M10" value="1.6303060256867123" />
-      <entry key="M15" value="2.0867625652293063" />
-      <entry key="M30" value="4.8393021824913935" />
-      <entry key="H1" value="11.8752113809231" />
-      <entry key="H2" value="23.4938059012202" />
-      <entry key="H4" value="38.738813580647545" />
-      <entry key="D1" value="68.88341666463485" />
-      <entry key="W1" value="77.43179219454557" />
+      <entry key="MS100" value="1.1439203932988668E-28" />
+      <entry key="MS500" value="2.5803532238965477E-6" />
+      <entry key="S2" value="0.04007926883632024" />
+      <entry key="S5" value="0.27616454151494124" />
+      <entry key="S10" value="0.5255135978401901" />
+      <entry key="S30" value="0.8069774203404467" />
+      <entry key="S60" value="0.8987636929338784" />
+      <entry key="M2" value="0.9768209641476555" />
+      <entry key="M5" value="1.3441793682000511" />
+      <entry key="M10" value="1.8432465397681808" />
+      <entry key="M15" value="2.130754011362158" />
+      <entry key="M30" value="3.2045239754786974" />
+      <entry key="H1" value="12.202771766120257" />
+      <entry key="H2" value="38.94615181831857" />
+      <entry key="H4" value="77.50792328585011" />
+      <entry key="D1" value="166.50038290196633" />
+      <entry key="W1" value="243.46465620505734" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.175251153681284" />
-      <entry key="MS500" value="2.781931401616772" />
-      <entry key="S2" value="5.193511562980363" />
-      <entry key="S5" value="6.525889119827113" />
-      <entry key="S10" value="7.2998766625160885" />
-      <entry key="S30" value="9.331755831591183" />
-      <entry key="S60" value="11.24359086547222" />
-      <entry key="M2" value="13.344093450897928" />
-      <entry key="M5" value="16.35945231771214" />
-      <entry key="M10" value="18.511224750222322" />
-      <entry key="M15" value="21.061198927911843" />
-      <entry key="M30" value="36.84183784968585" />
-      <entry key="H1" value="75.30099327721838" />
-      <entry key="H2" value="131.81569086035287" />
-      <entry key="H4" value="198.71779193039183" />
-      <entry key="D1" value="323.14904713346505" />
-      <entry key="W1" value="357.6847578746949" />
+      <entry key="MS100" value="0.4537595776784592" />
+      <entry key="MS500" value="0.8623516338322207" />
+      <entry key="S2" value="1.7174716051594054" />
+      <entry key="S5" value="3.6191810841787997" />
+      <entry key="S10" value="5.222630916282495" />
+      <entry key="S30" value="6.896225853920443" />
+      <entry key="S60" value="7.4244381382177185" />
+      <entry key="M2" value="7.906581779861739" />
+      <entry key="M5" value="11.095820431875229" />
+      <entry key="M10" value="16.275781196094755" />
+      <entry key="M15" value="19.473037090808873" />
+      <entry key="M30" value="26.80463364614686" />
+      <entry key="H1" value="67.47799102144155" />
+      <entry key="H2" value="186.10849981581157" />
+      <entry key="H4" value="357.23713870243967" />
+      <entry key="D1" value="761.8207009465855" />
+      <entry key="W1" value="1119.445189615594" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -264,7 +264,7 @@
       <method v="2" />
     </configuration>
     <configuration name="Start Unity" type="RunUnityExe" factoryName="Unity Executable">
-      <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\6000.3.7f1\Editor\Unity.exe" />
+      <option name="EXE_PATH" value="$USER_HOME$/Downloads/6000.3.7f1/Unity.app/Contents/MacOS/Unity" />
       <option name="PROGRAM_PARAMETERS" value="-projectPath C:\Users\Admin\Documents\GitHub\Dark-Elf -debugCodeOptimization" />
       <option name="WORKING_DIRECTORY" value="C:\Users\Admin\Documents\GitHub\Dark-Elf" />
       <option name="PASS_PARENT_ENVS" value="1" />
@@ -274,7 +274,7 @@
       <method v="2" />
     </configuration>
     <configuration name="Unit Tests (batch mode)" type="RunUnityExe" factoryName="Unity Executable">
-      <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\6000.3.7f1\Editor\Unity.exe" />
+      <option name="EXE_PATH" value="$USER_HOME$/Downloads/6000.3.7f1/Unity.app/Contents/MacOS/Unity" />
       <option name="PROGRAM_PARAMETERS" value="-runTests -batchmode -projectPath C:\Users\Admin\Documents\GitHub\Dark-Elf -testResults Logs/results.xml -logFile Logs/Editor.log -testPlatform EditMode -debugCodeOptimization" />
       <option name="WORKING_DIRECTORY" value="C:\Users\Admin\Documents\GitHub\Dark-Elf" />
       <option name="PASS_PARENT_ENVS" value="1" />

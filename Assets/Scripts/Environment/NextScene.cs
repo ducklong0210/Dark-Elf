@@ -8,11 +8,17 @@ public class NextScene : MonoBehaviour
     [Tooltip("ID của Spawn Point cần đến ở map tiếp theo")]
     [SerializeField] private string targetSpawnPointID;
 
+    private bool hasTriggered = false;
+
     // chạm vào đổi qua scene mới hoặc quay lại scene
     private void OnTriggerEnter2D(Collider2D collision)
     {
+        if (hasTriggered) return;
+
         if (collision.CompareTag("Player"))
         {
+            hasTriggered = true;
+
             // Lưu dữ liệu chỉ số (HP, MP, Coins) của người chơi vào bộ nhớ tạm trước khi chuyển scene
             Player player = collision.GetComponent<Player>();
             if (player != null)

@@ -1,0 +1,34 @@
+{
+    "products": [
+        {
+            "id": "gold_pack_01",
+            "name": "Túi Vàng",
+            "description": "10 Vàng.",
+            "image_name": "gold_pack_small",
+            "price_diamonds": 10,
+            "gold_reward": 10,
+            "is_best_seller": false,
+            "is_featured": false
+        },
+        {
+            "id": "gold_pack_02",
+            "name": "Hũ Vàng",
+            "description": "110 Vàng.",
+            "image_name": "gold_pack_medium",
+            "price_diamonds": 100,
+            "gold_reward": 110,
+            "is_best_seller": false,
+            "is_featured": false
+        },
+        {
+            "id": "gold_pack_03",
+            "name": "Rương Vàng",
+            "description": "240 Vàng.",
+            "image_name": "gold_pack_large",
+            "price_diamonds": 200,
+            "gold_reward": 240,
+            "is_best_seller": true,
+            "is_featured": true
+        }
+    ]
+}

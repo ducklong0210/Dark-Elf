@@ -9,6 +9,7 @@ TagManager:
   - Audio
   - TutorialManager
   - FadeCanvas
+  - FxTemporaire
   layers:
   - Default
   - TransparentFX
@@ -75,6 +76,12 @@ TagManager:
     locked: 0
   - name: Player
     uniqueID: 1950612479
+    locked: 0
+  - name: NPC
+    uniqueID: 3622090599
+    locked: 0
+  - name: Trap
+    uniqueID: 719090527
     locked: 0
   - name: Popup
     uniqueID: 1104859699

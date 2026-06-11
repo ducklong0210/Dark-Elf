@@ -56,11 +56,35 @@ if (enemy.CheckPlayerInMinAgroRange())
 
 ---
 
+## ✅ CÁC LỖI ĐÃ FIX MỚI NHẤT (Đồng bộ Coin, Diamond, Shop & Scene Loading)
+
+### 9. GameManager.cs — Giao diện Gameplay đè lên Menu chính
+- **Vấn đề:** `GameManager.cs` chỉ ẩn các UI Gameplay khi chuyển về các Scene mang tên `"Menu"`, `"Launch"`, hoặc `""`. Tuy nhiên, Scene Menu mới của game lại tên là `"MenuNew"`. Vì GameManager không nhận diện được `"MenuNew"`, nó coi đây là màn chơi gameplay nên kích hoạt tất cả các nút ảo và hiển thị tiền đè lên giao diện Menu chính.
+- **Cách sửa:** Đã thêm điều kiện kiểm tra tên `"MenuNew"` vào hàm `OnSceneLoaded` của [GameManager.cs](file:///Users/nguyenduclong/Documents/GitHub/Dark-Elf/Assets/Scripts/Manager/GameManager.cs).
+
+### 10. UIManager.cs — Không hiển thị số Vàng và Kim Cương ở màn Menu
+- **Vấn đề:** `UIManager.cs` chỉ gán text hiển thị Vàng và Kim Cương khi `CoinManager.instance` hoặc `DiamonManager.instance` khác `null`. Tuy nhiên, các manager này chỉ tồn tại trong màn chơi, dẫn đến việc giao diện Menu chính luôn hiển thị rỗng hoặc sai thông tin tiền tệ.
+- **Cách sửa:** Đổi sang gán trực tiếp từ dữ liệu lưu trữ `SaveManager.instance.currentPlayerData` (vốn đã được nạp sẵn khi bật game) và thêm null-check an toàn để tránh crash khi chưa tạo dữ liệu.
+
+### 11. ShopGemUIController.cs — Gói sản phẩm trong Shop bị tàng hình (Scale 0,0,0)
+- **Vấn đề:** Prefab `ShopItem_Template` khi được đóng gói làm Prefab bị lưu giá trị Scale mặc định là `(0, 0, 0)`. Khi instantiated chạy code tạo danh sách shop, các gói hàng thừa kế tỉ lệ này nên bị thu nhỏ tuyệt đối và không hiển thị trên màn hình.
+- **Cách sửa:** Đã thêm dòng code ép buộc Local Scale về `Vector3.one` (`X:1, Y:1, Z:1`) trực tiếp sau khi Instantiate trong script [ShopGemUIController.cs](file:///Users/nguyenduclong/Documents/GitHub/Dark-Elf/Assets/Scripts/Shop/ShopGemUIController.cs).
+
+### 12. Diamond/Gold Shop Giao dịch thất bại / Không lưu ở màn hình Menu
+- **Vấn đề:** Khi click mua/đổi sản phẩm, các manager (`DiamondShopManager`, `GoldShopManager`) cố gắng gọi `DiamonManager.instance` để cộng tiền và `Player.instance.SaveDataPlayer()` để lưu game. Ở ngoài Menu, các đối tượng này đều bằng `null` khiến giao dịch bị lỗi và không ghi vào file Save.
+- **Cách sửa:** Sửa đổi để cộng/trừ trực tiếp vào bộ nhớ chính `SaveManager.instance.currentPlayerData`, tự động gọi ghi file ổ cứng `SaveManager.instance.SavePlayerData()` lập tức và chỉ đồng bộ ngược lại các gameplay managers nếu chúng tồn tại trong scene hiện hành.
+
+### 13. UIManager.cs — Nguy cơ NullReferenceException khi kiểm tra HP
+- **Vấn đề:** Code cũ kiểm tra `SaveManager.instance.currentPlayerData.currentHP > 0` trước khi xác minh `currentPlayerData` khác null, gây crash game nếu người chơi chưa có file save.
+- **Cách sửa:** Đã đặt điều kiện chặn an toàn ở đầu hàm `Start()` của [UIManager.cs](file:///Users/nguyenduclong/Documents/GitHub/Dark-Elf/Assets/Scripts/UI/UIManager.cs).
+
+---
+
 ## ✅ TODO
 
-| Item | Ưu tiên |
-|------|---------|
-| PlayerDeathState — implement chết | 🔴 Cao |
-| RangedAttackState — bắn projectile | 🟡 Trung |
-| GameManager — quản lý game state | 🟡 Trung |
-| Enemy2 — enemy thứ 2 | 🟢 Thấp |
+| Item | Ưu tiên | Trạng thái |
+|------|---------|------------|
+| PlayerDeathState — implement chết | 🔴 Cao | Chưa xong |
+| RangedAttackState — bắn projectile | 🟡 Trung | Chưa xong |
+| Enemy2 — enemy thứ 2 | 🟢 Thấp | Chưa xong |
+

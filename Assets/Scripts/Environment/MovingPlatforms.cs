@@ -7,17 +7,23 @@ public class MovingPlatforms : MonoBehaviour
     [SerializeField] private Transform posA;
     [SerializeField] private Transform posB;
     private Vector3 targetPos;
+    private Rigidbody2D rb;
 
     void Start()
     {
+        rb = GetComponent<Rigidbody2D>();
+        if (rb == null)
+        {
+            //thêm Rigidbody2D nếu chưa có để kích hoạt di chuyển vật lý mượt mà
+            rb = gameObject.AddComponent<Rigidbody2D>();
+            rb.bodyType = RigidbodyType2D.Kinematic;
+            rb.simulated = true;
+        }
         targetPos = posA.transform.position;
     }
 
     void Update()
     {
-        // Lệnh di chuyển mảnh đất từ vị trí hiện tại đến vị trí target
-        transform.position = Vector3.MoveTowards(transform.position, targetPos, speed * Time.deltaTime);
-
         if (Vector3.Distance(transform.position, targetPos) < 0.1f)
         {
             if (targetPos == posA.position) // tới A di chuyển về B
@@ -31,12 +37,23 @@ public class MovingPlatforms : MonoBehaviour
         }
     }
 
+    void FixedUpdate()
+    {
+        // Di chuyển bằng Rigidbody2D.MovePosition trong FixedUpdate để đồng bộ với vật lý của Player, tránh giật khựng
+        Vector3 newPos = Vector3.MoveTowards(rb.position, targetPos, speed * Time.fixedDeltaTime);
+        rb.MovePosition(newPos);
+    }
+
     // thêm player làm con để khi di chuyển player đi theo
     private void OnCollisionEnter2D(Collision2D collision2D)
     {
         if (collision2D.gameObject.CompareTag("Player"))
         {
-            collision2D.transform.SetParent(transform);
+            // Chỉ làm con nếu Player đứng trên đỉnh nền tảng 
+            if (collision2D.contacts.Length > 0 && collision2D.contacts[0].normal.y < -0.7f)
+            {
+                collision2D.transform.SetParent(transform);
+            }
         }
     }
 
@@ -45,6 +62,12 @@ public class MovingPlatforms : MonoBehaviour
         if (collision.gameObject.CompareTag("Player"))
         {
             collision.transform.SetParent(null);
+            
+            // kích thước Player không bị co giãn 
+            collision.transform.localScale = Vector3.one;
+
+            // đối tượng Player tiếp tục không bị hủy
+            DontDestroyOnLoad(collision.gameObject);
         }
     }
 }

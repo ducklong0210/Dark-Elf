@@ -72,7 +72,12 @@ public class Player : MonoBehaviour
         playerCollider = GetComponent<CapsuleCollider2D>();
         MovementCollider = GetComponent<BoxCollider2D>();
         playerHealth = GetComponent<PlayerHealth>();
-        audioManager = GameObject.FindGameObjectWithTag("Audio").GetComponent<AudioManager>();
+        // audioManager = GameObject.FindGameObjectWithTag("Audio").GetComponent<AudioManager>();
+        GameObject audioObj = GameObject.FindGameObjectWithTag("Audio");
+        if (audioObj != null)
+        {
+            audioManager = audioObj.GetComponent<AudioManager>();
+        }
         core = GetComponentInChildren<Core>();
         stateMachine = new PlayerStateMachine();
         // Khởi tạo các state
@@ -157,6 +162,10 @@ public class Player : MonoBehaviour
             if (CoinManager.instance != null)
             {
                 SaveManager.instance.currentPlayerData.coins = CoinManager.instance.GetCoin();
+            }
+            if (DiamonManager.instance != null)
+            {
+                SaveManager.instance.currentPlayerData.diamons = DiamonManager.instance.GetDiamon();
             }
             SaveManager.instance.currentPlayerData.level = SceneManager.GetActiveScene().buildIndex;
             Debug.Log("Lưu dữ liệu Player vào bộ nhớ tạm thành công");

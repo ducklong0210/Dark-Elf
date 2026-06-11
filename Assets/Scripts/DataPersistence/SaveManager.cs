@@ -57,6 +57,7 @@ public class SaveManager : MonoBehaviour
         currentPlayerData.currentHP = currentPlayerData.hpMax;
         currentPlayerData.currentMP = currentPlayerData.mpMax;
         currentPlayerData.coins = 0;
+        currentPlayerData.diamons = 0;
 
         currentPlayerData.x = -40f;
         currentPlayerData.y = 1f;

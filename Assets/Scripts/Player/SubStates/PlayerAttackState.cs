@@ -45,7 +45,10 @@ public class PlayerAttackState : PlayerState
             anim.SetBool("isAttacking", true);
         }
 
-        player.audioManager.PlaySFX(player.audioManager.playerAttackClip);
+        if (player.audioManager != null)
+        {
+            player.audioManager.PlaySFX(player.audioManager.playerAttackClip);
+        }
     }
 
     public override void Update()

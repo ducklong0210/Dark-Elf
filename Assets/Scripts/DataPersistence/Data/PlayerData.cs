@@ -14,4 +14,5 @@ public class PlayerData
     public float z;
 
     public int level;
+    public int diamons; // kim cương 
 }

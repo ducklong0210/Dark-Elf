@@ -24,6 +24,10 @@ public class CoinManager : MonoBehaviour
     public void SetCoin(int coins)
     {
         coin = coins;
+        if (GameManager.instance != null)
+        {
+            GameManager.instance.CoinAdd(coin);
+        }
     }
 
     public int GetCoin()
