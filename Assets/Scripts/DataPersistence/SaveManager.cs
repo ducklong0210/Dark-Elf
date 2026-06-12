@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using System.IO;
 using UnityEngine;
 
@@ -52,12 +53,25 @@ public class SaveManager : MonoBehaviour
     public void CreateNewPlayer()
     {
         currentPlayerData = new PlayerData();
-        currentPlayerData.hpMax = 120;
-        currentPlayerData.mpMax = 120;
+        currentPlayerData.hpMaxBase = 120;
+        currentPlayerData.mpMaxBase = 120;
+        currentPlayerData.damageBase = 0;
+
+        currentPlayerData.hpMax = currentPlayerData.hpMaxBase;
+        currentPlayerData.mpMax = currentPlayerData.mpMaxBase;
+        currentPlayerData.damage = currentPlayerData.damageBase;
+
         currentPlayerData.currentHP = currentPlayerData.hpMax;
         currentPlayerData.currentMP = currentPlayerData.mpMax;
         currentPlayerData.coins = 0;
         currentPlayerData.diamons = 0;
+
+        currentPlayerData.ownedItemIds = new List<string>();
+        currentPlayerData.equippedWeaponId = "";
+        currentPlayerData.equippedHelmetId = "";
+        currentPlayerData.equippedArmorId = "";
+        currentPlayerData.equippedPantsId = "";
+        currentPlayerData.equippedShoesId = "";
 
         currentPlayerData.x = -40f;
         currentPlayerData.y = 1f;

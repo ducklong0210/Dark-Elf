@@ -10,16 +10,23 @@ public class PlayerStats : MonoBehaviour
 
     public TextMeshProUGUI valueTextMP;
 
+private void Awake(){
+    UpdateBarHP(SaveManager.instance.currentPlayerData.currentHP, SaveManager.instance.currentPlayerData.hpMax);
+    UpdateBarMP(SaveManager.instance.currentPlayerData.currentMP, SaveManager.instance.currentPlayerData.mpMax);
+}
+
     // lấy giá trị hiện tại chia cho giá trị max
     public void UpdateBarHP(float currentValue, float maxValue)
     {
         fillBarHP.fillAmount = (float)currentValue / (float)maxValue;
-        valueTextHP.text = currentValue.ToString() + " / " + maxValue.ToString();
+        float hpLost = ((float)maxValue - (float)currentValue);
+        valueTextHP.text = ((float)maxValue - hpLost).ToString();
     }
 
     public void UpdateBarMP(float currentValue, float maxValue)
     {
         fillBarMP.fillAmount = (float)currentValue / (float)maxValue;
-        valueTextMP.text = currentValue.ToString() + " / " + maxValue.ToString();
+        float mpLost = ((float)maxValue - (float)currentValue);
+        valueTextMP.text = ((float)maxValue - mpLost).ToString();
     }
 }

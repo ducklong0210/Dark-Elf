@@ -34,10 +34,16 @@ public class AggressiveWeapon : Weapon
     {
         WeaponAttackDetails attackDetails = aggressiveWeaponData.attackDetails;
 
+        int totalDamage = attackDetails.damageAmount;
+        if (SaveManager.instance != null && SaveManager.instance.currentPlayerData != null)
+        {
+            totalDamage += SaveManager.instance.currentPlayerData.damage;
+        }
+
         // Gây sát thương
         foreach (IDamageable target in detectedDamageables.ToList())
         {
-            target.Damage(attackDetails.damageAmount);
+            target.Damage(totalDamage);
         }
 
         // đẩy lùi

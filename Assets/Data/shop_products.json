@@ -2,48 +2,489 @@
     "products": [
         {
             "id": "item_001",
-            "name": "Kiếm Tuyệt Thế",
+            "name": "Kiếm Gỗ",
             "type": "Vũ khí",
-            "rarity": "2",
+            "rarity": 0,
             "stats": {
-                "damage": 45
+                "damage": 5,
+                "hp": 0,
+                "mp": 0
             },
-            "description": "Tăng mạnh 50 sát thương vật lý và hiệu ứng chí mạng.",
-            "image_name": "Medieval icons_0",
-            "price_golds": 100,
+            "description": "+5 Tấn Công",
+            "image_name": "sword_icon_01",
+            "price_golds": 50,
             "price_diamonds": 0,
-            "is_best_seller": true,
+            "rewards": 0,
+            "is_best_seller": false,
             "is_featured": false
         },
         {
             "id": "item_002",
-            "name": "Giày s",
-            "type": "Kiếm",
+            "name": "Kiếm Đồng",
+            "type": "Vũ khí",
             "rarity": 0,
             "stats": {
-                "damage": 4
+                "damage": 10,
+                "hp": 0,
+                "mp": 0
             },
-            "description": "Vật phẩm thời trang cao cấp, tăng tốc độ di chuyển thêm 20%.",
-            "image_name": "Medieval icons_1",
-            "price_golds": 0,
-            "price_diamonds": 10,
+            "description": "+10 Tấn Công",
+            "image_name": "sword_icon_02",
+            "price_golds": 150,
+            "price_diamonds": 0,
+            "rewards": 0,
             "is_best_seller": false,
             "is_featured": true
         },
         {
             "id": "item_003",
-            "name": "Giáp Bạch Kim",
+            "name": "Kiếm Sắt",
+            "type": "Vũ khí",
+            "rarity": 1,
+            "stats": {
+                "damage": 20,
+                "hp": 0,
+                "mp": 0
+            },
+            "description": "+20 Tấn Công",
+            "image_name": "sword_icon_03",
+            "price_golds": 400,
+            "price_diamonds": 0,
+            "rewards": 0,
+            "is_best_seller": true,
+            "is_featured": false
+        },
+        {
+            "id": "item_004",
+            "name": "Kiếm Thép",
+            "type": "Vũ khí",
+            "rarity": 1,
+            "stats": {
+                "damage": 30,
+                "hp": 0,
+                "mp": 0
+            },
+            "description": "+30 Tấn Công",
+            "image_name": "sword_icon_04",
+            "price_golds": 800,
+            "price_diamonds": 0,
+            "rewards": 0,
+            "is_best_seller": false,
+            "is_featured": false
+        },
+        {
+            "id": "item_005",
+            "name": "Kiếm Bạc",
+            "type": "Vũ khí",
+            "rarity": 2,
+            "stats": {
+                "damage": 45,
+                "hp": 0,
+                "mp": 0
+            },
+            "description": "+45 Tấn Công",
+            "image_name": "sword_icon_05",
+            "price_golds": 0,
+            "price_diamonds": 15,
+            "rewards": 0,
+            "is_best_seller": false,
+            "is_featured": true
+        },
+        {
+            "id": "item_006",
+            "name": "Kiếm Vàng",
+            "type": "Vũ khí",
+            "rarity": 2,
+            "stats": {
+                "damage": 60,
+                "hp": 0,
+                "mp": 0
+            },
+            "description": "+60 Tấn Công",
+            "image_name": "sword_icon_06",
+            "price_golds": 0,
+            "price_diamonds": 30,
+            "rewards": 0,
+            "is_best_seller": true,
+            "is_featured": false
+        },
+        {
+            "id": "item_007",
+            "name": "Kiếm Quartz",
+            "type": "Vũ khí",
+            "rarity": 2,
+            "stats": {
+                "damage": 80,
+                "hp": 0,
+                "mp": 0
+            },
+            "description": "+80 Tấn Công",
+            "image_name": "sword_icon_07",
+            "price_golds": 0,
+            "price_diamonds": 50,
+            "rewards": 0,
+            "is_best_seller": false,
+            "is_featured": false
+        },
+        {
+            "id": "item_008",
+            "name": "Kiếm Hắc Ám",
+            "type": "Vũ khí",
+            "rarity": 3,
+            "stats": {
+                "damage": 110,
+                "hp": 0,
+                "mp": 0
+            },
+            "description": "+110 Tấn Công",
+            "image_name": "sword_icon_08",
+            "price_golds": 0,
+            "price_diamonds": 80,
+            "rewards": 0,
+            "is_best_seller": false,
+            "is_featured": true
+        },
+        {
+            "id": "item_009",
+            "name": "Kiếm Thần",
+            "type": "Vũ khí",
+            "rarity": 3,
+            "stats": {
+                "damage": 150,
+                "hp": 0,
+                "mp": 0
+            },
+            "description": "+150 Tấn Công",
+            "image_name": "sword_icon_09",
+            "price_golds": 0,
+            "price_diamonds": 120,
+            "rewards": 0,
+            "is_best_seller": false,
+            "is_featured": false
+        },
+        {
+            "id": "item_010",
+            "name": "Kiếm Vô Cực",
+            "type": "Vũ khí",
+            "rarity": 3,
+            "stats": {
+                "damage": 200,
+                "hp": 0,
+                "mp": 0
+            },
+            "description": "+200 Tấn Công",
+            "image_name": "sword_icon_10",
+            "price_golds": 0,
+            "price_diamonds": 200,
+            "rewards": 0,
+            "is_best_seller": true,
+            "is_featured": true
+        },
+        {
+            "id": "item_011",
+            "name": "Mũ Vải",
+            "type": "Mũ",
+            "rarity": 0,
+            "stats": {
+                "damage": 1,
+                "hp": 5,
+                "mp": 0
+            },
+            "description": "+5 Máu, +1 Công",
+            "image_name": "Helmet_1",
+            "price_golds": 30,
+            "price_diamonds": 0,
+            "rewards": 0,
+            "is_best_seller": false,
+            "is_featured": false
+        },
+        {
+            "id": "item_012",
+            "name": "Mũ Sắt",
+            "type": "Mũ",
+            "rarity": 1,
+            "stats": {
+                "damage": 3,
+                "hp": 15,
+                "mp": 0
+            },
+            "description": "+15 Máu, +3 Công",
+            "image_name": "Helmet_4",
+            "price_golds": 180,
+            "price_diamonds": 0,
+            "rewards": 0,
+            "is_best_seller": false,
+            "is_featured": false
+        },
+        {
+            "id": "item_013",
+            "name": "Mũ Vàng",
+            "type": "Mũ",
+            "rarity": 2,
+            "stats": {
+                "damage": 7,
+                "hp": 35,
+                "mp": 0
+            },
+            "description": "+35 Máu, +7 Công",
+            "image_name": "Helmet_7",
+            "price_golds": 0,
+            "price_diamonds": 20,
+            "rewards": 0,
+            "is_best_seller": false,
+            "is_featured": true
+        },
+        {
+            "id": "item_014",
+            "name": "Mũ Hoàng Gia",
+            "type": "Mũ",
+            "rarity": 3,
+            "stats": {
+                "damage": 15,
+                "hp": 70,
+                "mp": 0
+            },
+            "description": "+70 Máu, +15 Công",
+            "image_name": "Helmet_10",
+            "price_golds": 0,
+            "price_diamonds": 75,
+            "rewards": 0,
+            "is_best_seller": true,
+            "is_featured": false
+        },
+        {
+            "id": "item_015",
+            "name": "Áo Vải",
             "type": "Áo Giáp",
             "rarity": 0,
             "stats": {
-                "hp": 45
+                "damage": 0,
+                "hp": 15,
+                "mp": 0
             },
-            "description": "Bộ giáp siêu cứng cáp chống chịu mọi đòn đánh từ quái vật.",
-            "image_name": "Medieval icons_2",
-            "price_golds": 10,
-            "price_diamonds": 10,
+            "description": "+15 Máu",
+            "image_name": "BodyArmor_1",
+            "price_golds": 60,
+            "price_diamonds": 0,
+            "rewards": 0,
+            "is_best_seller": false,
+            "is_featured": false
+        },
+        {
+            "id": "item_016",
+            "name": "Giáp Da",
+            "type": "Áo Giáp",
+            "rarity": 0,
+            "stats": {
+                "damage": 0,
+                "hp": 30,
+                "mp": 0
+            },
+            "description": "+30 Máu",
+            "image_name": "BodyArmor_2",
+            "price_golds": 200,
+            "price_diamonds": 0,
+            "rewards": 0,
+            "is_best_seller": false,
+            "is_featured": false
+        },
+        {
+            "id": "item_017",
+            "name": "Giáp Sắt",
+            "type": "Áo Giáp",
+            "rarity": 1,
+            "stats": {
+                "damage": 0,
+                "hp": 60,
+                "mp": 0
+            },
+            "description": "+60 Máu",
+            "image_name": "BodyArmor_4",
+            "price_golds": 500,
+            "price_diamonds": 0,
+            "rewards": 0,
+            "is_best_seller": false,
+            "is_featured": true
+        },
+        {
+            "id": "item_018",
+            "name": "Giáp Vàng",
+            "type": "Áo Giáp",
+            "rarity": 2,
+            "stats": {
+                "damage": 0,
+                "hp": 120,
+                "mp": 0
+            },
+            "description": "+120 Máu",
+            "image_name": "BodyArmor_7",
+            "price_golds": 0,
+            "price_diamonds": 40,
+            "rewards": 0,
+            "is_best_seller": false,
+            "is_featured": false
+        },
+        {
+            "id": "item_019",
+            "name": "Giáp Thánh",
+            "type": "Áo Giáp",
+            "rarity": 3,
+            "stats": {
+                "damage": 0,
+                "hp": 250,
+                "mp": 0
+            },
+            "description": "+250 Máu",
+            "image_name": "BodyArmor_10",
+            "price_golds": 0,
+            "price_diamonds": 150,
+            "rewards": 0,
             "is_best_seller": true,
             "is_featured": true
+        },
+        {
+            "id": "item_020",
+            "name": "Quần Vải",
+            "type": "Quần",
+            "rarity": 0,
+            "stats": {
+                "damage": 0,
+                "hp": 10,
+                "mp": 0
+            },
+            "description": "+10 Máu",
+            "image_name": "Pants_1",
+            "price_golds": 40,
+            "price_diamonds": 0,
+            "rewards": 0,
+            "is_best_seller": false,
+            "is_featured": false
+        },
+        {
+            "id": "item_021",
+            "name": "Quần Sắt",
+            "type": "Quần",
+            "rarity": 1,
+            "stats": {
+                "damage": 0,
+                "hp": 40,
+                "mp": 0
+            },
+            "description": "+40 Máu",
+            "image_name": "Pants_4",
+            "price_golds": 250,
+            "price_diamonds": 0,
+            "rewards": 0,
+            "is_best_seller": false,
+            "is_featured": false
+        },
+        {
+            "id": "item_022",
+            "name": "Quần Vàng",
+            "type": "Quần",
+            "rarity": 2,
+            "stats": {
+                "damage": 0,
+                "hp": 80,
+                "mp": 0
+            },
+            "description": "+80 Máu",
+            "image_name": "Pants_7",
+            "price_golds": 0,
+            "price_diamonds": 30,
+            "rewards": 0,
+            "is_best_seller": false,
+            "is_featured": true
+        },
+        {
+            "id": "item_023",
+            "name": "Quần Hoàng Gia",
+            "type": "Quần",
+            "rarity": 3,
+            "stats": {
+                "damage": 0,
+                "hp": 180,
+                "mp": 0
+            },
+            "description": "+180 Máu",
+            "image_name": "Pants_10",
+            "price_golds": 0,
+            "price_diamonds": 100,
+            "rewards": 0,
+            "is_best_seller": true,
+            "is_featured": false
+        },
+        {
+            "id": "item_024",
+            "name": "Giày Vải",
+            "type": "Giày",
+            "rarity": 0,
+            "stats": {
+                "damage": 0,
+                "hp": 0,
+                "mp": 10
+            },
+            "description": "+10 MP",
+            "image_name": "Pants_1",
+            "price_golds": 35,
+            "price_diamonds": 0,
+            "rewards": 0,
+            "is_best_seller": false,
+            "is_featured": false
+        },
+        {
+            "id": "item_025",
+            "name": "Giày Sắt",
+            "type": "Giày",
+            "rarity": 1,
+            "stats": {
+                "damage": 0,
+                "hp": 0,
+                "mp": 30
+            },
+            "description": "+30 MP",
+            "image_name": "Pants_4",
+            "price_golds": 220,
+            "price_diamonds": 0,
+            "rewards": 0,
+            "is_best_seller": false,
+            "is_featured": false
+        },
+        {
+            "id": "item_026",
+            "name": "Giày Vàng",
+            "type": "Giày",
+            "rarity": 2,
+            "stats": {
+                "damage": 0,
+                "hp": 0,
+                "mp": 70
+            },
+            "description": "+70 MP",
+            "image_name": "Pants_7",
+            "price_golds": 0,
+            "price_diamonds": 25,
+            "rewards": 0,
+            "is_best_seller": false,
+            "is_featured": true
+        },
+        {
+            "id": "item_027",
+            "name": "Giày Hoàng Gia",
+            "type": "Giày",
+            "rarity": 3,
+            "stats": {
+                "damage": 0,
+                "hp": 0,
+                "mp": 150
+            },
+            "description": "+150 MP",
+            "image_name": "Pants_10",
+            "price_golds": 0,
+            "price_diamonds": 90,
+            "rewards": 0,
+            "is_best_seller": true,
+            "is_featured": false
         }
     ]
 }
