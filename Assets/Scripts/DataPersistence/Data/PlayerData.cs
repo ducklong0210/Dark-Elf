@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 public class PlayerData
@@ -15,4 +16,18 @@ public class PlayerData
 
     public int level;
     public int diamons; // kim cương 
+    public int damage; // Sát thương cộng thêm từ trang bị shop
+
+    // Chỉ số gốc (Base stats)
+    public int hpMaxBase = 120;
+    public int mpMaxBase = 120;
+    public int damageBase = 0;
+
+    // Hệ thống túi đồ và trang bị mặc trên người
+    public List<string> ownedItemIds = new List<string>();
+    public string equippedWeaponId = "";
+    public string equippedHelmetId = "";
+    public string equippedArmorId = "";
+    public string equippedPantsId = "";
+    public string equippedShoesId = "";
 }

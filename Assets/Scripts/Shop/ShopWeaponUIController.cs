@@ -7,7 +7,7 @@ public class ShopWeaponUIController : MonoBehaviour
     
     public GameObject productItemPrefab;
     public Transform contentContainer;
-    public List<Sprite> shopSprites = new List<Sprite>();
+    // public List<Sprite> shopSprites = new List<Sprite>();
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -56,37 +56,38 @@ public class ShopWeaponUIController : MonoBehaviour
             bool showGem = product.price_diamonds > 0;
             bool showGold = product.price_golds > 0;
 
-            // Xử lý hiển thị Gem (Kim cương)
+            // Xử lý hiển thị các Icon tương ứng
             Transform gemIcon = UIText.instance.FindChildRecursive(itemUI.transform, "GemIcon");
             if (gemIcon != null) gemIcon.gameObject.SetActive(showGem);
 
-            Transform gemText = UIText.instance.FindChildRecursive(itemUI.transform, "PriceText");
-            if (gemText != null)
-            {
-                gemText.gameObject.SetActive(showGem);
-                if (showGem) UIText.instance.SetText(itemUI, "PriceText", product.price_diamonds.ToString("N0") + " Gem");
-            }
-
-            // Xử lý hiển thị Gold (Vàng)
             Transform goldIcon = UIText.instance.FindChildRecursive(itemUI.transform, "GoldIcon");
             if (goldIcon != null) goldIcon.gameObject.SetActive(showGold);
 
-            Transform goldText = UIText.instance.FindChildRecursive(itemUI.transform, "PriceText");
-            if (goldText != null)
+            // Xử lý hiển thị PriceText duy nhất
+            Transform priceTextTrans = UIText.instance.FindChildRecursive(itemUI.transform, "PriceText");
+            if (priceTextTrans != null)
             {
-                goldText.gameObject.SetActive(showGold);
-                if (showGold) UIText.instance.SetText(itemUI, "PriceText", product.price_golds.ToString("N0") + " Vàng");
+                bool hasPrice = showGem || showGold;
+                priceTextTrans.gameObject.SetActive(hasPrice);
+                if (hasPrice)
+                {
+                    if (showGem)
+                    {
+                        UIText.instance.SetText(itemUI, "PriceText", product.price_diamonds.ToString("N0") + " Gem");
+                    }
+                    else if (showGold)
+                    {
+                        UIText.instance.SetText(itemUI, "PriceText", product.price_golds.ToString("N0") + " Vàng");
+                    }
+                }
             }
             
             // Gán hiển thị độ hiếm (Rarity)
-            string rarityImageName = "rarity_" + product.rarity;
-            if (UIText.instance.FindComponentInChild<Image>(itemUI, "RarityImg") != null)
+            string rarityImageName = "Rarity_" + product.rarity;
+            Transform rarityParent = UIText.instance.FindChildRecursive(itemUI.transform, rarityImageName);
+            if (rarityParent != null)
             {
-                UIText.instance.SetImage(itemUI, "RarityImg", rarityImageName);
-            }
-            else if (UIText.instance.FindComponentInChild<Image>(itemUI, "Rarity") != null)
-            {
-                UIText.instance.SetImage(itemUI, "Rarity", rarityImageName);
+                rarityParent.gameObject.SetActive(true);
             }
 
             UIText.instance.SetImage(itemUI, "Icon", product.image_name);

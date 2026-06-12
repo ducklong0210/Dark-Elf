@@ -7,6 +7,7 @@ public class WeaponStats
 {
     public int damage;
     public int hp;
+    public int mp;
 }
 
 [System.Serializable]

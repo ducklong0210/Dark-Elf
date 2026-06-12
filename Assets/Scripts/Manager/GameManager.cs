@@ -47,6 +47,13 @@ public class GameManager : MonoBehaviour
 
     public void Update()
     {
+        if (SaveManager.instance.currentPlayerData != null)
+        {
+            if (coin != null)
+                coin.text = SaveManager.instance.currentPlayerData.coins.ToString();
+            if (diamon != null)
+                diamon.text = SaveManager.instance.currentPlayerData.diamons.ToString();
+        }
         GamePlay();
     }
 
@@ -152,7 +159,7 @@ public class GameManager : MonoBehaviour
         }
 
         Time.timeScale = 1f;
-        LevelManager.instance.LoadScene("Menu");
+        LevelManager.instance.LoadScene("MenuNew");
     }
 
     public void QuitGame()
@@ -178,17 +185,19 @@ public class GameManager : MonoBehaviour
 
     public void CoinAdd(int coinTxt)
     {
+        SaveManager.instance.currentPlayerData.coins = coinTxt;
         if (coin != null)
         {
-            coin.text = coinTxt.ToString();
+            coin.text = SaveManager.instance.currentPlayerData.coins.ToString();
         }
     }
     
     public void DiamonAdd(int diamonTxt)
     {
+        SaveManager.instance.currentPlayerData.diamons = diamonTxt;
         if (diamon != null)
         {
-            diamon.text = diamonTxt.ToString();
+            diamon.text = SaveManager.instance.currentPlayerData.diamons.ToString();
         }
     }
     
