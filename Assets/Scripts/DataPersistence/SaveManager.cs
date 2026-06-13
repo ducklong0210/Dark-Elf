@@ -4,17 +4,37 @@ using UnityEngine;
 
 public class SaveManager : MonoBehaviour
 {
-    public static SaveManager instance;
+    private static SaveManager _instance;
+    public static SaveManager instance
+    {
+        get
+        {
+            if (_instance == null)
+            {
+                _instance = FindAnyObjectByType<SaveManager>();
+                if (_instance == null)
+                {
+                    GameObject go = new GameObject("SaveManager");
+                    _instance = go.AddComponent<SaveManager>();
+                }
+            }
+            return _instance;
+        }
+        private set
+        {
+            _instance = value;
+        }
+    }
+    
 
     public PlayerData currentPlayerData;
-
     public string filePathData;
 
     void Awake()
     {
-        if (instance == null)
+        if (_instance == null)
         {
-            instance = this;
+            _instance = this;
             DontDestroyOnLoad(gameObject);
             filePathData = Application.persistentDataPath + "/PlayerSaveData.dat";
             LoadDataStart();
@@ -41,6 +61,19 @@ public class SaveManager : MonoBehaviour
         {
             string jsonData = File.ReadAllText(filePathData);
             currentPlayerData = JsonUtility.FromJson<PlayerData>(jsonData);
+            if (currentPlayerData == null)
+            {
+                currentPlayerData = new PlayerData();
+            }
+            if (currentPlayerData.ownedItemIds == null)
+            {
+                currentPlayerData.ownedItemIds = new List<string>();
+            }
+            if (currentPlayerData.equippedWeaponId == null) currentPlayerData.equippedWeaponId = "";
+            if (currentPlayerData.equippedHelmetId == null) currentPlayerData.equippedHelmetId = "";
+            if (currentPlayerData.equippedArmorId == null) currentPlayerData.equippedArmorId = "";
+            if (currentPlayerData.equippedPantsId == null) currentPlayerData.equippedPantsId = "";
+            if (currentPlayerData.equippedShoesId == null) currentPlayerData.equippedShoesId = "";
         }
         else
         {
@@ -55,7 +88,7 @@ public class SaveManager : MonoBehaviour
         currentPlayerData = new PlayerData();
         currentPlayerData.hpMaxBase = 120;
         currentPlayerData.mpMaxBase = 120;
-        currentPlayerData.damageBase = 0;
+        currentPlayerData.damageBase = 20;
 
         currentPlayerData.hpMax = currentPlayerData.hpMaxBase;
         currentPlayerData.mpMax = currentPlayerData.mpMaxBase;

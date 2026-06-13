@@ -4,28 +4,46 @@ using UnityEngine;
 
 public class WeaponShopManager : MonoBehaviour
 {
-    public static WeaponShopManager instance;
+    private static WeaponShopManager _instance;
+    public static WeaponShopManager instance
+    {
+        get
+        {
+            if (_instance == null)
+            {
+                _instance = FindAnyObjectByType<WeaponShopManager>();
+                if (_instance == null)
+                {
+                    GameObject go = new GameObject("WeaponShopManager");
+                    _instance = go.AddComponent<WeaponShopManager>();
+                }
+            }
+            return _instance;
+        }
+        private set
+        {
+            _instance = value;
+        }
+    }
 
     [Header("Products Configuration")]
     public List<WeaponShopProduct> products = new List<WeaponShopProduct>();
-    
     public string configFilePath;
 
     private void Awake()
     {
-        if (instance == null)
+        if (_instance == null)
         {
-            instance = this;
+            _instance = this;
             DontDestroyOnLoad(gameObject);
+            configFilePath = Path.Combine(Application.dataPath, "Data/shop_products.json");
+            LoadProducts();
         }
-        else
+        else if (_instance != this)
         {
             Destroy(gameObject);
             return;
         }
-
-        configFilePath = Path.Combine(Application.dataPath, "Data/shop_products.json");
-        LoadProducts();
     }
 
     private void LoadProducts()

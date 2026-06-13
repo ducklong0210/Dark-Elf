@@ -20,6 +20,20 @@ public class PlayerRunState : PlayerState
     {
         base.Update();
 
+        if (DashPressed)
+        {
+            DashPressed = false;
+            if (Time.time >= player.lastDashTime + player.dashCooldown)
+            {
+                stateMachine.ChangeState(player.dashState);
+                if (player.audioManager != null)
+                {
+                    player.audioManager.StopRunPlayer();
+                }
+                return;
+            }
+        }
+
         int xInput = Mathf.RoundToInt(player.moveInput.x);
         core.Movement.CheckIfShouldFlip(xInput);
         if (AttackPressed)
