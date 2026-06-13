@@ -32,6 +32,12 @@ public abstract class PlayerState : IState
         set => player.kickPressed = value;
     }
 
+    protected bool DashPressed
+    {
+        get => player.dashPressed;
+        set => player.dashPressed = value;
+    }
+
     public PlayerState(Player player, PlayerStateMachine stateMachine)
     {
         this.player = player;

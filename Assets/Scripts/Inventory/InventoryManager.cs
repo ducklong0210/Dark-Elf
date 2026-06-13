@@ -64,9 +64,6 @@ public class InventoryManager : MonoBehaviour
             case "Quần":
                 data.equippedPantsId = itemId;
                 break;
-            case "Giày":
-                data.equippedShoesId = itemId;
-                break;
             default:
                 Debug.LogWarning($"InventoryManager: Loại trang bị '{product.type}' không hợp lệ.");
                 return;
@@ -97,9 +94,6 @@ public class InventoryManager : MonoBehaviour
             case "Quần":
                 data.equippedPantsId = "";
                 break;
-            case "Giày":
-                data.equippedShoesId = "";
-                break;
             default:
                 Debug.LogWarning($"InventoryManager: Loại đồ '{slotType}' không hợp lệ.");
                 return;
@@ -115,7 +109,6 @@ public class InventoryManager : MonoBehaviour
     public void RecalculatePlayerStats()
     {
         if (SaveManager.instance == null || SaveManager.instance.currentPlayerData == null) return;
-
         PlayerData data = SaveManager.instance.currentPlayerData;
 
         // Bắt đầu từ chỉ số gốc
@@ -146,22 +139,51 @@ public class InventoryManager : MonoBehaviour
         addStatFromItem(data.equippedPantsId);
         addStatFromItem(data.equippedShoesId);
 
+        int oldHpMax = data.hpMax;
+        int oldMpMax = data.mpMax;
+
         // Gán chỉ số tối đa mới
         data.hpMax = totalHpMax;
         data.mpMax = totalMpMax;
         data.damage = totalDamage;
 
+        // Nếu max HP/MP tăng lên, cộng thêm phần chênh lệch vào HP/MP hiện tại
+        if (data.hpMax > oldHpMax)
+        {
+            data.currentHP += (data.hpMax - oldHpMax);
+        }
+        if (data.mpMax > oldMpMax)
+        {
+            data.currentMP += (data.mpMax - oldMpMax);
+        }
+
         // Đảm bảo HP và MP không vượt quá tối đa
         if (data.currentHP > data.hpMax) data.currentHP = data.hpMax;
+        if (data.currentHP < 0) data.currentHP = 0;
         if (data.currentMP > data.mpMax) data.currentMP = data.mpMax;
+        if (data.currentMP < 0) data.currentMP = 0;
 
         // Đồng bộ sang PlayerHealth hiện tại
         if (PlayerHealth.instance != null)
         {
+            if (data.hpMax > oldHpMax)
+            {
+                PlayerHealth.instance.currentHealthHP += (data.hpMax - oldHpMax);
+            }
+            if (data.mpMax > oldMpMax)
+            {
+                PlayerHealth.instance.currentHealthMP += (data.mpMax - oldMpMax);
+            }
+
             if (PlayerHealth.instance.currentHealthHP > data.hpMax)
                 PlayerHealth.instance.currentHealthHP = data.hpMax;
+            if (PlayerHealth.instance.currentHealthHP < 0)
+                PlayerHealth.instance.currentHealthHP = 0;
+
             if (PlayerHealth.instance.currentHealthMP > data.mpMax)
                 PlayerHealth.instance.currentHealthMP = data.mpMax;
+            if (PlayerHealth.instance.currentHealthMP < 0)
+                PlayerHealth.instance.currentHealthMP = 0;
 
             PlayerHealth.instance.UpdateUIHealth();
         }

@@ -21,7 +21,7 @@ public class PlayerData
     // Chỉ số gốc (Base stats)
     public int hpMaxBase = 120;
     public int mpMaxBase = 120;
-    public int damageBase = 0;
+    public int damageBase = 20;
 
     // Hệ thống túi đồ và trang bị mặc trên người
     public List<string> ownedItemIds = new List<string>();

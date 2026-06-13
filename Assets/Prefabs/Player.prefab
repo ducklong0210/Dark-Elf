@@ -576,6 +576,12 @@ MonoBehaviour:
   jumpGravity: 8
   fallGravity: 4
   CFXR: {fileID: 4553287630450876385, guid: d848462639b762c4cba48d8eb46de00e, type: 3}
+  dashPressed: 0
+  dashCooldown: 1
+  lastDashTime: -10
+  dashEffect: {fileID: 5871191759010906470, guid: 8c7a78d7b1a8a4d449b792a681829318, type: 3}
+  ghostMaterial: {fileID: 2100000, guid: 3ac028b8edbfc43a88a0c8290b4cfb39, type: 2}
+  dashDelaySeconds: 0.05
 --- !u!114 &2069554343110594179
 MonoBehaviour:
   m_ObjectHideFlags: 0

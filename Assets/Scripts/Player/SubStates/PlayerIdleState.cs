@@ -18,6 +18,16 @@ public class PlayerIdleState : PlayerState
     {
         base.Update();
         
+        if (DashPressed)
+        {
+            DashPressed = false;
+            if (Time.time >= player.lastDashTime + player.dashCooldown)
+            {
+                stateMachine.ChangeState(player.dashState);
+                return;
+            }
+        }
+
         if (AttackPressed )
         {
             AttackPressed = false;

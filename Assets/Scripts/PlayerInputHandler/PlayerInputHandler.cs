@@ -47,6 +47,15 @@ public class PlayerInputHandler : MonoBehaviour
         }
 
         JoyStickInput();
+
+        if (player != null && !IsInputBlocked())
+        {
+            if (Input.GetKeyDown(KeyCode.Q))
+            {
+                player.dashPressed = true;
+            }
+        }
+
         if (IsInputBlocked())
         {
             player.moveInput = Vector2.zero;
@@ -55,6 +64,7 @@ public class PlayerInputHandler : MonoBehaviour
             player.jumpReleased = true;
             player.attackPressed = false;
             player.kickPressed = false;
+            player.dashPressed = false;
         }
     }
 
@@ -253,5 +263,14 @@ public class PlayerInputHandler : MonoBehaviour
 
         if (IsInputBlocked()) return;
         player.kickPressed = true;
+    }
+
+    public void ClickBtnDash()
+    {
+        if (player == null) AssignPlayer();
+        if (player == null) return;
+
+        if (IsInputBlocked()) return;
+        player.dashPressed = true;
     }
 }

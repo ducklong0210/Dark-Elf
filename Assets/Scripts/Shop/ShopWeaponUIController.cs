@@ -32,17 +32,8 @@ public class ShopWeaponUIController : MonoBehaviour
 
     private void ShopWeapon()
     {
-        if (WeaponShopManager.instance == null)
-        {
-            WeaponShopManager.instance = FindAnyObjectByType<WeaponShopManager>();
-            if (WeaponShopManager.instance == null)
-            {
-                GameObject mangerGo = new GameObject("WeaponShopManager");
-                WeaponShopManager.instance =mangerGo.AddComponent<WeaponShopManager>();
-            }
-        }
-        
-        List<WeaponShopProduct> weaponShopProducts = WeaponShopManager.instance.products;
+        List<WeaponShopProduct> weaponShopProducts = WeaponShopManager.instance != null ? WeaponShopManager.instance.products : null;
+        if (weaponShopProducts == null) return;
 
         for (int i = 0; i < weaponShopProducts.Count; i++)
         {
