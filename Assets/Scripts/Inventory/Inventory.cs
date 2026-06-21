@@ -15,6 +15,7 @@ public class Inventory : MonoBehaviour
 
     [Header("Fixed Equipment Images (Drag & Drop)")]
     public Image weaponImage;
+
     public Image helmetImage;
     public Image bodyImage;
     public Image pantsImage;
@@ -48,6 +49,7 @@ public class Inventory : MonoBehaviour
     private string lastArmorId;
     private string lastPantsId;
     private string lastShoesId;
+    private bool initialDrawDone = false;
 
     void Update()
     {
@@ -62,27 +64,39 @@ public class Inventory : MonoBehaviour
         {
             textUpdateHP.text = currentHP + " / " + data.hpMax;
         }
+
         if (textUpdateMP != null)
         {
             textUpdateMP.text = currentMP + " / " + data.mpMax;
         }
+
         if (textUpdateDame != null)
         {
             textUpdateDame.text = data.damage.ToString();
         }
 
-        // Tự động vẽ lại hành trang nếu có thay đổi trang bị mặc trên người
+        bool hasProducts = WeaponShopManager.instance != null && WeaponShopManager.instance.products != null &&
+                           WeaponShopManager.instance.products.Count > 0;
+
+        // Tự động vẽ lại hành trang nếu có thay đổi trang bị mặc trên người hoặc chưa vẽ thành công lần đầu khi có dữ liệu
         if (data.equippedWeaponId != lastWeaponId ||
             data.equippedHelmetId != lastHelmetId ||
             data.equippedArmorId != lastArmorId ||
             data.equippedPantsId != lastPantsId ||
-            data.equippedShoesId != lastShoesId)
+            data.equippedShoesId != lastShoesId ||
+            (!initialDrawDone && hasProducts))
         {
             lastWeaponId = data.equippedWeaponId;
             lastHelmetId = data.equippedHelmetId;
             lastArmorId = data.equippedArmorId;
             lastPantsId = data.equippedPantsId;
             lastShoesId = data.equippedShoesId;
+
+            if (hasProducts)
+            {
+                initialDrawDone = true;
+            }
+
             ShowInventory();
         }
     }
@@ -99,7 +113,8 @@ public class Inventory : MonoBehaviour
         UpdateSlotImage(pantsImage, data.equippedPantsId, "Quần");
 
         // --- Cập nhật danh sách cuộn cũ làm Fallback ---
-        bool hasFixedImages = (weaponImage != null || helmetImage != null || bodyImage != null || pantsImage != null || shoesImage != null);
+        bool hasFixedImages = (weaponImage != null || helmetImage != null || bodyImage != null || pantsImage != null ||
+                               shoesImage != null);
 
         if (hasFixedImages)
         {
@@ -149,9 +164,10 @@ public class Inventory : MonoBehaviour
                     UIText.instance.SetImage(itemUI, "Icon", product.image_name);
 
                     UIText.instance.SetText(itemUI, "PriceText", "Tháo");
-                    
+
                     Button actionBtn = UIText.instance.FindComponentInChild<Button>(itemUI, "BuyButton");
-                    if (actionBtn == null) actionBtn = UIText.instance.FindComponentInChild<Button>(itemUI, "EquipButton");
+                    if (actionBtn == null)
+                        actionBtn = UIText.instance.FindComponentInChild<Button>(itemUI, "EquipButton");
                     if (actionBtn == null) actionBtn = itemUI.GetComponentInChildren<Button>();
 
                     if (actionBtn != null)
@@ -180,7 +196,7 @@ public class Inventory : MonoBehaviour
                 {
                     UIText.instance.SetText(itemUI, "NameText", $"{slot.slotName}: Trống");
                     UIText.instance.SetText(itemUI, "DescText", "Chưa trang bị vật phẩm.");
-                    
+
                     Transform iconTrans = UIText.instance.FindChildRecursive(itemUI.transform, "Icon");
                     if (iconTrans != null)
                     {
@@ -189,7 +205,8 @@ public class Inventory : MonoBehaviour
                     }
 
                     Button actionBtn = UIText.instance.FindComponentInChild<Button>(itemUI, "BuyButton");
-                    if (actionBtn == null) actionBtn = UIText.instance.FindComponentInChild<Button>(itemUI, "EquipButton");
+                    if (actionBtn == null)
+                        actionBtn = UIText.instance.FindComponentInChild<Button>(itemUI, "EquipButton");
                     if (actionBtn == null) actionBtn = itemUI.GetComponentInChildren<Button>();
 
                     if (actionBtn != null) actionBtn.gameObject.SetActive(false);
@@ -214,7 +231,8 @@ public class Inventory : MonoBehaviour
         if (slotImage == null) return;
 
         WeaponShopProduct product = null;
-        if (!string.IsNullOrEmpty(equippedId) && WeaponShopManager.instance != null && WeaponShopManager.instance.products != null)
+        if (!string.IsNullOrEmpty(equippedId) && WeaponShopManager.instance != null &&
+            WeaponShopManager.instance.products != null)
         {
             product = WeaponShopManager.instance.products.Find(p => p.id == equippedId);
         }
@@ -227,7 +245,7 @@ public class Inventory : MonoBehaviour
             {
                 slotImage.sprite = loadedSprite;
                 slotImage.gameObject.SetActive(true);
-                
+
                 Color c = slotImage.color;
                 c.a = 1f; // Hiện rõ ảnh trang bị
                 slotImage.color = c;

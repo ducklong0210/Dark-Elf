@@ -16,6 +16,7 @@ MonoBehaviour:
   attackDame: 50
   knocknackAngle: {x: 1, y: 0.8}
   knockbackStrength: 15
+  attackCoolDown: 0.3
   whatIsPlayer:
     serializedVersion: 2
     m_Bits: 256

@@ -51,7 +51,7 @@ public class BagManager : MonoBehaviour
             }
         }
     }
-    
+
     // kiểm tra xem có đồ chưa
     public bool HasItem(string itemId)
     {
@@ -60,6 +60,7 @@ public class BagManager : MonoBehaviour
             return SaveManager.instance.currentPlayerData.ownedItemIds != null &&
                    SaveManager.instance.currentPlayerData.ownedItemIds.Contains(itemId);
         }
+
         return false;
     }
 }

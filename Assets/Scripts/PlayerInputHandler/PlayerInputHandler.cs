@@ -70,15 +70,15 @@ public class PlayerInputHandler : MonoBehaviour
 
     private bool IsInputBlocked()
     {
-        if (TutorialManager.instance != null && 
-            TutorialManager.instance.tutorialPanel != null && 
+        if (TutorialManager.instance != null &&
+            TutorialManager.instance.tutorialPanel != null &&
             TutorialManager.instance.tutorialPanel.activeSelf)
         {
             return true;
         }
 
-        if (LevelManager.instance != null && 
-            LevelManager.instance.fadeCanvasGroup != null && 
+        if (LevelManager.instance != null &&
+            LevelManager.instance.fadeCanvasGroup != null &&
             LevelManager.instance.fadeCanvasGroup.gameObject.activeSelf)
         {
             return true;
@@ -170,6 +170,7 @@ public class PlayerInputHandler : MonoBehaviour
             player.moveInput = Vector2.zero;
             return;
         }
+
         player.moveInput = inputValue.Get<Vector2>();
     }
 
@@ -184,6 +185,7 @@ public class PlayerInputHandler : MonoBehaviour
             player.jumpReleased = true;
             return;
         }
+
         if (inputValue.isPressed)
         {
             player.jumpPressed = true;
@@ -206,6 +208,7 @@ public class PlayerInputHandler : MonoBehaviour
             player.attackPressed = false;
             return;
         }
+
         if (inputValue.isPressed)
         {
             player.attackPressed = true;
@@ -226,6 +229,7 @@ public class PlayerInputHandler : MonoBehaviour
             player.kickPressed = false;
             return;
         }
+
         if (inputValue.isPressed)
         {
             player.kickPressed = true;

@@ -12,7 +12,8 @@ public class PlayerKickState : PlayerState
         base.Enter();
         KickPressed = false;
         isAbilityDone = false;
-        anim.SetBool("isKicking", true);
+        anim.SetTrigger("isKicking"); 
+ 
     }
 
     public override void Update()
@@ -20,6 +21,21 @@ public class PlayerKickState : PlayerState
         base.Update();
 
         if (!isAbilityDone) return;
+
+        if (JumpPressed && core.CollisionSenses.Ground)
+        {
+            JumpPressed = false;
+            stateMachine.ChangeState(player.jumpState);
+            return;
+        }
+
+        if (DashPressed && Time.time >= player.lastDashTime + player.dashCooldown)
+        {
+            DashPressed = false;
+            stateMachine.ChangeState(player.dashState);
+            return;
+        }
+
         if (KickPressed)
         {
             KickPressed = false;
@@ -53,7 +69,7 @@ public class PlayerKickState : PlayerState
     public override void Exit()
     {
         base.Exit();
-        anim.SetBool("isKicking", false);
+        
     }
 
     public override void AnimationFinishTrigger()

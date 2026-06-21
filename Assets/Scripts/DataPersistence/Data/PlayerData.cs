@@ -3,11 +3,11 @@ using UnityEngine;
 
 public class PlayerData
 {
-    public int currentHP; // máu hiện tại
-    public int currentMP;
-    public int hpMax;
-    public int mpMax;
-    public int coins;
+    public int currentHP = 120; // máu hiện tại
+    public int currentMP = 120;
+    public int hpMax = 120;
+    public int mpMax = 120;
+    public int coins = 20;
 
     // vị trí player
     public float x;
@@ -15,8 +15,8 @@ public class PlayerData
     public float z;
 
     public int level;
-    public int diamons; // kim cương 
-    public int damage; // Sát thương cộng thêm từ trang bị shop
+    public int diamons = 10; // kim cương 
+    public int damage = 20; // Sát thương cộng thêm từ trang bị shop
 
     // Chỉ số gốc (Base stats)
     public int hpMaxBase = 120;

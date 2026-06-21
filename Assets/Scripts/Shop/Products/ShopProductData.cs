@@ -24,7 +24,7 @@ public class WeaponShopProduct
     public int price_golds;
     public int rewards;
     public bool is_best_seller; // Bán nhiều nhất
-    public bool is_featured;    // Nổi bật
+    public bool is_featured; // Nổi bật
 }
 
 [System.Serializable]
@@ -43,7 +43,7 @@ public class DiamondShopProduct
     public int price_vnd;
     public int diamond_reward;
     public bool is_best_seller; // Bán nhiều nhất
-    public bool is_featured;    // Nổi bật
+    public bool is_featured; // Nổi bật
 }
 
 [System.Serializable]
@@ -62,7 +62,7 @@ public class GoldShopProduct
     public int price_diamonds;
     public int gold_reward;
     public bool is_best_seller; // Bán nhiều nhất
-    public bool is_featured;    // Nổi bật
+    public bool is_featured; // Nổi bật
 }
 
 [System.Serializable]

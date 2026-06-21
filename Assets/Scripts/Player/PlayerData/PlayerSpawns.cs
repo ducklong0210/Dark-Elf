@@ -9,14 +9,23 @@ public class PlayerSpawns : MonoBehaviour
     void Start()
     {
         SpawnPlayer();
-        
-        if (CoinManager.instance != null && SaveManager.instance != null && SaveManager.instance.currentPlayerData != null)
+
+        if (CoinManager.instance != null && SaveManager.instance != null &&
+            SaveManager.instance.currentPlayerData != null)
         {
             CoinManager.instance.SetCoin(SaveManager.instance.currentPlayerData.coins);
         }
-        if (DiamonManager.instance != null && SaveManager.instance != null && SaveManager.instance.currentPlayerData != null)
+
+        if (DiamonManager.instance != null && SaveManager.instance != null &&
+            SaveManager.instance.currentPlayerData != null)
         {
             DiamonManager.instance.SetDiamon(SaveManager.instance.currentPlayerData.diamons);
+        }
+
+        // lưu data khi vừa vô map
+        if (Player.instance != null && SaveManager.instance != null)
+        {
+            Player.instance.SaveDataPlayer();
         }
     }
 
@@ -30,18 +39,21 @@ public class PlayerSpawns : MonoBehaviour
         {
             string targetID = LevelManager.instance.targetSpawnPointID;
             SpawnPoint[] spawnPoints = FindObjectsOfType<SpawnPoint>(true);
-            
-            Debug.Log("PlayerSpawns: Đang tìm SpawnPoint có ID = '" + targetID + "'. Tổng số SpawnPoint trong scene: " + spawnPoints.Length);
+
+            Debug.Log("PlayerSpawns: Đang tìm SpawnPoint có ID = '" + targetID + "'. Tổng số SpawnPoint trong scene: " +
+                      spawnPoints.Length);
             foreach (SpawnPoint sp in spawnPoints)
             {
                 if (sp != null)
                 {
-                    Debug.Log("- Tìm thấy SpawnPoint: GameObject='" + sp.gameObject.name + "', ID='" + sp.spawnPointID + "'");
+                    Debug.Log("- Tìm thấy SpawnPoint: GameObject='" + sp.gameObject.name + "', ID='" + sp.spawnPointID +
+                              "'");
                     if (sp.spawnPointID == targetID)
                     {
                         spawnPosition = sp.transform.position;
                         spawnedAtPoint = true;
-                        Debug.Log("--> Khớp thành công! Dịch chuyển Player tới: " + targetID + " tại vị trí: " + spawnPosition);
+                        Debug.Log("--> Khớp thành công! Dịch chuyển Player tới: " + targetID + " tại vị trí: " +
+                                  spawnPosition);
                         break;
                     }
                 }
@@ -89,15 +101,18 @@ public class PlayerSpawns : MonoBehaviour
                 Player.instance.rb.position = spawnPosition;
                 Player.instance.rb.linearVelocity = Vector2.zero;
             }
-            
+
             // Dịch chuyển Transform
             Player.instance.transform.position = spawnPosition;
-            
+
             // Buộc Unity đồng bộ hóa tọa độ vật lý ngay lập tức
             Physics2D.SyncTransforms();
-            
+
             player = Player.instance.gameObject;
             Debug.Log("Dịch chuyển Player hiện tại tới vị trí spawn: " + spawnPosition);
+
+            // reset trạng thái player cũ
+            Player.instance.ResetPlayerState();
         }
         else
         {

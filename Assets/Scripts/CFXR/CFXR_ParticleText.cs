@@ -16,26 +16,23 @@ namespace CartoonFX
     public class CFXR_ParticleText : MonoBehaviour
     {
         [Header("Dynamic")]
-        [Tooltip("Allow changing the text at runtime with the 'UpdateText' method. If disabled, this script will be excluded from the build.")]
+        [Tooltip(
+            "Allow changing the text at runtime with the 'UpdateText' method. If disabled, this script will be excluded from the build.")]
         public bool isDynamic;
 
-        [Header("Text")]
-        [SerializeField] string text;
+        [Header("Text")] [SerializeField] string text;
         [SerializeField] float size = 1f;
         [SerializeField] float letterSpacing = 0.44f;
 
-        [Header("Colors")]
-        [SerializeField] Color backgroundColor = new Color(0, 0, 0, 1);
+        [Header("Colors")] [SerializeField] Color backgroundColor = new Color(0, 0, 0, 1);
         [SerializeField] Color color1 = new Color(1, 1, 1, 1);
         [SerializeField] Color color2 = new Color(0, 0, 1, 1);
 
-        [Header("Delay")]
-        [SerializeField] float delay = 0.05f;
+        [Header("Delay")] [SerializeField] float delay = 0.05f;
         [SerializeField] bool cumulativeDelay = false;
         [Range(0f, 2f)] [SerializeField] float compensateLifetime = 0;
 
-        [Header("Misc")]
-        [SerializeField] float lifetimeMultiplier = 1f;
+        [Header("Misc")] [SerializeField] float lifetimeMultiplier = 1f;
         [Range(-90f, 90f)] [SerializeField] float rotation = -5f;
         [SerializeField] float sortingFudgeOffset = 0.1f;
 #pragma warning disable 0649
@@ -108,10 +105,13 @@ namespace CartoonFX
         {
             if (isDynamic && this.transform.childCount == 0)
             {
-                throw new System.Exception("[CFXR_ParticleText] A disabled GameObject with a ParticleSystem component is required as the first child when 'isDyanmic' is enabled, so that its settings can be used as a base for the generated characters.");
+                throw new System.Exception(
+                    "[CFXR_ParticleText] A disabled GameObject with a ParticleSystem component is required as the first child when 'isDyanmic' is enabled, so that its settings can be used as a base for the generated characters.");
             }
 
-            var ps = isDynamic ? this.transform.GetChild(0).GetComponent<ParticleSystem>() : this.GetComponent<ParticleSystem>();
+            var ps = isDynamic
+                ? this.transform.GetChild(0).GetComponent<ParticleSystem>()
+                : this.GetComponent<ParticleSystem>();
             var main = ps.main;
             baseLifetime = main.startLifetime.constant;
             baseScaleX = main.startSizeXMultiplier;
@@ -142,7 +142,8 @@ namespace CartoonFX
 
             var prefabInstanceStatus = PrefabUtility.GetPrefabInstanceStatus(this);
             var prefabAssetType = PrefabUtility.GetPrefabAssetType(this);
-            if (!(prefabInstanceStatus == PrefabInstanceStatus.NotAPrefab && prefabAssetType == PrefabAssetType.NotAPrefab))
+            if (!(prefabInstanceStatus == PrefabInstanceStatus.NotAPrefab &&
+                  prefabAssetType == PrefabAssetType.NotAPrefab))
             {
                 return;
             }
@@ -155,7 +156,8 @@ namespace CartoonFX
 
             if (Application.isPlaying && !isDynamic)
             {
-                throw new System.Exception("[CFXR_ParticleText] You cannot update the text at runtime if it's not marked as dynamic.");
+                throw new System.Exception(
+                    "[CFXR_ParticleText] You cannot update the text at runtime if it's not marked as dynamic.");
             }
 
             if (newText != null)
@@ -176,7 +178,9 @@ namespace CartoonFX
                     if (char.IsWhiteSpace(c)) continue;
                     if (font.CharSequence.IndexOf(c) < 0)
                     {
-                        throw new System.Exception("[CFXR_ParticleText] Invalid character supplied for the dynamic text: '" + c + "'\nThe allowed characters from the selected font are: " + font.CharSequence);
+                        throw new System.Exception(
+                            "[CFXR_ParticleText] Invalid character supplied for the dynamic text: '" + c +
+                            "'\nThe allowed characters from the selected font are: " + font.CharSequence);
                     }
                 }
 
@@ -196,7 +200,8 @@ namespace CartoonFX
 
             if (this.transform.childCount == 0)
             {
-                throw new System.Exception("[CFXR_ParticleText] A disabled GameObject with a ParticleSystem component is required as the first child when 'isDyanmic' is enabled, so that its settings can be used as a base for the generated characters.");
+                throw new System.Exception(
+                    "[CFXR_ParticleText] A disabled GameObject with a ParticleSystem component is required as the first child when 'isDyanmic' is enabled, so that its settings can be used as a base for the generated characters.");
             }
 
             // process text and calculate total width offset
@@ -219,7 +224,8 @@ namespace CartoonFX
                     {
                         int index = font.CharSequence.IndexOf(text[i]);
                         var sprite = font.CharSprites[index];
-                        float charWidth = sprite.rect.width + font.CharKerningOffsets[index].post + font.CharKerningOffsets[index].pre;
+                        float charWidth = sprite.rect.width + font.CharKerningOffsets[index].post +
+                                          font.CharKerningOffsets[index].pre;
                         totalWidth += (charWidth * 0.01f + letterSpacing) * size;
                     }
                 }
@@ -248,7 +254,9 @@ namespace CartoonFX
             if (charCount > 0)
             {
                 // calculate needed instances
-                int childCount = this.transform.childCount - (isDynamic ? 1 : 0); // first one is the particle source and always deactivated
+                int childCount =
+                    this.transform.childCount -
+                    (isDynamic ? 1 : 0); // first one is the particle source and always deactivated
                 if (childCount < charCount)
                 {
                     // instantiate new letter GameObjects if needed
@@ -328,7 +336,8 @@ namespace CartoonFX
                         if (cumulativeDelay)
                         {
                             mainModule.startDelay = delay * i;
-                            mainModule.startLifetime = Mathf.LerpUnclamped(baseLifetime, baseLifetime + (delay * (text.Length - i)), compensateLifetime / lifetimeMultiplier);
+                            mainModule.startLifetime = Mathf.LerpUnclamped(baseLifetime,
+                                baseLifetime + (delay * (text.Length - i)), compensateLifetime / lifetimeMultiplier);
                         }
                         else
                         {
@@ -376,18 +385,22 @@ namespace CartoonFX
     {
         CFXR_ParticleText CastTarget
         {
-            get { return (CFXR_ParticleText) this.target; }
+            get { return (CFXR_ParticleText)this.target; }
         }
 
-        GUIContent GUIContent_AutoUpdateToggle = new GUIContent("Auto-update", "Automatically regenerate the text when a property is changed.");
-        GUIContent GUIContent_UpdateTextButton = new GUIContent(" Update Text ", "Regenerate the text and create new letter GameObjects if needed.");
+        GUIContent GUIContent_AutoUpdateToggle = new GUIContent("Auto-update",
+            "Automatically regenerate the text when a property is changed.");
+
+        GUIContent GUIContent_UpdateTextButton = new GUIContent(" Update Text ",
+            "Regenerate the text and create new letter GameObjects if needed.");
 
         public override void OnInspectorGUI()
         {
             var prefab = PrefabUtility.GetPrefabInstanceStatus(target);
             if (prefab != PrefabInstanceStatus.NotAPrefab)
             {
-                EditorGUILayout.HelpBox("Cartoon FX Particle Text doesn't work on Prefab Instances, as it needs to destroy/create children GameObjects.\nYou can right-click on the object, and select \"Unpack Prefab\" to make it an independent Game Object.",
+                EditorGUILayout.HelpBox(
+                    "Cartoon FX Particle Text doesn't work on Prefab Instances, as it needs to destroy/create children GameObjects.\nYou can right-click on the object, and select \"Unpack Prefab\" to make it an independent Game Object.",
                     MessageType.Warning);
                 return;
             }
@@ -401,7 +414,8 @@ namespace CartoonFX
             GUILayout.BeginHorizontal();
             {
                 GUILayout.FlexibleSpace();
-                autoUpdateBool.boolValue = GUILayout.Toggle(autoUpdateBool.boolValue, GUIContent_AutoUpdateToggle, GUILayout.Height(30));
+                autoUpdateBool.boolValue = GUILayout.Toggle(autoUpdateBool.boolValue, GUIContent_AutoUpdateToggle,
+                    GUILayout.Height(30));
                 if (GUILayout.Button(GUIContent_UpdateTextButton, GUILayout.Height(30)))
                 {
                     CastTarget.UpdateText(null);

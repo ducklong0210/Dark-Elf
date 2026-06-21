@@ -5,6 +5,7 @@ using UnityEngine;
 public class SaveManager : MonoBehaviour
 {
     private static SaveManager _instance;
+
     public static SaveManager instance
     {
         get
@@ -18,14 +19,12 @@ public class SaveManager : MonoBehaviour
                     _instance = go.AddComponent<SaveManager>();
                 }
             }
+
             return _instance;
         }
-        private set
-        {
-            _instance = value;
-        }
+        private set { _instance = value; }
     }
-    
+
 
     public PlayerData currentPlayerData;
     public string filePathData;
@@ -65,10 +64,12 @@ public class SaveManager : MonoBehaviour
             {
                 currentPlayerData = new PlayerData();
             }
+
             if (currentPlayerData.ownedItemIds == null)
             {
                 currentPlayerData.ownedItemIds = new List<string>();
             }
+
             if (currentPlayerData.equippedWeaponId == null) currentPlayerData.equippedWeaponId = "";
             if (currentPlayerData.equippedHelmetId == null) currentPlayerData.equippedHelmetId = "";
             if (currentPlayerData.equippedArmorId == null) currentPlayerData.equippedArmorId = "";
@@ -110,16 +111,30 @@ public class SaveManager : MonoBehaviour
         currentPlayerData.y = 1f;
         currentPlayerData.z = 0f;
 
+        // Lưu dữ liệu nhân vật mới xuống ổ cứng ngay lập tức
+        SavePlayerData();
+
         LevelManager.instance.LoadScene("MapMain");
     }
 
     public void SavePlayerData()
     {
+        if (currentPlayerData != null && currentPlayerData.currentHP <= 0)
+        {
+            Debug.LogWarning("Không lưu khi nv die");
+            return;
+        }
+
         // chuyển data thành chuổi json
         string data = JsonUtility.ToJson(currentPlayerData);
         // Ghi chuỗi vào ổ cứng
         File.WriteAllText(filePathData, data);
         Debug.Log(" Viết data vào game " + data);
+    }
+
+    public void LoadPlayerDataInMemory()
+    {
+        LoadDataStart();
     }
 
     public void LoadPlayerData()

@@ -17,6 +17,13 @@ public class CoinCollision : MonoBehaviour
         {
             vfxmusicSource.PlaySFX(vfxmusicSource.coinClip);
             CoinManager.instance.IncrementCoin();
+
+            // Cộng điểm khi ăn đồng xu thông qua MapManager
+            if (MapManager.instance != null)
+            {
+                MapManager.instance.CoinCollected();
+            }
+
             Debug.Log("Coin Collision");
             Destroy(gameObject);
         }

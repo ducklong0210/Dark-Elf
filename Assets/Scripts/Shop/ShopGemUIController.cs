@@ -5,13 +5,11 @@ using TMPro;
 
 public class ShopGemUIController : MonoBehaviour
 {
-    [Header("UI Templates")]
-    public GameObject productItemPrefab;
+    [Header("UI Templates")] public GameObject productItemPrefab;
     public Transform contentContainer;
     public List<Sprite> shopSprites = new List<Sprite>();
-    
-    [Header("Shop State")]
-    public bool showDiamondShopOnStart = true; // shop gem hay shop gold
+
+    [Header("Shop State")] public bool showDiamondShopOnStart = true; // shop gem hay shop gold
 
     private void Start()
     {
@@ -71,7 +69,7 @@ public class ShopGemUIController : MonoBehaviour
 
             // Gán Ảnh
             UIText.instance.SetImage(itemUI, "Icon", product.image_name);
-            
+
             // Gán hiển thị Nổi bật / Bán chạy
             UIText.instance.SetBadgeActive(itemUI, "BestSeller", product.is_best_seller);
             UIText.instance.SetBadgeActive(itemUI, "Featured", product.is_featured);
@@ -80,10 +78,7 @@ public class ShopGemUIController : MonoBehaviour
             if (buyBtn != null)
             {
                 buyBtn.onClick.RemoveAllListeners();
-                buyBtn.onClick.AddListener(() =>
-                {
-                    DiamondShopManager.instance.BuyDiamondPack(product.id);
-                });
+                buyBtn.onClick.AddListener(() => { DiamondShopManager.instance.BuyDiamondPack(product.id); });
             }
         }
     }
@@ -128,13 +123,8 @@ public class ShopGemUIController : MonoBehaviour
             if (buyBtn != null)
             {
                 buyBtn.onClick.RemoveAllListeners();
-                buyBtn.onClick.AddListener(() =>
-                {
-                    GoldShopManager.instance.BuyGoldPack(product.id);
-                });
+                buyBtn.onClick.AddListener(() => { GoldShopManager.instance.BuyGoldPack(product.id); });
             }
         }
     }
-
-    
 }

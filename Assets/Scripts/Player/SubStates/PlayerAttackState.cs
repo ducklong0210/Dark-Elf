@@ -23,27 +23,27 @@ public class PlayerAttackState : PlayerState
         setVelocity = false;
         shouldCheckFlip = true;
         AttackPressed = false;
+            anim.SetBool("isAttacking", true);
 
         // Kích hoạt vũ khí
         weapon.EnterWeapon();
         // Tắt animation chạy (nếu đang bật từ RunState)
-        anim.SetBool("isRunning", false);
+        // anim.SetBool("isRunning", false);
         // Kiểm tra đầu vào di chuyển 
-        if (Mathf.Abs(player.moveInput.x) > 0.1f)
-        {
-            //di chuyển ->  tấn công dạng chạy tấn công
-            isRunningAttack = true;
-            anim.SetBool("isAttacking", false);
-            anim.SetBool("isRunningAttack", true);
-        }
-        else
-        {
-            // Đứng yên → Normal Attack
-            core.Movement.SetVelocityX(0f);
-            isRunningAttack = false;
-            anim.SetBool("isRunningAttack", false);
-            anim.SetBool("isAttacking", true);
-        }
+        // if (Mathf.Abs(player.moveInput.x) > 0.1f)
+        // {
+        //     //di chuyển ->  tấn công dạng chạy tấn công
+        //     isRunningAttack = true;
+            // anim.SetBool("isRunningAttack", true);
+        // }
+        // else
+        // {
+        //     // Đứng yên → Normal Attack
+        //     core.Movement.SetVelocityX(0f);
+        //     isRunningAttack = false;
+        //     anim.SetBool("isRunningAttack", false);
+        //     anim.SetBool("isAttacking", true);
+        // }
 
         if (player.audioManager != null)
         {
@@ -116,7 +116,7 @@ public class PlayerAttackState : PlayerState
         base.Exit();
         // Reset cả 2 animation bool khi thoát
         anim.SetBool("isAttacking", false);
-        anim.SetBool("isRunningAttack", false);
+        // anim.SetBool("isRunningAttack", false);
         weapon.ExitWeapon();
     }
 

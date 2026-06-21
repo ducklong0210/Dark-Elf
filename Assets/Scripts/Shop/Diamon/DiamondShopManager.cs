@@ -7,8 +7,7 @@ public class DiamondShopManager : MonoBehaviour
 {
     public static DiamondShopManager instance;
 
-    [Header("Products Configuration")]
-    public List<DiamondShopProduct> products = new List<DiamondShopProduct>();
+    [Header("Products Configuration")] public List<DiamondShopProduct> products = new List<DiamondShopProduct>();
 
     private string configFilePath;
 
@@ -31,26 +30,27 @@ public class DiamondShopManager : MonoBehaviour
 
     private void LoadProducts()
     {
-        if (File.Exists(configFilePath))
+        try
         {
-            try
+            TextAsset jsonAsset = Resources.Load<TextAsset>("Data/diamond_shop_products");
+            if (jsonAsset != null)
             {
-                string jsonText = File.ReadAllText(configFilePath);
-                DiamondShopListWrapper wrapper = JsonUtility.FromJson<DiamondShopListWrapper>(jsonText);
+                DiamondShopListWrapper wrapper = JsonUtility.FromJson<DiamondShopListWrapper>(jsonAsset.text);
                 if (wrapper != null && wrapper.products != null)
                 {
                     products = wrapper.products;
-                    Debug.Log("DiamondShopManager: Nạp danh sách gói Kim Cương thành công! Tổng số gói: " + products.Count);
+                    Debug.Log("DiamondShopManager: Nạp danh sách gói Kim Cương thành công! Tổng số gói: " +
+                              products.Count);
                 }
             }
-            catch (System.Exception e)
+            else
             {
-                Debug.LogError("DiamondShopManager: Lỗi khi đọc file JSON: " + e.Message);
+                Debug.LogError("DiamondShopManager: Không tìm thấy file cấu hình trong Resources tại: Data/diamond_shop_products");
             }
         }
-        else
+        catch (System.Exception e)
         {
-            Debug.LogError("DiamondShopManager: Không tìm thấy file cấu hình tại: " + configFilePath);
+            Debug.LogError("DiamondShopManager: Lỗi khi đọc file JSON từ Resources: " + e.Message);
         }
     }
 
@@ -80,7 +80,8 @@ public class DiamondShopManager : MonoBehaviour
                 DiamonManager.instance.SetDiamon(newDiamonds);
             }
 
-            Debug.Log("DiamondShopManager: Nạp thành công! Đã cộng " + product.diamond_reward + " Kim Cương. Tổng số Kim Cương hiện tại: " + newDiamonds);
+            Debug.Log("DiamondShopManager: Nạp thành công! Đã cộng " + product.diamond_reward +
+                      " Kim Cương. Tổng số Kim Cương hiện tại: " + newDiamonds);
         }
         else
         {

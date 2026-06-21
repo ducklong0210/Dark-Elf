@@ -15,6 +15,7 @@ public class PlayerDeathState : PlayerState
         {
             player.audioManager.PlaySFX(player.audioManager.playerDeathClip);
         }
+
         if (GameManager.instance != null)
         {
             GameManager.instance.ShowOver();

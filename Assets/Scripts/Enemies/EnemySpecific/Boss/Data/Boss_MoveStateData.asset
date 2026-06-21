@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3dd0b0c3e474f5e488dcc9c7e2049761, type: 3}
   m_Name: Boss_MoveStateData
   m_EditorClassIdentifier: Assembly-CSharp::D_MoveState
-  movementSpeed: 4
+  movementSpeed: 6
   moveDistance: 8

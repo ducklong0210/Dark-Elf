@@ -4,7 +4,6 @@ using UnityEngine.SceneManagement;
 
 public class SceneTransitionState : IState
 {
-    
     private string targetSceneName;
     private string nextStateName;
     private bool isLoadingComplete;
@@ -19,13 +18,7 @@ public class SceneTransitionState : IState
     public void Enter()
     {
         isLoadingComplete = false;
-        
-        // 1. Khóa Input của Player để tránh bấm bậy khi đang load
-        // InputManager.instance.ToggleInput(false);
 
-        // 2. Kích hoạt hiệu ứng Fade Out thông qua UI Manager của bạn
-        // UIManager.Instance.FadeOut(() => StartLoading()); 
-        
         // Hoặc chạy thẳng Coroutine thông qua một GameManager/MonoBehaviour trung gian
         GameManager.instance.StartCoroutine(LoadSceneAsyncRoutine());
     }
@@ -35,18 +28,17 @@ public class SceneTransitionState : IState
         // Nếu dùng FSM thuần Update, bạn có thể kiểm tra điều kiện chuyển state tại đây
         if (isLoadingComplete)
         {
-            // Chuyển FSM sang trạng thái tiếp theo (ví dụ: GameplayState)
             // StateMachine.ChangeState(nextStateName);
         }
     }
 
     public void FixedUpdate()
     {
-        
     }
+
     private IEnumerator LoadSceneAsyncRoutine()
     {
-        // Chờ hiệu ứng Fade Out của UI chạy xong (Ví dụ: 1 giây)
+        // Chờ hiệu ứng Fade Out của UI chạy xong
         yield return new WaitForSeconds(1.0f);
 
         // Bắt đầu load ngầm
@@ -64,6 +56,7 @@ public class SceneTransitionState : IState
                 // Cho phép kích hoạt scene
                 asyncLoad.allowSceneActivation = true;
             }
+
             yield return null;
         }
 
@@ -73,10 +66,10 @@ public class SceneTransitionState : IState
 
     public void Exit()
     {
-        // 1. Chạy hiệu ứng Fade In mở màn hình ra
-        // UIManager.Instance.FadeIn();
+        //Chạy hiệu ứng Fade In mở màn hình ra
+        // UIManager.instance.FadeIn();
 
-        // 2. Mở lại Input cho người chơi
+        // Mở lại Input cho người chơi
         // InputManager.Instance.ToggleInput(true);
     }
 }

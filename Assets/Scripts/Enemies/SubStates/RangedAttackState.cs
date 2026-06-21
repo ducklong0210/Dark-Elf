@@ -27,6 +27,7 @@ public class RangedAttackState : AttackState
     public override void Update()
     {
         base.Update();
+        attackCoolDown = stateData.attackCoolDown;
     }
 
     public override void FinishAttack()

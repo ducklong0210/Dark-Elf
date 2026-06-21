@@ -4,8 +4,7 @@ using UnityEngine;
 public class TutorialManager : MonoBehaviour
 {
     public static TutorialManager instance;
-    [Header("UI Panels")]
-    public GameObject tutorialPanel; // Panel tổng chứa toàn bộ tutorial
+    [Header("UI Panels")] public GameObject tutorialPanel; // Panel tổng chứa toàn bộ tutorial
     [SerializeField] private List<GameObject> tutorialSteps; // Danh sách các bước hướng dẫn
 
     [Header("Save Key")]
@@ -25,6 +24,7 @@ public class TutorialManager : MonoBehaviour
         {
             instance = this;
         }
+
         // người mới sẽ hiển thị
         if (PlayerPrefs.GetInt(tutorialKey, 0) == 0)
             StartTutorial();
@@ -36,7 +36,7 @@ public class TutorialManager : MonoBehaviour
     private void Update()
     {
         if (tutorialPanel == null || !tutorialPanel.activeSelf) return;
-        
+
         if (Input.GetKeyDown(skipTutorialKey)) SkipTutorial();
 
         switch (currentStepIndex)
@@ -51,7 +51,8 @@ public class TutorialManager : MonoBehaviour
                 if (Input.GetKeyDown(KeyCode.UpArrow)) OnNextStepButtonPressed();
                 break;
             case 6:
-                if (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter)) OnNextStepButtonPressed();
+                if (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter))
+                    OnNextStepButtonPressed();
                 break;
             case 7:
                 if (Input.GetKeyDown(skipTutorialKey)) OnNextStepButtonPressed();
@@ -104,5 +105,4 @@ public class TutorialManager : MonoBehaviour
     {
         FinishTutorial();
     }
-    
 }

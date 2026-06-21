@@ -16,7 +16,7 @@ public class GameManager : MonoBehaviour
     public GameObject btnPause;
     public GameObject btnResume;
     public GameObject btnInformation;
-    
+
     // button game mobile
     public GameObject btnControl;
     private Player player;
@@ -27,6 +27,7 @@ public class GameManager : MonoBehaviour
 
     // Over
     public GameObject over;
+
     public void Awake()
     {
         if (instance == null)
@@ -39,6 +40,7 @@ public class GameManager : MonoBehaviour
             Destroy(gameObject);
             return;
         }
+
         SceneManager.sceneLoaded += OnSceneLoaded;
         Time.timeScale = 1f;
 
@@ -54,6 +56,7 @@ public class GameManager : MonoBehaviour
             if (diamon != null)
                 diamon.text = SaveManager.instance.currentPlayerData.diamons.ToString();
         }
+
         GamePlay();
     }
 
@@ -93,7 +96,7 @@ public class GameManager : MonoBehaviour
         btnResume.SetActive(true);
         pauseMenu.SetActive(true);
         btnControl.SetActive(false);
-        
+
         AudioManager.instance.PauseGame();
         isPaused = true;
         Time.timeScale = 0;
@@ -110,6 +113,7 @@ public class GameManager : MonoBehaviour
         isPaused = true;
         Time.timeScale = 0;
     }
+
     // hàm này dùng để ẩn các gamemanager ở menu và launch tránh lỗi hiển thị ui ở 2 màn menu
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
@@ -139,6 +143,7 @@ public class GameManager : MonoBehaviour
     {
         SceneManager.sceneLoaded -= OnSceneLoaded;
     }
+
     public void ShowOver()
     {
         over.SetActive(true);
@@ -146,16 +151,38 @@ public class GameManager : MonoBehaviour
         AudioManager.instance.PauseGame();
         isPaused = true;
         btnControl.SetActive(false);
-        
     }
+
     public void ReturnToMainMenu()
     {
+        btnResume.SetActive(false);
+        btnPause.SetActive(true);
         player = FindObjectOfType<Player>();
-
+        // khi quay lại menu thì nhân vật chết -> load dữ liệu từ save vào lại
         if (player != null)
         {
-            player.SaveDataPlayer();
+            bool isPlayerDead = player.playerHealth != null && player.playerHealth.currentHealthHP <= 0;
+
+            if (isPlayerDead)
+            {
+                if (SaveManager.instance != null)
+                {
+                    SaveManager.instance.LoadPlayerDataInMemory();
+                }
+            }
+            else
+            {
+                player.SaveDataPlayer();
+            }
+
             Destroy(player.gameObject);
+        }
+        else
+        {
+            if (SaveManager.instance != null)
+            {
+                SaveManager.instance.LoadPlayerDataInMemory();
+            }
         }
 
         Time.timeScale = 1f;
@@ -191,7 +218,7 @@ public class GameManager : MonoBehaviour
             coin.text = SaveManager.instance.currentPlayerData.coins.ToString();
         }
     }
-    
+
     public void DiamonAdd(int diamonTxt)
     {
         SaveManager.instance.currentPlayerData.diamons = diamonTxt;
@@ -200,6 +227,4 @@ public class GameManager : MonoBehaviour
             diamon.text = SaveManager.instance.currentPlayerData.diamons.ToString();
         }
     }
-    
-    
 }
