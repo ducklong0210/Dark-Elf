@@ -1238,9 +1238,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 73.57964, y: 9.104412, z: -0.34796947}
+    m_Target: {x: 26.5, y: 5.876267, z: 90}
     speed: 2
-    m_Value: {x: 82.21236, y: 1.2140454, z: -0.52131927}
+    m_Value: {x: 73.57964, y: 9.104412, z: -0.34796947}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1290,9 +1290,9 @@ MonoBehaviour:
     speed: 2
     m_Value: {x: 0, y: 0, z: 0, w: 1}
   m_Size:
-    m_Target: 36.71118
+    m_Target: 20.665878
     speed: 2
-    m_Value: 54.04617
+    m_Value: 36.71118
   m_Ortho:
     m_Target: 1
     speed: 2
@@ -2291,23 +2291,23 @@ MonoBehaviour:
       m_Data: 45606
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 52106
-    - m_Data: 64376
-    - m_Data: 73728
-    - m_Data: 73730
-    - m_Data: 73732
-    - m_Data: 73734
-    - m_Data: 73736
-    - m_Data: 73738
-    - m_Data: 73740
-    - m_Data: 73742
-    - m_Data: 73744
-    - m_Data: 73746
-    - m_Data: 73748
-    - m_Data: 73750
-    - m_Data: 73752
-    - m_Data: 73754
-    - m_Data: 73756
+    - m_Data: 52072
+    - m_Data: 64342
+    - m_Data: 73626
+    - m_Data: 73628
+    - m_Data: 73630
+    - m_Data: 73632
+    - m_Data: 73634
+    - m_Data: 73636
+    - m_Data: 73638
+    - m_Data: 73640
+    - m_Data: 73642
+    - m_Data: 73644
+    - m_Data: 73646
+    - m_Data: 73648
+    - m_Data: 73650
+    - m_Data: 73652
+    - m_Data: 73654
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -2341,23 +2341,23 @@ MonoBehaviour:
       m_Data: 0
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 52106
-    - m_Data: 64376
-    - m_Data: 73728
-    - m_Data: 73730
-    - m_Data: 73732
-    - m_Data: 73734
-    - m_Data: 73736
-    - m_Data: 73738
-    - m_Data: 73740
-    - m_Data: 73742
-    - m_Data: 73744
-    - m_Data: 73746
-    - m_Data: 73748
-    - m_Data: 73750
-    - m_Data: 73752
-    - m_Data: 73754
-    - m_Data: 73756
+    - m_Data: 52072
+    - m_Data: 64342
+    - m_Data: 73626
+    - m_Data: 73628
+    - m_Data: 73630
+    - m_Data: 73632
+    - m_Data: 73634
+    - m_Data: 73636
+    - m_Data: 73638
+    - m_Data: 73640
+    - m_Data: 73642
+    - m_Data: 73644
+    - m_Data: 73646
+    - m_Data: 73648
+    - m_Data: 73650
+    - m_Data: 73652
+    - m_Data: 73654
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
