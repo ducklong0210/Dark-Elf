@@ -6,8 +6,7 @@ public class GoldShopManager : MonoBehaviour
 {
     public static GoldShopManager instance;
 
-    [Header("Products Configuration")]
-    public List<GoldShopProduct> products = new List<GoldShopProduct>();
+    [Header("Products Configuration")] public List<GoldShopProduct> products = new List<GoldShopProduct>();
 
     private string configFilePath;
 
@@ -30,26 +29,26 @@ public class GoldShopManager : MonoBehaviour
 
     private void LoadProducts()
     {
-        if (File.Exists(configFilePath))
+        try
         {
-            try
+            TextAsset jsonAsset = Resources.Load<TextAsset>("Data/gold_shop_products");
+            if (jsonAsset != null)
             {
-                string jsonText = File.ReadAllText(configFilePath);
-                GoldShopListWrapper wrapper = JsonUtility.FromJson<GoldShopListWrapper>(jsonText);
+                GoldShopListWrapper wrapper = JsonUtility.FromJson<GoldShopListWrapper>(jsonAsset.text);
                 if (wrapper != null && wrapper.products != null)
                 {
                     products = wrapper.products;
                     Debug.Log("GoldShopManager: Nạp danh sách đổi Vàng thành công! Tổng số gói: " + products.Count);
                 }
             }
-            catch (System.Exception e)
+            else
             {
-                Debug.LogError("GoldShopManager: Lỗi khi đọc file JSON: " + e.Message);
+                Debug.LogError("GoldShopManager: Không tìm thấy file cấu hình trong Resources tại: Data/gold_shop_products");
             }
         }
-        else
+        catch (System.Exception e)
         {
-            Debug.LogError("GoldShopManager: Không tìm thấy file cấu hình tại: " + configFilePath);
+            Debug.LogError("GoldShopManager: Lỗi khi đọc file JSON từ Resources: " + e.Message);
         }
     }
 
@@ -73,7 +72,8 @@ public class GoldShopManager : MonoBehaviour
         // Kiểm tra xem người chơi có đủ kim cương không
         if (currentDiamonds < product.price_diamonds)
         {
-            Debug.LogWarning("GoldShopManager: Không đủ Kim Cương! Yêu cầu: " + product.price_diamonds + ", Hiện tại: " + currentDiamonds);
+            Debug.LogWarning("GoldShopManager: Không đủ Kim Cương! Yêu cầu: " + product.price_diamonds +
+                             ", Hiện tại: " + currentDiamonds);
             return;
         }
 
@@ -92,11 +92,13 @@ public class GoldShopManager : MonoBehaviour
         {
             DiamonManager.instance.SetDiamon(newDiamonds);
         }
+
         if (CoinManager.instance != null)
         {
             CoinManager.instance.SetCoin(newGold);
         }
 
-        Debug.Log("GoldShopManager: Đổi vàng thành công! Trừ " + product.price_diamonds + " Kim Cương, Cộng " + product.gold_reward + " Vàng. Vàng hiện tại: " + newGold);
+        Debug.Log("GoldShopManager: Đổi vàng thành công! Trừ " + product.price_diamonds + " Kim Cương, Cộng " +
+                  product.gold_reward + " Vàng. Vàng hiện tại: " + newGold);
     }
 }

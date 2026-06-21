@@ -1,6 +1,6 @@
 using UnityEngine;
 
-[CreateAssetMenu(fileName = "newEnemyData", menuName = "Data/Enemy Data/Base Data")]
+[CreateAssetMenu(fileName = "Base_EnemyData", menuName = "Data/Enemy Data/Base Data")]
 public class D_Enemy : ScriptableObject
 {
     public float damageHopSpeed = 3f;

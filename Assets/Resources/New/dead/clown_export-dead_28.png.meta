@@ -1,14 +1,16 @@
 fileFormatVersion: 2
 guid: 1489f4239ff8a464fb1511132af40a33
-AssetOrigin:
-  serializedVersion: 1
-  productId: 177560
-  packageName: Untitled
-  packageVersion: 1.0
-  assetPath: Assets/Spine2D Knight Character Animation Pack/Exports/Frame by frame/dead/clown_export-dead_28.png
-  uploadId: 386579
 TextureImporter:
-  internalIDToNameTable: []
+  internalIDToNameTable:
+  - first:
+      213: 8104776172840563149
+    second: clown_export-dead_28_0
+  - first:
+      213: 6042102578268728691
+    second: clown_export-dead_28_1
+  - first:
+      213: 7702577538701116341
+    second: clown_export-dead_28_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -41,7 +43,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -72,7 +74,7 @@ TextureImporter:
   ignorePngGamma: 0
   applyGammaDecoding: 0
   swizzle: 50462976
-  cookieLightType: 1
+  cookieLightType: 0
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
@@ -128,7 +130,73 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
-    sprites: []
+    sprites:
+    - serializedVersion: 2
+      name: clown_export-dead_28_0
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 55
+        width: 358
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc1363efcf2f97070800000000000000
+      internalID: 8104776172840563149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_export-dead_28_1
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 67
+        width: 234
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ded22584cd9d350800000000000000
+      internalID: 6042102578268728691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_export-dead_28_2
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 142
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b3ce21267d05ea60800000000000000
+      internalID: 7702577538701116341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -142,7 +210,10 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      clown_export-dead_28_0: 8104776172840563149
+      clown_export-dead_28_1: 6042102578268728691
+      clown_export-dead_28_2: 7702577538701116341
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

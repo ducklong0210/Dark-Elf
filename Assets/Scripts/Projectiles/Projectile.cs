@@ -64,14 +64,15 @@ public class Projectile : MonoBehaviour
             Collider2D groundHit = Physics2D.OverlapCircle(damagePosition.position, damageRadius, whatIsGround);
             if (damageHit)
             {
-                IDamageable damageable = damageHit.GetComponent<IDamageable>();
-                damageHit.transform.SendMessage("Damage: ", projectileDamage, SendMessageOptions.DontRequireReceiver);
+                IDamageable damageable = damageHit.transform.root.GetComponentInChildren<IDamageable>();
+                damageHit.transform.root.SendMessage("Damage", Mathf.RoundToInt(projectileDamage),
+                    SendMessageOptions.DontRequireReceiver);
                 if (damageable != null)
                 {
                     damageable.Damage(Mathf.RoundToInt(projectileDamage));
                 }
 
-                IKnockbackable knockback = damageHit.GetComponent<IKnockbackable>();
+                IKnockbackable knockback = damageHit.transform.root.GetComponentInChildren<IKnockbackable>();
                 if (knockback != null)
                 {
                     knockback.Knockback(knockbackAngle, knockbackStrength, facingDirection);

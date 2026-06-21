@@ -1,6 +1,6 @@
 using UnityEngine;
 
-[CreateAssetMenu(fileName = "newChargeData", menuName = "Data/State Data/Charge State")]
+[CreateAssetMenu(fileName = "_ChargeData", menuName = "Data/State Data/Charge State")]
 public class D_ChargeState : ScriptableObject
 {
     public float chargeSpeed = 6f;

@@ -1,14 +1,13 @@
 fileFormatVersion: 2
 guid: 0f8324af79fbf8447b6126ea301f5c43
-AssetOrigin:
-  serializedVersion: 1
-  productId: 177560
-  packageName: Untitled
-  packageVersion: 1.0
-  assetPath: Assets/Spine2D Knight Character Animation Pack/Exports/Frame by frame/run_shield/clown_export-run_shield_10.png
-  uploadId: 386579
 TextureImporter:
-  internalIDToNameTable: []
+  internalIDToNameTable:
+  - first:
+      213: -6896189847614899071
+    second: clown_export-run_shield_10_0
+  - first:
+      213: 4897248164802633784
+    second: clown_export-run_shield_10_1
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -41,7 +40,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -53,8 +52,8 @@ TextureImporter:
   spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
-  alignment: 0
-  spritePivot: {x: 0.5, y: 0.5}
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.45}
   spritePixelsToUnits: 100
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
@@ -72,7 +71,7 @@ TextureImporter:
   ignorePngGamma: 0
   applyGammaDecoding: 0
   swizzle: 50462976
-  cookieLightType: 1
+  cookieLightType: 0
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
@@ -128,7 +127,51 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
-    sprites: []
+    sprites:
+    - serializedVersion: 2
+      name: clown_export-run_shield_10_0
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 22
+        width: 290
+        height: 364
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c32450fdfcb40a0800000000000000
+      internalID: -6896189847614899071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_export-run_shield_10_1
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 0
+        width: 235
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 830aef7524586f340800000000000000
+      internalID: 4897248164802633784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -142,7 +185,9 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      clown_export-run_shield_10_0: -6896189847614899071
+      clown_export-run_shield_10_1: 4897248164802633784
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

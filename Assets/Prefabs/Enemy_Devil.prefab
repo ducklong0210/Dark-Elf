@@ -457,6 +457,7 @@ MonoBehaviour:
   damepopup: {fileID: 5310724377882061727, guid: a5ce53f0704ca24449e1fda42eb1466e, type: 3}
   popupHeight: 1.5
   bloodEffect: {fileID: 6823200998282874702, guid: a31c3001a97d6eb4a9f359a1b1072a2f, type: 3}
+  isActiveHp: {fileID: 6054055727754638306}
   chargeStateData: {fileID: 11400000, guid: bc06a2f5ed4e40247b44a2320d6ace72, type: 2}
   deadStateData: {fileID: 11400000, guid: cf921c60b21d2e6409296c362e3cd811, type: 2}
   hurtStateData: {fileID: 11400000, guid: 54b39d6366e5bec4284875bbc2ad24c4, type: 2}

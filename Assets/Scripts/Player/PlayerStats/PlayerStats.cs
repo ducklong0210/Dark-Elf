@@ -11,20 +11,36 @@ public class PlayerStats : MonoBehaviour
 
     public TextMeshProUGUI valueTextMP;
 
-private void Awake(){
-    if (instance == null)
+    private void Awake()
     {
-        instance = this;
-        // DontDestroyOnLoad(gameObject);
+        if (instance == null)
+        {
+            instance = this;
+            // DontDestroyOnLoad(gameObject);
+        }
+        else
+        {
+            return;
+        }
+
+        if (SaveManager.instance != null && SaveManager.instance.currentPlayerData != null)
+        {
+            UpdateBarHP(SaveManager.instance.currentPlayerData.currentHP, SaveManager.instance.currentPlayerData.hpMax);
+            UpdateBarMP(SaveManager.instance.currentPlayerData.currentMP, SaveManager.instance.currentPlayerData.mpMax);
+        }
     }
-    else
+
+    void Update()
     {
-        Destroy(gameObject);
-        return;
+        if (SaveManager.instance != null && SaveManager.instance.currentPlayerData != null)
+        {
+            float currentHP = PlayerHealth.instance != null ? PlayerHealth.instance.currentHealthHP : SaveManager.instance.currentPlayerData.currentHP;
+            float currentMP = PlayerHealth.instance != null ? PlayerHealth.instance.currentHealthMP : SaveManager.instance.currentPlayerData.currentMP;
+
+            UpdateBarHP(currentHP, SaveManager.instance.currentPlayerData.hpMax);
+            UpdateBarMP(currentMP, SaveManager.instance.currentPlayerData.mpMax);
+        }
     }
-    UpdateBarHP(SaveManager.instance.currentPlayerData.currentHP, SaveManager.instance.currentPlayerData.hpMax);
-    UpdateBarMP(SaveManager.instance.currentPlayerData.currentMP, SaveManager.instance.currentPlayerData.mpMax);
-}
 
     // lấy giá trị hiện tại chia cho giá trị max
     public void UpdateBarHP(float currentValue, float maxValue)
@@ -43,6 +59,7 @@ private void Awake(){
     {
         valueTextMP.text = (float)currentValue + " / " + (float)maxValue;
     }
+
     public void UpdateBarMP(float currentValue, float maxValue)
     {
         fillBarMP.fillAmount = (float)currentValue / (float)maxValue;

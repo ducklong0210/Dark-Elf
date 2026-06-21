@@ -19,6 +19,7 @@ public class MovingPlatforms : MonoBehaviour
             rb.bodyType = RigidbodyType2D.Kinematic;
             rb.simulated = true;
         }
+
         targetPos = posA.transform.position;
     }
 
@@ -62,7 +63,7 @@ public class MovingPlatforms : MonoBehaviour
         if (collision.gameObject.CompareTag("Player"))
         {
             collision.transform.SetParent(null);
-            
+
             // kích thước Player không bị co giãn 
             collision.transform.localScale = Vector3.one;
 

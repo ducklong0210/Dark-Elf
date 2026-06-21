@@ -1,14 +1,13 @@
 fileFormatVersion: 2
 guid: f98e41bfe51a91042862acc7cc2623cd
-AssetOrigin:
-  serializedVersion: 1
-  productId: 177560
-  packageName: Untitled
-  packageVersion: 1.0
-  assetPath: Assets/Spine2D Knight Character Animation Pack/Exports/Frame by frame/jump/clown_export-jump_13.png
-  uploadId: 386579
 TextureImporter:
-  internalIDToNameTable: []
+  internalIDToNameTable:
+  - first:
+      213: -5263059031424187593
+    second: clown_export-jump_13_0
+  - first:
+      213: 5955109597220209989
+    second: clown_export-jump_13_1
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -41,7 +40,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -50,7 +49,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -72,7 +71,7 @@ TextureImporter:
   ignorePngGamma: 0
   applyGammaDecoding: 0
   swizzle: 50462976
-  cookieLightType: 1
+  cookieLightType: 0
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
@@ -128,12 +127,56 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
-    sprites: []
+    sprites:
+    - serializedVersion: 2
+      name: clown_export-jump_13_0
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 165
+        width: 332
+        height: 346
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733cc0022bbd5f6b0800000000000000
+      internalID: -5263059031424187593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_export-jump_13_1
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 28
+        width: 165
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54584dc80acc4a250800000000000000
+      internalID: 5955109597220209989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -142,7 +185,9 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      clown_export-jump_13_0: -5263059031424187593
+      clown_export-jump_13_1: 5955109597220209989
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

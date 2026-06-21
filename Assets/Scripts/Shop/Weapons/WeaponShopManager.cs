@@ -4,70 +4,48 @@ using UnityEngine;
 
 public class WeaponShopManager : MonoBehaviour
 {
-    private static WeaponShopManager _instance;
-    public static WeaponShopManager instance
-    {
-        get
-        {
-            if (_instance == null)
-            {
-                _instance = FindAnyObjectByType<WeaponShopManager>();
-                if (_instance == null)
-                {
-                    GameObject go = new GameObject("WeaponShopManager");
-                    _instance = go.AddComponent<WeaponShopManager>();
-                }
-            }
-            return _instance;
-        }
-        private set
-        {
-            _instance = value;
-        }
-    }
+    public static WeaponShopManager instance;
 
-    [Header("Products Configuration")]
-    public List<WeaponShopProduct> products = new List<WeaponShopProduct>();
+    [Header("Products Configuration")] public List<WeaponShopProduct> products = new List<WeaponShopProduct>();
     public string configFilePath;
 
     private void Awake()
     {
-        if (_instance == null)
+        if (instance == null)
         {
-            _instance = this;
+            instance = this;
             DontDestroyOnLoad(gameObject);
             configFilePath = Path.Combine(Application.dataPath, "Data/shop_products.json");
             LoadProducts();
         }
-        else if (_instance != this)
+        else if (instance != this)
         {
-            Destroy(gameObject);
-            return;
+            // Destroy(gameObject);
         }
     }
 
     private void LoadProducts()
     {
-        if (File.Exists(configFilePath))
+        try
         {
-            try
+            TextAsset jsonAsset = Resources.Load<TextAsset>("Data/shop_products");
+            if (jsonAsset != null)
             {
-                string jsonText = File.ReadAllText(configFilePath);
-                WeaponShopListWrapper wrapper = JsonUtility.FromJson<WeaponShopListWrapper>(jsonText);
+                WeaponShopListWrapper wrapper = JsonUtility.FromJson<WeaponShopListWrapper>(jsonAsset.text);
                 if (wrapper != null && wrapper.products != null)
                 {
                     products = wrapper.products;
                     Debug.Log("WeaponShopManager: Nạp danh sách vũ khí thành công! Tổng số gói: " + products.Count);
                 }
             }
-            catch (System.Exception e)
+            else
             {
-                Debug.LogError("WeaponShopManager: Lỗi khi đọc file JSON: " + e.Message);
+                Debug.LogError("WeaponShopManager: Không thấy file cấu hình trong Resources tại: Data/shop_products");
             }
         }
-        else
+        catch (System.Exception e)
         {
-            Debug.LogError("WeaponShopManager: Không thấy file cấu hình tại: " + configFilePath);
+            Debug.LogError("WeaponShopManager: Lỗi khi đọc file JSON từ Resources: " + e.Message);
         }
     }
 
@@ -91,6 +69,7 @@ public class WeaponShopManager : MonoBehaviour
         {
             SaveManager.instance.currentPlayerData.ownedItemIds = new List<string>();
         }
+
         if (SaveManager.instance.currentPlayerData.ownedItemIds.Contains(product.id))
         {
             Debug.LogWarning("WeaponShopManager: Bạn đã sở hữu vật phẩm này rồi!");
@@ -106,6 +85,7 @@ public class WeaponShopManager : MonoBehaviour
             Debug.LogWarning("WeaponShopManager: Không đủ Kim Cương để mua sản phẩm!");
             return;
         }
+
         if (currentGold < product.price_golds)
         {
             Debug.LogWarning("WeaponShopManager: Không đủ Vàng để mua sản phẩm!");
@@ -124,17 +104,19 @@ public class WeaponShopManager : MonoBehaviour
 
         // Lưu dữ liệu vào file lưu trữ ngay lập tức
         SaveManager.instance.SavePlayerData();
-        
+
         // Đồng bộ lên các Manager trong màn chơi Gameplay (nếu có trong Scene hiện tại)
         if (DiamonManager.instance != null)
         {
             DiamonManager.instance.SetDiamon(newDiamonds);
         }
+
         if (CoinManager.instance != null)
         {
             CoinManager.instance.SetCoin(newGold);
         }
 
-        Debug.Log("WeaponShopManager: Mua vũ khí '" + product.name + "' thành công! Trừ " + product.price_diamonds + " Kim Cương và " + product.price_golds + " Vàng. Phần thưởng (rewards): " + product.rewards);
+        Debug.Log("WeaponShopManager: Mua vũ khí '" + product.name + "' thành công! Trừ " + product.price_diamonds +
+                  " Kim Cương và " + product.price_golds + " Vàng. Phần thưởng (rewards): " + product.rewards);
     }
 }

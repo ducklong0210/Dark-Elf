@@ -1,14 +1,13 @@
 fileFormatVersion: 2
 guid: bec90f3433dd1824bb3444219adb4063
-AssetOrigin:
-  serializedVersion: 1
-  productId: 177560
-  packageName: Untitled
-  packageVersion: 1.0
-  assetPath: Assets/Spine2D Knight Character Animation Pack/Exports/Frame by frame/dead/clown_export-dead_39.png
-  uploadId: 386579
 TextureImporter:
-  internalIDToNameTable: []
+  internalIDToNameTable:
+  - first:
+      213: -6466608933013351424
+    second: clown_export-dead_39_0
+  - first:
+      213: 8526341884931124538
+    second: clown_export-dead_39_1
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -41,7 +40,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -72,7 +71,7 @@ TextureImporter:
   ignorePngGamma: 0
   applyGammaDecoding: 0
   swizzle: 50462976
-  cookieLightType: 1
+  cookieLightType: 0
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
@@ -128,7 +127,51 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
-    sprites: []
+    sprites:
+    - serializedVersion: 2
+      name: clown_export-dead_39_0
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 37
+        width: 381
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0041f5edf6df146a0800000000000000
+      internalID: -6466608933013351424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clown_export-dead_39_1
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 41
+        width: 236
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3daad415c6a35670800000000000000
+      internalID: 8526341884931124538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -142,7 +185,9 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      clown_export-dead_39_0: -6466608933013351424
+      clown_export-dead_39_1: 8526341884931124538
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

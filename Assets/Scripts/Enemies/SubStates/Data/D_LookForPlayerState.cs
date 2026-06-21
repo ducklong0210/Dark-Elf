@@ -1,6 +1,6 @@
 using UnityEngine;
 
-[CreateAssetMenu(fileName = "newLookForPlayerData", menuName = "Data/State Data/Look For Player")]
+[CreateAssetMenu(fileName = "_LookForPlayerData", menuName = "Data/State Data/Look For Player")]
 public class D_LookForPlayerState : ScriptableObject
 {
     // chưa  cần sử dụng

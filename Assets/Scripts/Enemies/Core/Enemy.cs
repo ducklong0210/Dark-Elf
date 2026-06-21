@@ -19,6 +19,8 @@ public class Enemy : MonoBehaviour
     [SerializeField] private GameObject damepopup;
     [SerializeField] private float popupHeight = 1.5f;
     [SerializeField] private GameObject bloodEffect;
+    [SerializeField] private GameObject isActiveHp;
+    
     [Header("State Machine")] public EnemyStateMachine enemyStateMachine { get; private set; }
     public AnimationToStateMachine animationToStateMachine { get; private set; }
     [Header("Core")] public Core core { get; private set; }
@@ -29,8 +31,11 @@ public class Enemy : MonoBehaviour
     public DeadState enemyDeadState { get; set; } // subclass gán vào đây
     public float MaxHealth => maxHealth; // để các script khác đọc được
 
+    private EnemyHealth enemyHealth;
+
     public virtual void Awake()
     {
+        isActiveHp.SetActive(true);
         if (instance == null) instance = this;
         startPos = transform.position; // vịtrisis ban dau
 
@@ -38,6 +43,7 @@ public class Enemy : MonoBehaviour
         animationToStateMachine = GetComponent<AnimationToStateMachine>();
         core = GetComponentInChildren<Core>();
         enemyStateMachine = new EnemyStateMachine();
+        enemyHealth = GetComponentInChildren<EnemyHealth>(true);
     }
 
     public virtual void Start()
@@ -89,7 +95,10 @@ public class Enemy : MonoBehaviour
         currentHealth -= damageAmount;
         GameObject blood = Instantiate(bloodEffect, transform.position, Quaternion.identity);
         blood.SetActive(true);
-        EnemyHealth.instance.UpdateHealthBar(currentHealth, maxHealth);
+        if (enemyHealth != null)
+        {
+            enemyHealth.UpdateHealthBar(currentHealth, maxHealth);
+        }
         // tạo popup trên đầu enemy
         var spawnPosition = transform.position + new Vector3(0, popupHeight, 0);
         var popupClone = Instantiate(damepopup, spawnPosition, Quaternion.identity, transform);
@@ -104,6 +113,7 @@ public class Enemy : MonoBehaviour
         {
             enemyStateMachine.ChangeState(enemyDeadState);
             // Destroy(gameObject, 1f);
+            isActiveHp.SetActive(false);
             Wait1s();
             var reviver = GetComponent<AutoRevive>();
             if (reviver != null) reviver.Revive();

@@ -2,11 +2,13 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+
 public class ShopWeaponUIController : MonoBehaviour
 {
-    
     public GameObject productItemPrefab;
+
     public Transform contentContainer;
+
     // public List<Sprite> shopSprites = new List<Sprite>();
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -17,7 +19,6 @@ public class ShopWeaponUIController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
     }
 
     public void ShopShow()
@@ -27,23 +28,34 @@ public class ShopWeaponUIController : MonoBehaviour
         {
             Destroy(child.gameObject);
         }
+
         ShopWeapon();
     }
 
     private void ShopWeapon()
     {
-        List<WeaponShopProduct> weaponShopProducts = WeaponShopManager.instance != null ? WeaponShopManager.instance.products : null;
+        if (WeaponShopManager.instance == null)
+        {
+            WeaponShopManager.instance = FindAnyObjectByType<WeaponShopManager>();
+            if (WeaponShopManager.instance == null)
+            {
+                GameObject managerGo = new GameObject("WeaponShopManager");
+                WeaponShopManager.instance = managerGo.AddComponent<WeaponShopManager>();
+            }
+        }
+
+        List<WeaponShopProduct> weaponShopProducts = WeaponShopManager.instance.products;
         if (weaponShopProducts == null) return;
 
         for (int i = 0; i < weaponShopProducts.Count; i++)
         {
             WeaponShopProduct product = weaponShopProducts[i];
-            GameObject itemUI = Instantiate(productItemPrefab, contentContainer); 
+            GameObject itemUI = Instantiate(productItemPrefab, contentContainer);
             itemUI.transform.localScale = Vector3.one;
-            
+
             // Gán dữ liệu
-            UIText.instance.SetText(itemUI,"NameText", product.name);
-            UIText.instance.SetText(itemUI,"DescText", product.description);
+            UIText.instance.SetText(itemUI, "NameText", product.name);
+            UIText.instance.SetText(itemUI, "DescText", product.description);
             bool showGem = product.price_diamonds > 0;
             bool showGold = product.price_golds > 0;
 
@@ -72,7 +84,7 @@ public class ShopWeaponUIController : MonoBehaviour
                     }
                 }
             }
-            
+
             // Gán hiển thị độ hiếm (Rarity)
             string rarityImageName = "Rarity_" + product.rarity;
             Transform rarityParent = UIText.instance.FindChildRecursive(itemUI.transform, rarityImageName);
@@ -84,18 +96,13 @@ public class ShopWeaponUIController : MonoBehaviour
             UIText.instance.SetImage(itemUI, "Icon", product.image_name);
             UIText.instance.SetBadgeActive(itemUI, "BestSeller", product.is_best_seller);
             UIText.instance.SetBadgeActive(itemUI, "Featured", product.is_featured);
-            
+
             Button buyBtn = UIText.instance.FindComponentInChild<Button>(itemUI, "BuyButton");
             if (buyBtn != null)
             {
                 buyBtn.onClick.RemoveAllListeners();
-                buyBtn.onClick.AddListener(() =>
-                {
-                    WeaponShopManager.instance.BuyWeapon(product.id);
-                });
+                buyBtn.onClick.AddListener(() => { WeaponShopManager.instance.BuyWeapon(product.id); });
             }
-
-
         }
     }
 }

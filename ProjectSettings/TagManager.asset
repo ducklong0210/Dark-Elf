@@ -10,6 +10,7 @@ TagManager:
   - TutorialManager
   - FadeCanvas
   - FxTemporaire
+  - Star
   layers:
   - Default
   - TransparentFX
@@ -68,11 +69,11 @@ TagManager:
   - name: Coin
     uniqueID: 1607903811
     locked: 0
-  - name: HealthBar
-    uniqueID: 4145012499
-    locked: 0
   - name: Enemy
     uniqueID: 3207978865
+    locked: 0
+  - name: HealthBar
+    uniqueID: 4145012499
     locked: 0
   - name: Player
     uniqueID: 1950612479

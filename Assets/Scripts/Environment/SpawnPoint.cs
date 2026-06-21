@@ -1,7 +1,15 @@
+using System;
 using UnityEngine;
 
 public class SpawnPoint : MonoBehaviour
 {
+    public static SpawnPoint instance;
+
+    private void Awake()
+    {
+        if (instance == null) instance = this;
+    }
+
     [Tooltip("ID duy nhất cho điểm spawn này, ví dụ: Map2_Start")]
     public string spawnPointID;
 

@@ -7,6 +7,7 @@ public class Bag : MonoBehaviour
 {
     public GameObject bagItemPrefab;
     public Transform contentBagItems;
+
     [Header("Detail Popup Configuration")]
     public GameObject detailPopupPanel; // Panel chi tiết hiển thị khi click vật phẩm
 
@@ -15,32 +16,44 @@ public class Bag : MonoBehaviour
     private string lastBagArmorId;
     private string lastBagPantsId;
     private string lastBagShoesId;
+    private bool initialBagDrawDone = false;
 
-    
+
     void Start()
     {
         ShowBag();
     }
 
-void Update()
+    void Update()
     {
         if (SaveManager.instance == null || SaveManager.instance.currentPlayerData == null) return;
         PlayerData data = SaveManager.instance.currentPlayerData;
+
+        bool hasProducts = WeaponShopManager.instance != null && WeaponShopManager.instance.products != null &&
+                           WeaponShopManager.instance.products.Count > 0;
 
         if (data.equippedWeaponId != lastBagWeaponId ||
             data.equippedHelmetId != lastBagHelmetId ||
             data.equippedArmorId != lastBagArmorId ||
             data.equippedPantsId != lastBagPantsId ||
-            data.equippedShoesId != lastBagShoesId)
+            data.equippedShoesId != lastBagShoesId ||
+            (!initialBagDrawDone && hasProducts))
         {
             lastBagWeaponId = data.equippedWeaponId;
             lastBagHelmetId = data.equippedHelmetId;
             lastBagArmorId = data.equippedArmorId;
             lastBagPantsId = data.equippedPantsId;
             lastBagShoesId = data.equippedShoesId;
+
+            if (hasProducts)
+            {
+                initialBagDrawDone = true;
+            }
+
             ShowBag();
         }
     }
+
     private void OnEnable()
     {
         ShowBag();
@@ -83,7 +96,7 @@ void Update()
                                data.equippedArmorId == itemId ||
                                data.equippedPantsId == itemId ||
                                data.equippedShoesId == itemId);
-            
+
             // Nếu đang trang bị (mặc) thì không hiển thị trong túi đồ (Bag)
             if (isEquipped) continue;
 
@@ -112,10 +125,7 @@ void Update()
             if (clickTarget != null)
             {
                 clickTarget.onClick.RemoveAllListeners();
-                clickTarget.onClick.AddListener(() =>
-                {
-                    ShowDetailPopup(product);
-                });
+                clickTarget.onClick.AddListener(() => { ShowDetailPopup(product); });
             }
 
             // Nút hành động: Nếu đang mặc thì hiển thị "Tháo", chưa mặc hiển thị "Mặc"
@@ -140,10 +150,10 @@ void Update()
                     {
                         InventoryManager.instance.EquipItem(itemId);
                     }
-                    
+
                     // Cập nhật cả Túi đồ và Hành trang nếu cả hai Panel đang hiển thị
                     ShowBag();
-                    
+
                     Inventory inventoryUI = FindAnyObjectByType<Inventory>();
                     if (inventoryUI != null)
                     {
@@ -159,7 +169,6 @@ void Update()
             {
                 rarityParent.gameObject.SetActive(true);
             }
-
         }
     }
 
@@ -287,10 +296,7 @@ void Update()
         if (closeBtn != null)
         {
             closeBtn.onClick.RemoveAllListeners();
-            closeBtn.onClick.AddListener(() =>
-            {
-                detailPopupPanel.SetActive(false);
-            });
+            closeBtn.onClick.AddListener(() => { detailPopupPanel.SetActive(false); });
         }
     }
 }

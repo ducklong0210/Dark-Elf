@@ -1,6 +1,6 @@
 using UnityEngine;
 
-[CreateAssetMenu(fileName = "newPlayerDetectedStateData", menuName = "Data/State Data/Player Detected State")]
+[CreateAssetMenu(fileName = "_PlayerDetectedStateData", menuName = "Data/State Data/Player Detected State")]
 public class D_PlayerDetectedState : ScriptableObject
 {
     // phát hiện player

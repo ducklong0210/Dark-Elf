@@ -23,6 +23,7 @@ public class InventoryManager : MonoBehaviour
     {
         RecalculatePlayerStats();
     }
+
     //Mặc đồ vào
     public void EquipItem(string itemId)
     {
@@ -32,7 +33,8 @@ public class InventoryManager : MonoBehaviour
         // Kiểm tra xem người chơi có sở hữu vật phẩm này trong túi đồ không
         if (data.ownedItemIds == null || !data.ownedItemIds.Contains(itemId))
         {
-            Debug.LogWarning($"InventoryManager: Không thể trang bị vì bạn không sở hữu vật phẩm ID '{itemId}' trong túi đồ.");
+            Debug.LogWarning(
+                $"InventoryManager: Không thể trang bị vì bạn không sở hữu vật phẩm ID '{itemId}' trong túi đồ.");
             return;
         }
 
@@ -74,6 +76,7 @@ public class InventoryManager : MonoBehaviour
         // Tính toán lại chỉ số nhân vật
         RecalculatePlayerStats();
     }
+
     // tháo đồ ra
     public void UnequipItem(string slotType)
     {
@@ -125,6 +128,7 @@ public class InventoryManager : MonoBehaviour
             {
                 product = WeaponShopManager.instance.products.Find(p => p.id == itemId);
             }
+
             if (product != null && product.stats != null)
             {
                 totalHpMax += product.stats.hp;
@@ -152,6 +156,7 @@ public class InventoryManager : MonoBehaviour
         {
             data.currentHP += (data.hpMax - oldHpMax);
         }
+
         if (data.mpMax > oldMpMax)
         {
             data.currentMP += (data.mpMax - oldMpMax);
@@ -170,6 +175,7 @@ public class InventoryManager : MonoBehaviour
             {
                 PlayerHealth.instance.currentHealthHP += (data.hpMax - oldHpMax);
             }
+
             if (data.mpMax > oldMpMax)
             {
                 PlayerHealth.instance.currentHealthMP += (data.mpMax - oldMpMax);
@@ -190,6 +196,7 @@ public class InventoryManager : MonoBehaviour
 
         // Lưu dữ liệu lại
         SaveManager.instance.SavePlayerData();
-        Debug.Log($"InventoryManager: Tính toán lại chỉ số thành công. HP Max: {data.hpMax}, MP Max: {data.mpMax}, Sát thương: {data.damage}");
+        Debug.Log(
+            $"InventoryManager: Tính toán lại chỉ số thành công. HP Max: {data.hpMax}, MP Max: {data.mpMax}, Sát thương: {data.damage}");
     }
 }

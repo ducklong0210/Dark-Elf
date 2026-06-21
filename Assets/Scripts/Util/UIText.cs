@@ -5,6 +5,7 @@ using TMPro;
 public class UIText : MonoBehaviour
 {
     private static UIText _instance;
+
     public static UIText instance
     {
         get
@@ -18,6 +19,7 @@ public class UIText : MonoBehaviour
                     _instance = go.AddComponent<UIText>();
                 }
             }
+
             return _instance;
         }
     }
@@ -71,7 +73,8 @@ public class UIText : MonoBehaviour
         }
         else
         {
-            Debug.LogWarning($"ShopUIController: Không tìm thấy ảnh '{imageName}' trong shopSprites hay Resources/UI/Shop/");
+            Debug.LogWarning(
+                $"ShopUIController: Không tìm thấy ảnh '{imageName}' trong shopSprites hay Resources/UI/Shop/");
         }
     }
 
@@ -88,6 +91,7 @@ public class UIText : MonoBehaviour
                 return comp;
             }
         }
+
         return null;
     }
 
@@ -120,6 +124,7 @@ public class UIText : MonoBehaviour
             Transform found = FindChildRecursive(parent.GetChild(i), childName);
             if (found != null) return found;
         }
+
         return null;
     }
 

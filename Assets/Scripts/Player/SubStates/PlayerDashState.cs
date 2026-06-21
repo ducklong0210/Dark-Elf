@@ -4,14 +4,13 @@ using UnityEngine;
 
 public class PlayerDashState : PlayerState
 {
+    public float dashSpeed = 20f; // Tốc độ di chuyển khi lướt
+    public float dashDuration = 0.2f; // Thời gian duy trì cú lướt
 
-    public float dashSpeed = 20f;// Tốc độ di chuyển khi lướt
-    public float dashDuration = 0.2f;// Thời gian duy trì cú lướt
+    private float _dashTime; // Thời gian còn lại của cú lướt
+    private int dashDirection; // Hướng di chuyển khi lướt
 
-    private float _dashTime;
-    private int dashDirection;
-
-    private float originalGravity;
+    private float originalGravity; // Trọng lực ban đầu của nhân vật
 
     public PlayerDashState(Player player, PlayerStateMachine stateMachine) : base(player, stateMachine)
     {
@@ -37,7 +36,7 @@ public class PlayerDashState : PlayerState
         player.kickPressed = false;
         player.jumpPressed = false;
 
-        // Kích hoạt tạo bóng mờ tàn ảnh (ghost trail)
+        // Kích hoạt tạo bóng mờ tàn ảnh
         player.StartDashEffect();
     }
 
@@ -58,11 +57,11 @@ public class PlayerDashState : PlayerState
     {
         base.Update();
 
-        _dashTime -= Time.deltaTime;
+        _dashTime -= Time.deltaTime; // Giảm thời gian còn lại của cú lướt
 
-        if (_dashTime <= 0f)
+        if (_dashTime <= 0f) // Nếu thời gian còn lại của cú lướt nhỏ hơn 0
         {
-            isAbilityDone = true;
+            isAbilityDone = true; // Kết thúc cú lướt
         }
 
         if (isAbilityDone)

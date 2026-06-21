@@ -5,7 +5,8 @@ public class HellKnight_PlayerDetectedState : PlayerDetectedState
     private HellKnight hellKnight;
 
     public HellKnight_PlayerDetectedState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName,
-        D_PlayerDetectedState stateData, HellKnight hellKnight) : base(enemy, enemyStateMachine, animBoolName, stateData)
+        D_PlayerDetectedState stateData, HellKnight hellKnight) : base(enemy, enemyStateMachine, animBoolName,
+        stateData)
     {
         this.hellKnight = hellKnight;
     }

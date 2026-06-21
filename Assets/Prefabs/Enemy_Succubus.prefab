@@ -830,6 +830,7 @@ MonoBehaviour:
   damepopup: {fileID: 5310724377882061727, guid: a5ce53f0704ca24449e1fda42eb1466e, type: 3}
   popupHeight: 3
   bloodEffect: {fileID: 6823200998282874702, guid: a31c3001a97d6eb4a9f359a1b1072a2f, type: 3}
+  isActiveHp: {fileID: 633072098377011923}
   idleStateData: {fileID: 11400000, guid: 90f5f036eb816bb43a257117a8f4a184, type: 2}
   moveStateData: {fileID: 11400000, guid: 9ff800d952d25c5449f16d4b7f4448b7, type: 2}
   hurtStateData: {fileID: 11400000, guid: a61459ee29bdf0f4d9c29d1863aae7d2, type: 2}

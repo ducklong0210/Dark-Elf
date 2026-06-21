@@ -3,8 +3,9 @@ using UnityEngine;
 
 public class Trap : MonoBehaviour
 {
-    [Header("Trap Settings")]
-    [SerializeField] private int damagePerTick = 10;
+    [Header("Trap Settings")] [SerializeField]
+    private int damagePerTick = 10;
+
     [SerializeField] private float damageInterval = 0.5f;
     [SerializeField] private bool triggerHurtState = false;
 
@@ -66,6 +67,7 @@ public class Trap : MonoBehaviour
             StopCoroutine(damageCoroutine);
             damageCoroutine = null;
         }
+
         targetPlayer = null;
     }
 
@@ -102,6 +104,7 @@ public class Trap : MonoBehaviour
 
             yield return new WaitForSeconds(damageInterval);
         }
+
         damageCoroutine = null;
     }
 }

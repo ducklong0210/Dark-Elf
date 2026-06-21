@@ -11,23 +11,12 @@ public class PlayerIdleState : PlayerState
         base.Enter();
         core.Movement.SetVelocityX(0f);
         anim.SetBool("isIdle", true);
-        // rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
     }
 
     public override void Update()
     {
         base.Update();
         
-        if (DashPressed)
-        {
-            DashPressed = false;
-            if (Time.time >= player.lastDashTime + player.dashCooldown)
-            {
-                stateMachine.ChangeState(player.dashState);
-                return;
-            }
-        }
-
         if (AttackPressed )
         {
             AttackPressed = false;
@@ -52,6 +41,14 @@ public class PlayerIdleState : PlayerState
         if (Mathf.Abs(player.moveInput.x) > 0.1f )
         {
             stateMachine.ChangeState(player.runState);
+        }
+        if (DashPressed)
+        {
+            DashPressed = false;
+            if (Time.time >= player.lastDashTime + player.dashCooldown)
+            {
+                stateMachine.ChangeState(player.dashState);
+            }
         }
     }
 

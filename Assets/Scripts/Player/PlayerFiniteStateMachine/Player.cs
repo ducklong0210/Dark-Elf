@@ -33,6 +33,7 @@ public class Player : MonoBehaviour
     [Header("State Machine")]
     // Các trạng thái của nhân vật trong FSM
     public PlayerStateMachine stateMachine;
+
     public GameObject CFXR;
 
     public PlayerIdleState idleState { get; private set; }
@@ -44,16 +45,15 @@ public class Player : MonoBehaviour
     public PlayerDeathState deathState { get; private set; }
     public PlayerDashState dashState { get; private set; }
 
-    [Header("Dash Control")]
-    public bool dashPressed;
-    public float dashCooldown = 1.0f;// hồi chieu
-    public float lastDashTime = -10f;// thời điểm bắt đầu hồi chiêu
-    
+    [Header("Dash Control")] public bool dashPressed;
+    public float dashCooldown = 1.0f; // hồi chieu
+    public float lastDashTime = -10f; // thời điểm bắt đầu hồi chiêu
+
     public GameObject dashEffect; // prefab bóng mờ
     public Material ghostMaterial; // material bóng mờ
     public float dashDelaySeconds; // Khoảng thời gian trễ giữa mỗi lần sinh ra 1 bóng mờ khi đang lướt
-    private Coroutine dashCoroutine;// Quản lý luồng Coroutine tạo bóng mờ tàn ảnh
-    
+    private Coroutine dashCoroutine; // Quản lý luồng Coroutine tạo bóng mờ tàn ảnh
+
     [Header("Components")] public Rigidbody2D rb { get; private set; }
     public CapsuleCollider2D playerCollider { get; private set; }
     public Animator anim { get; private set; }
@@ -90,6 +90,7 @@ public class Player : MonoBehaviour
         {
             audioManager = audioObj.GetComponent<AudioManager>();
         }
+
         core = GetComponentInChildren<Core>();
         stateMachine = new PlayerStateMachine();
         // Khởi tạo các state
@@ -107,7 +108,6 @@ public class Player : MonoBehaviour
     private void Start()
     {
         stateMachine.Initialize(idleState);
-
     }
 
     private void Update()
@@ -128,8 +128,8 @@ public class Player : MonoBehaviour
     {
         if (playerHealth.currentHealthHP <= 0) return;
         playerHealth.TakeDamage(damage);
-        GameObject blood =Instantiate(CFXR, transform.position, Quaternion.identity, this.transform);
-        blood.SetActive(true); 
+        GameObject blood = Instantiate(CFXR, transform.position, Quaternion.identity, this.transform);
+        blood.SetActive(true);
         if (playerHealth.currentHealthHP > 0 && hurtState != null)
         {
             stateMachine.ChangeState(hurtState);
@@ -137,7 +137,7 @@ public class Player : MonoBehaviour
         }
         else
             stateMachine.ChangeState(deathState);
-            // Destroy(gameObject,1f);
+        // Destroy(gameObject,1f);
     }
 
     private void HandleAnimation()
@@ -158,6 +158,12 @@ public class Player : MonoBehaviour
 
     public void SaveDataPlayer()
     {
+        if (playerHealth != null && playerHealth.currentHealthHP <= 0)
+        {
+            Debug.LogWarning("Không lưu khi nv die");
+            return;
+        }
+
         SaveManager.instance.currentPlayerData.x = transform.position.x;
         SaveManager.instance.currentPlayerData.y = transform.position.y;
         SaveManager.instance.currentPlayerData.z = transform.position.z;
@@ -177,12 +183,28 @@ public class Player : MonoBehaviour
             {
                 SaveManager.instance.currentPlayerData.coins = CoinManager.instance.GetCoin();
             }
+
             if (DiamonManager.instance != null)
             {
                 SaveManager.instance.currentPlayerData.diamons = DiamonManager.instance.GetDiamon();
             }
+
             SaveManager.instance.currentPlayerData.level = SceneManager.GetActiveScene().buildIndex;
             Debug.Log("Lưu dữ liệu Player vào bộ nhớ tạm thành công");
+        }
+    }
+
+    public void ResetPlayerState()
+    {
+        if (playerHealth != null)
+        {
+            if (SaveManager.instance != null && SaveManager.instance.currentPlayerData != null)
+            {
+                playerHealth.currentHealthHP = SaveManager.instance.currentPlayerData.currentHP;
+                playerHealth.currentHealthMP = SaveManager.instance.currentPlayerData.currentMP;
+            }
+
+            playerHealth.UpdateUIHealth();
         }
     }
 
@@ -198,7 +220,7 @@ public class Player : MonoBehaviour
         if (dashCoroutine != null) StopCoroutine(dashCoroutine);
         dashCoroutine = StartCoroutine(DashEffectCoroutine());
     }
-    
+
     // Coroutine liên tục sinh ra bóng mờ tại vị trí của người chơi khi đang lướt
     private IEnumerator DashEffectCoroutine()
     {
@@ -240,6 +262,7 @@ public class Player : MonoBehaviour
                 // Thực hiện coroutine làm mờ dần và tự hủy đối tượng bóng mờ
                 StartCoroutine(FadeGhostCoroutine(ghost, 0.35f));
             }
+
             yield return new WaitForSeconds(delay);
         }
     }
