@@ -3,6 +3,10 @@ using UnityEngine;
 
 public class PlayerJumpState : PlayerState
 {
+    // tránh ấn liên tục nhảy 2 lần   
+    private float groundCheckDelay = 0.1f;
+    private float groundCheckTimer;
+
     public PlayerJumpState(Player player, PlayerStateMachine stateMachine) : base(player, stateMachine)
     {
     }
@@ -11,6 +15,7 @@ public class PlayerJumpState : PlayerState
     public override void Enter()
     {
         base.Enter();
+        groundCheckTimer = groundCheckDelay;
         anim.SetBool("isJumping", true);
         core.Movement.SetVelocityY(player.jumpForce);
         JumpPressed = false;
@@ -25,13 +30,20 @@ public class PlayerJumpState : PlayerState
     {
         base.Update();
         player.ApplyVariableGravity();
-
+        
         int xInput = Mathf.RoundToInt(player.moveInput.x);
         core.Movement.CheckIfShouldFlip(xInput);
 
-        if (core.CollisionSenses.Ground || core.Movement.CurrentVelocity.y < 0.1f)
+        if (groundCheckTimer > 0f)
         {
-            stateMachine.ChangeState(player.idleState);
+            groundCheckTimer -= Time.deltaTime;
+        }
+        else
+        {
+            if (core.CollisionSenses.Ground || core.Movement.CurrentVelocity.y < 0.1f)
+            {
+                stateMachine.ChangeState(player.idleState);
+            }
         }
     }
 
