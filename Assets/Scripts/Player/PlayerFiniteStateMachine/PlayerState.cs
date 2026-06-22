@@ -66,4 +66,19 @@ public abstract class PlayerState : IState
     {
         isAbilityDone = true;
     }
+
+    // kiểm tra nhảy
+    protected bool CheckJump()
+    {
+        // nếu press jump và có coyote time thì chuyển sang trạng thái jump
+        if (player.jumpBufferTimeCounter > 0f && player.coyoteTimeCounter > 0f)
+        {
+            player.jumpBufferTimeCounter = 0f;
+            player.coyoteTimeCounter = 0f;
+            JumpPressed = false;
+            stateMachine.ChangeState(player.jumpState);
+            return true;
+        }
+        return false;
+    }
 }

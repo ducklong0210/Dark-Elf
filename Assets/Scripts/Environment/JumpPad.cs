@@ -7,11 +7,24 @@ public class JumpPad : MonoBehaviour
     private Animator anim;
 
     private float lastTriggerTime;
-    private float triggerCooldown = 0.1f; // thời gian giãn cách giữa các lần nẩy để tránh bị nhân đôi lực đẩy
+    private float triggerCooldown = 0.5f; // Tăng lên 0.5 giây để đảm bảo người chơi đã bay hẳn ra xa trước khi nhận lượt nảy tiếp theo
+
+    private Collider2D solidCollider; // collider vật lý (không phải trigger)
 
     void Start()
     {
         anim = GetComponent<Animator>();
+
+        // Tự động tìm collider vật lý (solid) của JumpPad
+        Collider2D[] colliders = GetComponents<Collider2D>();
+        foreach (var col in colliders)
+        {
+            if (!col.isTrigger)
+            {
+                solidCollider = col;
+                break;
+            }
+        }
     }
 
     private void OnTriggerEnter2D(Collider2D collision2D)
@@ -28,10 +41,25 @@ public class JumpPad : MonoBehaviour
             if (rb != null)
             {
                 anim.SetTrigger("isSpring");
-                // xóa hết vận tốc trục y để nhảy lên có độ cao đồng đều
-                rb.linearVelocity = new Vector2(rb.linearVelocity.x, 0f);
-                rb.AddForce(Vector2.up * doNay, ForceMode2D.Impulse);
+
+                // Tạm thời tắt collider vật lý để tránh việc animation co giãn đẩy Player xuyên thấu vật lý (depenetration)
+                if (solidCollider != null)
+                {
+                    solidCollider.enabled = false;
+                    Invoke(nameof(EnableSolidCollider), 0.5f); // Tăng lên 0.5 giây để tránh bật lại quá sớm khi Player chưa bay khỏi phạm vi tấm nhảy
+                }
+
+                // Thay vì dùng AddForce (cộng dồn lực), ta gán trực tiếp vận tốc trục Y để đảm bảo độ cao luôn cố định và không bao giờ bị cộng dồn lực gấp đôi
+                rb.linearVelocity = new Vector2(rb.linearVelocity.x, doNay);
             }
+        }
+    }
+
+    private void EnableSolidCollider()
+    {
+        if (solidCollider != null)
+        {
+            solidCollider.enabled = true;
         }
     }
 }

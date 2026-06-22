@@ -49,10 +49,8 @@ public class PlayerRunState : PlayerState
             stateMachine.ChangeState(player.kickState);
             return;
         }
-
-        if (JumpPressed && core.CollisionSenses.Ground)
+        if (CheckJump())
         {
-            stateMachine.ChangeState(player.jumpState);
             if (player.audioManager != null)
             {
                 player.audioManager.StopRunPlayer();

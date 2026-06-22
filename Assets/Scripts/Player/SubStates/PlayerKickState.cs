@@ -22,10 +22,8 @@ public class PlayerKickState : PlayerState
 
         if (!isAbilityDone) return;
 
-        if (JumpPressed && core.CollisionSenses.Ground)
+        if (CheckJump())
         {
-            JumpPressed = false;
-            stateMachine.ChangeState(player.jumpState);
             return;
         }
 

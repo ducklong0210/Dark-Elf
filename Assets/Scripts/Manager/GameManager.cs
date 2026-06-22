@@ -96,7 +96,6 @@ public class GameManager : MonoBehaviour
         btnResume.SetActive(true);
         pauseMenu.SetActive(true);
         btnControl.SetActive(false);
-
         AudioManager.instance.PauseGame();
         isPaused = true;
         Time.timeScale = 0;

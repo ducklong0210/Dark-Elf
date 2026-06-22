@@ -30,11 +30,8 @@ public class PlayerIdleState : PlayerState
             stateMachine.ChangeState(player.kickState);
             return;
         }
-
-        if (JumpPressed && core.CollisionSenses.Ground)
+        if (CheckJump())
         {
-            JumpPressed = false;
-            stateMachine.ChangeState(player.jumpState);
             return;
         }
 

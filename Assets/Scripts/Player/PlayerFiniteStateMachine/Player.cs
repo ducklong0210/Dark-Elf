@@ -10,6 +10,14 @@ public class Player : MonoBehaviour
     public float jumpForce;
     public float jumpCutMultiplier = 0.5f; // Hệ số giảm lực nhảy khi thả nút nhảy
 
+    [Header("Jump Assist Settings")]
+    public float coyoteTime = 0.2f;
+    public float jumpBufferTime = 0.2f;
+
+    public float coyoteTimeCounter;
+    public float jumpBufferTimeCounter;
+    private bool lastJumpPressed;
+
     [Header("Input Variables")]
     // Lưu trữ việc người chơi đang bấm gì để các State đọc và xử lý
     public Vector2 moveInput;
@@ -113,6 +121,28 @@ public class Player : MonoBehaviour
     private void Update()
     {
         core.LogicUpdate();
+
+        // Cập nhật Coyote Time
+        if (core.CollisionSenses.Ground)
+        {
+            coyoteTimeCounter = coyoteTime;
+        }
+        else
+        {
+            coyoteTimeCounter -= Time.deltaTime;
+        }
+
+        // Cập nhật Jump Buffer
+        if (jumpPressed)
+        {
+            jumpBufferTimeCounter = jumpBufferTime;
+            jumpPressed = false; // Reset ngay để không bị kẹt khi nhấn giữ hoặc dùng nút UI
+        }
+        else
+        {
+            jumpBufferTimeCounter -= Time.deltaTime;
+        }
+
         stateMachine.CurrentState.Update();
         HandleAnimation();
     }
