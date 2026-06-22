@@ -141,7 +141,6 @@ public class InventoryManager : MonoBehaviour
         addStatFromItem(data.equippedHelmetId);
         addStatFromItem(data.equippedArmorId);
         addStatFromItem(data.equippedPantsId);
-        addStatFromItem(data.equippedShoesId);
 
         int oldHpMax = data.hpMax;
         int oldMpMax = data.mpMax;

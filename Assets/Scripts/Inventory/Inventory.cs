@@ -83,14 +83,12 @@ public class Inventory : MonoBehaviour
             data.equippedHelmetId != lastHelmetId ||
             data.equippedArmorId != lastArmorId ||
             data.equippedPantsId != lastPantsId ||
-            data.equippedShoesId != lastShoesId ||
             (!initialDrawDone && hasProducts))
         {
             lastWeaponId = data.equippedWeaponId;
             lastHelmetId = data.equippedHelmetId;
             lastArmorId = data.equippedArmorId;
             lastPantsId = data.equippedPantsId;
-            lastShoesId = data.equippedShoesId;
 
             if (hasProducts)
             {
@@ -141,8 +139,7 @@ public class Inventory : MonoBehaviour
                 ("Vũ khí", data.equippedWeaponId, "Vũ khí"),
                 ("Mũ", data.equippedHelmetId, "Mũ"),
                 ("Áo Giáp", data.equippedArmorId, "Áo Giáp"),
-                ("Quần", data.equippedPantsId, "Quần"),
-                ("Giày", data.equippedShoesId, "Giày")
+                ("Quần", data.equippedPantsId, "Quần")
             };
 
             foreach (var slot in slots)

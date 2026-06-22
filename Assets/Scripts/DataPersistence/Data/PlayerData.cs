@@ -3,10 +3,10 @@ using UnityEngine;
 
 public class PlayerData
 {
-    public int currentHP = 120; // máu hiện tại
-    public int currentMP = 120;
-    public int hpMax = 120;
-    public int mpMax = 120;
+    public int currentHP; // máu hiện tại
+    public int currentMP ;
+    public int hpMax;
+    public int mpMax;
     public int coins = 20;
 
     // vị trí player
@@ -16,7 +16,7 @@ public class PlayerData
 
     public int level;
     public int diamons = 10; // kim cương 
-    public int damage = 20; // Sát thương cộng thêm từ trang bị shop
+    public int damage; // Sát thương cộng thêm từ trang bị shop
 
     // Chỉ số gốc (Base stats)
     public int hpMaxBase = 120;
@@ -29,5 +29,5 @@ public class PlayerData
     public string equippedHelmetId = "";
     public string equippedArmorId = "";
     public string equippedPantsId = "";
-    public string equippedShoesId = "";
+    // public string equippedShoesId = "";
 }

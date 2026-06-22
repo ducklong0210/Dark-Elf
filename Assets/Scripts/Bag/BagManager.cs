@@ -57,6 +57,7 @@ public class BagManager : MonoBehaviour
     {
         if (SaveManager.instance != null && SaveManager.instance.currentPlayerData != null)
         {
+            Debug.LogWarning("WeaponShopManager: Bạn đã sở hữu vật phẩm này rồi!");
             return SaveManager.instance.currentPlayerData.ownedItemIds != null &&
                    SaveManager.instance.currentPlayerData.ownedItemIds.Contains(itemId);
         }
