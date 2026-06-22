@@ -87,7 +87,7 @@ public class GoldShopManager : MonoBehaviour
         // Lưu dữ liệu vào file lưu trữ ngay lập tức
         SaveManager.instance.SavePlayerData();
 
-        // Đồng bộ lên các Manager trong màn chơi Gameplay (nếu có trong Scene hiện tại)
+        // Đồng bộ lên các Manager trong màn chơi Gameplay
         if (DiamonManager.instance != null)
         {
             DiamonManager.instance.SetDiamon(newDiamonds);

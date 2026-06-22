@@ -36,14 +36,12 @@ public class Bag : MonoBehaviour
             data.equippedHelmetId != lastBagHelmetId ||
             data.equippedArmorId != lastBagArmorId ||
             data.equippedPantsId != lastBagPantsId ||
-            data.equippedShoesId != lastBagShoesId ||
             (!initialBagDrawDone && hasProducts))
         {
             lastBagWeaponId = data.equippedWeaponId;
             lastBagHelmetId = data.equippedHelmetId;
             lastBagArmorId = data.equippedArmorId;
             lastBagPantsId = data.equippedPantsId;
-            lastBagShoesId = data.equippedShoesId;
 
             if (hasProducts)
             {
@@ -77,7 +75,6 @@ public class Bag : MonoBehaviour
 
         if (SaveManager.instance == null || SaveManager.instance.currentPlayerData == null) return;
         PlayerData data = SaveManager.instance.currentPlayerData;
-
         if (data.ownedItemIds == null || data.ownedItemIds.Count == 0)
         {
             Debug.Log("Bag: Túi đồ trống.");
@@ -94,8 +91,7 @@ public class Bag : MonoBehaviour
             bool isEquipped = (data.equippedWeaponId == itemId ||
                                data.equippedHelmetId == itemId ||
                                data.equippedArmorId == itemId ||
-                               data.equippedPantsId == itemId ||
-                               data.equippedShoesId == itemId);
+                               data.equippedPantsId == itemId);
 
             // Nếu đang trang bị (mặc) thì không hiển thị trong túi đồ (Bag)
             if (isEquipped) continue;
@@ -172,9 +168,7 @@ public class Bag : MonoBehaviour
         }
     }
 
-    /// <summary>
-    /// Hiển thị panel chi tiết thông tin của trang bị khi người chơi click chọn
-    /// </summary>
+    // Hiển thị panel chi tiết thông tin của trang bị khi người chơi click chọn
     public void ShowDetailPopup(WeaponShopProduct product)
     {
         if (detailPopupPanel == null)
@@ -208,10 +202,9 @@ public class Bag : MonoBehaviour
         bool isEquipped = (data.equippedWeaponId == product.id ||
                            data.equippedHelmetId == product.id ||
                            data.equippedArmorId == product.id ||
-                           data.equippedPantsId == product.id ||
-                           data.equippedShoesId == product.id);
+                           data.equippedPantsId == product.id);
 
-        // 1. Nút Mặc / Tháo (Equip/Unequip Button) trong bảng chi tiết
+        // Nút Mặc 
         Button equipBtn = UIText.instance.FindComponentInChild<Button>(detailPopupPanel, "EquipButton");
         if (equipBtn != null)
         {
@@ -249,7 +242,7 @@ public class Bag : MonoBehaviour
             });
         }
 
-        // 2. Nút Bỏ ra (Discard Button) trong bảng chi tiết
+        //  Nút Bỏ ra
         Button discardBtn = UIText.instance.FindComponentInChild<Button>(detailPopupPanel, "DiscardButton");
         if (discardBtn != null)
         {
@@ -271,19 +264,15 @@ public class Bag : MonoBehaviour
                     InventoryManager.instance.UnequipItem(product.type);
                 }
 
-                // Xóa vật phẩm khỏi danh sách sở hữu (mất luôn)
+                // Xóa vật phẩm khỏi danh sách sở hữu 
                 if (data.ownedItemIds.Contains(product.id))
                 {
                     data.ownedItemIds.Remove(product.id);
                 }
 
-                // Lưu dữ liệu lại
+                // cập nhật và lưu dữ liệu
                 SaveManager.instance.SavePlayerData();
-
-                // Đóng bảng chi tiết
                 detailPopupPanel.SetActive(false);
-
-                // Cập nhật lại Túi đồ và Hành trang UI
                 ShowBag();
                 Inventory inventoryUI = FindAnyObjectByType<Inventory>();
                 if (inventoryUI != null) inventoryUI.ShowInventory();

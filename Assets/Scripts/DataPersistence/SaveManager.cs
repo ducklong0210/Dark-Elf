@@ -74,7 +74,6 @@ public class SaveManager : MonoBehaviour
             if (currentPlayerData.equippedHelmetId == null) currentPlayerData.equippedHelmetId = "";
             if (currentPlayerData.equippedArmorId == null) currentPlayerData.equippedArmorId = "";
             if (currentPlayerData.equippedPantsId == null) currentPlayerData.equippedPantsId = "";
-            if (currentPlayerData.equippedShoesId == null) currentPlayerData.equippedShoesId = "";
         }
         else
         {
@@ -97,18 +96,17 @@ public class SaveManager : MonoBehaviour
 
         currentPlayerData.currentHP = currentPlayerData.hpMax;
         currentPlayerData.currentMP = currentPlayerData.mpMax;
-        currentPlayerData.coins = 0;
-        currentPlayerData.diamons = 0;
+        currentPlayerData.coins = 20;
+        currentPlayerData.diamons = 10;
 
         currentPlayerData.ownedItemIds = new List<string>();
         currentPlayerData.equippedWeaponId = "";
         currentPlayerData.equippedHelmetId = "";
         currentPlayerData.equippedArmorId = "";
         currentPlayerData.equippedPantsId = "";
-        currentPlayerData.equippedShoesId = "";
 
-        currentPlayerData.x = -40f;
-        currentPlayerData.y = 1f;
+        currentPlayerData.x = -42f;
+        currentPlayerData.y = 3f;
         currentPlayerData.z = 0f;
 
         // Lưu dữ liệu nhân vật mới xuống ổ cứng ngay lập tức

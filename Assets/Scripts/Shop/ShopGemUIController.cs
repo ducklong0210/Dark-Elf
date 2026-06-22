@@ -17,9 +17,7 @@ public class ShopGemUIController : MonoBehaviour
         ShowShop(showDiamondShopOnStart);
     }
 
-    /// <summary>
-    /// Hiển thị Shop tương ứng (True: Diamond Shop, False: Gold Shop)
-    /// </summary>
+    // Hiển thị Shop tương ứng 
     public void ShowShop(bool isDiamondShop)
     {
         //Dọn dẹp toàn bộ sản phẩm cũ đang hiển thị
@@ -39,9 +37,7 @@ public class ShopGemUIController : MonoBehaviour
         }
     }
 
-    /// <summary>
-    /// Hiển thị danh sách sản phẩm nạp Kim Cương (Tiền thật VND -> Kim Cương)
-    /// </summary>
+    ///Hiển thị danh sách sản phẩm nạp Kim Cương 
     private void DisplayDiamondShop()
     {
         if (DiamondShopManager.instance == null)
@@ -83,9 +79,7 @@ public class ShopGemUIController : MonoBehaviour
         }
     }
 
-    /// <summary>
-    /// Hiển thị danh sách gói đổi Vàng (Kim Cương -> Vàng)
-    /// </summary>
+    // Hiển thị danh sách gói đổi Vàng 
     private void DisplayGoldShop()
     {
         if (GoldShopManager.instance == null)
