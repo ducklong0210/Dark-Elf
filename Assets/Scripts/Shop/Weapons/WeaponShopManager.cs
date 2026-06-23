@@ -65,17 +65,16 @@ public class WeaponShopManager : MonoBehaviour
         }
 
         // Kiểm tra xem người chơi đã sở hữu món đồ này chưa
-        // if (SaveManager.instance.currentPlayerData.ownedItemIds == null)
-        // {
-        //     SaveManager.instance.currentPlayerData.ownedItemIds = new List<string>();
-        // }
-        //
-        // if (SaveManager.instance.currentPlayerData.ownedItemIds.Contains(product.id))
-        // {
-        //     Debug.LogWarning("WeaponShopManager: Bạn đã sở hữu vật phẩm này rồi!");
-        //     return;
-        // }
-        BagManager.instance.HasItem(product.id);
+        if (SaveManager.instance.currentPlayerData.ownedItemIds == null)
+        {
+            SaveManager.instance.currentPlayerData.ownedItemIds = new List<string>();
+        }
+        
+        if (SaveManager.instance.currentPlayerData.ownedItemIds.Contains(product.id))
+        {
+            Debug.LogWarning("WeaponShopManager: Bạn đã sở hữu vật phẩm này rồi!");
+            return;
+        }
             
         int currentDiamonds = SaveManager.instance.currentPlayerData.diamons;
         int currentGold = SaveManager.instance.currentPlayerData.coins;
@@ -101,8 +100,7 @@ public class WeaponShopManager : MonoBehaviour
         SaveManager.instance.currentPlayerData.coins = newGold;
 
         // Thêm vật phẩm vào túi đồ (ownedItemIds)
-        // SaveManager.instance.currentPlayerData.ownedItemIds.Add(product.id);
-        BagManager.instance.AddOwnedItem(product.id);
+        SaveManager.instance.currentPlayerData.ownedItemIds.Add(product.id);
 
         // Lưu dữ liệu vào file lưu trữ ngay lập tức
         SaveManager.instance.SavePlayerData();
