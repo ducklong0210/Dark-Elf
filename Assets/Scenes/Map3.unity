@@ -22103,18 +22103,6 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1743870038}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
       - m_Target: {fileID: 479817329}
         m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
         m_MethodName: SetActive
@@ -28668,9 +28656,9 @@ PolygonCollider2D:
   m_Points:
     m_Paths:
     - - {x: 48.105335, y: 15.508192}
-      - {x: -34.800884, y: 15.952108}
-      - {x: -34.61335, y: -11.128473}
-      - {x: -33.926216, y: 15.355368}
+      - {x: -35.56279, y: 15.999727}
+      - {x: -35.280018, y: -11.033236}
+      - {x: -35.164314, y: 15.641083}
       - {x: 47.423004, y: 15.090981}
       - {x: 47.818954, y: -10.935811}
   m_UseDelaunayMesh: 1

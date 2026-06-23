@@ -12,11 +12,7 @@ public class BagUI : MonoBehaviour
     {
         img_btn_bag.SetActive(true);
     }
-
-    // Update is called once per frame
-    void Update()
-    {
-    }
+    
 
     public void OpenBag()
     {

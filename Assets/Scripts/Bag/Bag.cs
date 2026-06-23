@@ -75,6 +75,7 @@ public class Bag : MonoBehaviour
 
         if (SaveManager.instance == null || SaveManager.instance.currentPlayerData == null) return;
         PlayerData data = SaveManager.instance.currentPlayerData;
+
         if (data.ownedItemIds == null || data.ownedItemIds.Count == 0)
         {
             Debug.Log("Bag: Túi đồ trống.");
@@ -117,11 +118,14 @@ public class Bag : MonoBehaviour
                     }
                 }
             }
-
+            
             if (clickTarget != null)
             {
                 clickTarget.onClick.RemoveAllListeners();
-                clickTarget.onClick.AddListener(() => { ShowDetailPopup(product); });
+                clickTarget.onClick.AddListener(() =>
+                {
+                    ShowDetailPopup(product);
+                });
             }
 
             // Nút hành động: Nếu đang mặc thì hiển thị "Tháo", chưa mặc hiển thị "Mặc"
@@ -171,6 +175,7 @@ public class Bag : MonoBehaviour
     // Hiển thị panel chi tiết thông tin của trang bị khi người chơi click chọn
     public void ShowDetailPopup(WeaponShopProduct product)
     {
+        
         if (detailPopupPanel == null)
         {
             Debug.LogWarning("Bag: Chưa gán detailPopupPanel trong Inspector.");
@@ -194,7 +199,7 @@ public class Bag : MonoBehaviour
                 rarityParent.gameObject.SetActive(i == product.rarity);
             }
         }
-
+        
         if (SaveManager.instance == null || SaveManager.instance.currentPlayerData == null) return;
         PlayerData data = SaveManager.instance.currentPlayerData;
 
@@ -264,7 +269,7 @@ public class Bag : MonoBehaviour
                     InventoryManager.instance.UnequipItem(product.type);
                 }
 
-                // Xóa vật phẩm khỏi danh sách sở hữu 
+                // Xóa vật phẩm khỏi danh sách sở hữu (mất luôn)
                 if (data.ownedItemIds.Contains(product.id))
                 {
                     data.ownedItemIds.Remove(product.id);

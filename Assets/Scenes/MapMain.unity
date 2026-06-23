@@ -31340,18 +31340,6 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 927713263}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
       - m_Target: {fileID: 353836425}
         m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
         m_MethodName: SetActive
@@ -32883,8 +32871,8 @@ PolygonCollider2D:
       - {x: 0.6855283, y: 10.19853}
       - {x: -51.405598, y: 10.014479}
       - {x: -51.388927, y: -4.8343816}
-      - {x: -51.034523, y: -4.836163}
-      - {x: -51.04469, y: 9.605391}
+      - {x: -50.84538, y: -4.836163}
+      - {x: -50.855545, y: 9.605391}
       - {x: 0.76980877, y: 9.623516}
       - {x: 4.9399204, y: 13.256567}
       - {x: 23.213287, y: 13.254292}
@@ -37130,15 +37118,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 734335952765113282, guid: a155adcdd415b3c42993f5a4d4289195, type: 3}
       propertyPath: m_Points.m_Paths.Array.data[0].Array.data[8].x
-      value: -29.911266
+      value: -33.315865
       objectReference: {fileID: 0}
     - target: {fileID: 734335952765113282, guid: a155adcdd415b3c42993f5a4d4289195, type: 3}
       propertyPath: m_Points.m_Paths.Array.data[0].Array.data[8].y
-      value: 9.53517
+      value: 9.724314
       objectReference: {fileID: 0}
     - target: {fileID: 734335952765113282, guid: a155adcdd415b3c42993f5a4d4289195, type: 3}
       propertyPath: m_Points.m_Paths.Array.data[0].Array.data[9].x
-      value: -29.848705
+      value: -33.190254
       objectReference: {fileID: 0}
     - target: {fileID: 734335952765113282, guid: a155adcdd415b3c42993f5a4d4289195, type: 3}
       propertyPath: m_Points.m_Paths.Array.data[0].Array.data[9].y

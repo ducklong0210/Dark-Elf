@@ -13,7 +13,6 @@ public class Inventory : MonoBehaviour
     public TextMeshProUGUI textUpdateMP;
     public TextMeshProUGUI textUpdateDame;
 
-    [Header("Fixed Equipment Images (Drag & Drop)")]
     public Image weaponImage;
 
     public Image helmetImage;
@@ -21,6 +20,13 @@ public class Inventory : MonoBehaviour
     public Image pantsImage;
     public Image shoesImage;
 
+    private string lastWeaponId;
+    private string lastHelmetId;
+    private string lastArmorId;
+    private string lastPantsId;
+    private string lastShoesId;
+    private bool initialDrawDone = false;
+    
     void Awake()
     {
         if (instance == null)
@@ -44,12 +50,7 @@ public class Inventory : MonoBehaviour
         ShowInventory();
     }
 
-    private string lastWeaponId;
-    private string lastHelmetId;
-    private string lastArmorId;
-    private string lastPantsId;
-    private string lastShoesId;
-    private bool initialDrawDone = false;
+   
 
     void Update()
     {
@@ -104,19 +105,19 @@ public class Inventory : MonoBehaviour
         if (SaveManager.instance == null || SaveManager.instance.currentPlayerData == null) return;
         PlayerData data = SaveManager.instance.currentPlayerData;
 
-        // Cập nhật trực tiếp 5 ô ảnh trang bị cố định từ Inspector
+        // Cập nhật trực tiếp 4 ô ảnh trang bị cố định từ Inspector
         UpdateSlotImage(weaponImage, data.equippedWeaponId, "Vũ khí");
         UpdateSlotImage(helmetImage, data.equippedHelmetId, "Mũ");
         UpdateSlotImage(bodyImage, data.equippedArmorId, "Áo Giáp");
         UpdateSlotImage(pantsImage, data.equippedPantsId, "Quần");
 
-        // --- Cập nhật danh sách cuộn cũ làm Fallback ---
+        // Cập nhật danh sách cuộn cũ
         bool hasFixedImages = (weaponImage != null || helmetImage != null || bodyImage != null || pantsImage != null ||
                                shoesImage != null);
 
         if (hasFixedImages)
         {
-            // Nếu dùng chế độ ô ảnh cố định, dọn sạch content list cũ để tránh hiển thị song song
+            // dọn sạch content list cũ để tránh hiển thị song song
             if (contentInventoryItems != null)
             {
                 foreach (Transform child in contentInventoryItems)
@@ -191,38 +192,13 @@ public class Inventory : MonoBehaviour
                 }
                 else
                 {
-                    UIText.instance.SetText(itemUI, "NameText", $"{slot.slotName}: Trống");
-                    UIText.instance.SetText(itemUI, "DescText", "Chưa trang bị vật phẩm.");
-
-                    Transform iconTrans = UIText.instance.FindChildRecursive(itemUI.transform, "Icon");
-                    if (iconTrans != null)
-                    {
-                        Image img = iconTrans.GetComponent<Image>();
-                        if (img != null) img.sprite = null;
-                    }
-
-                    Button actionBtn = UIText.instance.FindComponentInChild<Button>(itemUI, "BuyButton");
-                    if (actionBtn == null)
-                        actionBtn = UIText.instance.FindComponentInChild<Button>(itemUI, "EquipButton");
-                    if (actionBtn == null) actionBtn = itemUI.GetComponentInChildren<Button>();
-
-                    if (actionBtn != null) actionBtn.gameObject.SetActive(false);
-
-                    UIText.instance.SetBadgeActive(itemUI, "Featured", false);
-                    UIText.instance.SetBadgeActive(itemUI, "BestSeller", false);
+                    Debug.LogError(" Lỗi không tồn tại sản phẩm");
                 }
-
-                Transform gemIcon = UIText.instance.FindChildRecursive(itemUI.transform, "GemIcon");
-                if (gemIcon != null) gemIcon.gameObject.SetActive(false);
-                Transform goldIcon = UIText.instance.FindChildRecursive(itemUI.transform, "GoldIcon");
-                if (goldIcon != null) goldIcon.gameObject.SetActive(false);
             }
         }
     }
 
-    /// <summary>
-    /// Cập nhật UI Image trực tiếp cho một Slot cố định được kéo thả
-    /// </summary>
+    // Cập nhật UI Image cho một Slot cố định
     private void UpdateSlotImage(Image slotImage, string equippedId, string slotType)
     {
         if (slotImage == null) return;
@@ -251,24 +227,10 @@ public class Inventory : MonoBehaviour
             {
                 Debug.LogWarning($"Inventory: Không tìm thấy ảnh '{product.image_name}' trong Resources/UI/Products/");
             }
-
-            // Gán sự kiện Click vào chính Image (hoặc Button đính kèm trên nó) để tháo trang bị
-            Button btn = slotImage.GetComponent<Button>();
-            if (btn != null)
-            {
-                btn.onClick.RemoveAllListeners();
-                btn.onClick.AddListener(() =>
-                {
-                    InventoryManager.instance.UnequipItem(slotType);
-                    ShowInventory();
-                    Bag bagUI = FindAnyObjectByType<Bag>();
-                    if (bagUI != null) bagUI.ShowBag();
-                });
-            }
         }
         else
         {
-            // Trống: Làm trong suốt ảnh (hoặc gán sprite mặc định của bạn nếu có)
+            // Trống: Làm trong suốt ảnh 
             slotImage.sprite = null;
             Color c = slotImage.color;
             c.a = 0f; // Trong suốt để lộ khung ô trống bên dưới

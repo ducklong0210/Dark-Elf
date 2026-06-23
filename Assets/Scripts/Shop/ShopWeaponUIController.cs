@@ -3,7 +3,8 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 
-public class ShopWeaponUIController : MonoBehaviour
+public class 
+    ShopWeaponUIController : MonoBehaviour
 {
     public GameObject productItemPrefab;
 
