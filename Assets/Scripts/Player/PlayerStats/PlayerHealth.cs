@@ -82,6 +82,15 @@ public class PlayerHealth : MonoBehaviour
         playerStats.UpdateBarMP(currentHealthMP, SaveManager.instance.currentPlayerData.mpMax);
     }
 
+    public void Heal(int healAmount)
+    {
+        currentHealthHP += healAmount;
+        if (currentHealthHP > SaveManager.instance.currentPlayerData.hpMax)
+        {
+            currentHealthHP = SaveManager.instance.currentPlayerData.hpMax;
+        }
+    }
+    
     private void Update()
     {
     }

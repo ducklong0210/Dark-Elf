@@ -16,14 +16,10 @@
       <change beforePath="$PROJECT_DIR$/Assets/Scenes/Map2.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Map2.unity" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scenes/Map3.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Map3.unity" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scenes/MapMain.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/MapMain.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Bag/Bag.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Bag/Bag.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Bag/BagManager.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Bag/BagManager.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Bag/BagUI.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Bag/BagUI.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Inventory/Inventory.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Inventory/Inventory.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Shop/ShopWeaponUIController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Shop/ShopWeaponUIController.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Shop/Weapons/WeaponShopManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Shop/Weapons/WeaponShopManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Audio/AudioManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Audio/AudioManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerStats/PlayerHealth.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerStats/PlayerHealth.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -164,60 +160,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000062238052" />
-      <entry key="S2" value="1.0149330517125512" />
-      <entry key="S5" value="1.2820503284560498" />
-      <entry key="S10" value="1.7582312203682366" />
-      <entry key="S30" value="2.7330209126479135" />
-      <entry key="S60" value="3.6851390666224453" />
-      <entry key="M2" value="6.017662423449012" />
-      <entry key="M5" value="12.050014432798383" />
-      <entry key="M10" value="16.742893291112388" />
-      <entry key="M15" value="19.08010238175417" />
-      <entry key="M30" value="22.48629268118217" />
-      <entry key="H1" value="25.10017710554531" />
-      <entry key="H2" value="26.907264213117156" />
-      <entry key="H4" value="30.7335890960394" />
-      <entry key="D1" value="169.87758955494544" />
-      <entry key="W1" value="1261.5594071257874" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.000000000641119" />
+      <entry key="S30" value="1.0032020080707877" />
+      <entry key="S60" value="1.1760700175399825" />
+      <entry key="M2" value="2.461940768054368" />
+      <entry key="M5" value="7.194260350075863" />
+      <entry key="M10" value="11.6402117904946" />
+      <entry key="M15" value="13.850960514830904" />
+      <entry key="M30" value="16.590380060356686" />
+      <entry key="H1" value="18.20110405109414" />
+      <entry key="H2" value="19.075594180910528" />
+      <entry key="H4" value="19.53258195383549" />
+      <entry key="D1" value="51.308587286863684" />
+      <entry key="W1" value="1011.0514659096397" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.4773775369614504E-69" />
-      <entry key="MS500" value="1.713655068119275E-14" />
-      <entry key="S2" value="3.933554053820561E-4" />
-      <entry key="S5" value="0.05810667504056345" />
-      <entry key="S10" value="0.3570875348272418" />
-      <entry key="S30" value="1.9000816561361964" />
-      <entry key="S60" value="3.6609826491964506" />
-      <entry key="M2" value="5.731727149992902" />
-      <entry key="M5" value="8.625820961344767" />
-      <entry key="M10" value="10.427329253148532" />
-      <entry key="M15" value="11.273992113115785" />
-      <entry key="M30" value="12.507385240961982" />
-      <entry key="H1" value="13.483820928093472" />
-      <entry key="H2" value="14.180709270204686" />
-      <entry key="H4" value="15.622810784803976" />
-      <entry key="D1" value="50.145648639132865" />
-      <entry key="W1" value="287.95443521282573" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="2.4694576345343426E-192" />
+      <entry key="S2" value="1.2536146325300645E-48" />
+      <entry key="S5" value="7.068082524433287E-20" />
+      <entry key="S10" value="3.194029582346054E-10" />
+      <entry key="S30" value="0.0012503457895619683" />
+      <entry key="S60" value="0.062441163242621646" />
+      <entry key="M2" value="0.5378105350306723" />
+      <entry key="M5" value="2.5974287702364047" />
+      <entry key="M10" value="4.739705125474806" />
+      <entry key="M15" value="5.844006220883846" />
+      <entry key="M30" value="7.2370182015353555" />
+      <entry key="H1" value="8.066327718464692" />
+      <entry key="H2" value="8.519290417715728" />
+      <entry key="H4" value="8.75664680178869" />
+      <entry key="D1" value="18.116227552829677" />
+      <entry key="W1" value="234.84887477326686" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="5.869652832299042E-38" />
-      <entry key="MS500" value="3.9061182551483683E-8" />
-      <entry key="S2" value="0.02466595349229348" />
-      <entry key="S5" value="0.453279027540901" />
-      <entry key="S10" value="1.3917779259142145" />
-      <entry key="S30" value="4.202573584454034" />
-      <entry key="S60" value="7.058832126687935" />
-      <entry key="M2" value="11.555746084998404" />
-      <entry key="M5" value="20.560181801201217" />
-      <entry key="M10" value="27.098820752702732" />
-      <entry key="M15" value="30.30209920589718" />
-      <entry key="M30" value="34.96449141366647" />
-      <entry key="H1" value="38.56817128613489" />
-      <entry key="H2" value="41.079635512061714" />
-      <entry key="H4" value="46.35189944364362" />
-      <entry key="D1" value="220.0211471862467" />
-      <entry key="W1" value="1549.5119013771148" />
+      <entry key="MS100" value="0.010380357922628994" />
+      <entry key="MS500" value="0.40109058317624313" />
+      <entry key="S2" value="0.7958122434730499" />
+      <entry key="S5" value="0.912692005751846" />
+      <entry key="S10" value="0.9553491545732147" />
+      <entry key="S30" value="0.9890594838439953" />
+      <entry key="S60" value="1.2241945863622055" />
+      <entry key="M2" value="2.970201545571612" />
+      <entry key="M5" value="9.74854716231718" />
+      <entry key="M10" value="16.34385858990707" />
+      <entry key="M15" value="19.666141809332096" />
+      <entry key="M30" value="23.810024443493877" />
+      <entry key="H1" value="26.25787494134181" />
+      <entry key="H2" value="27.58987011749381" />
+      <entry key="H4" value="28.286659832701357" />
+      <entry key="D1" value="69.42399005144964" />
+      <entry key="W1" value="1245.8987519635457" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -388,6 +384,8 @@
       <workItem from="1782019473588" duration="6772000" />
       <workItem from="1782032249983" duration="1795000" />
       <workItem from="1782111268039" duration="11246000" />
+      <workItem from="1782221865831" duration="593000" />
+      <workItem from="1782223360098" duration="9661000" />
     </task>
     <task id="LOCAL-00001" summary="Commit thử">
       <option name="closed" value="true" />
