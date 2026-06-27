@@ -19,6 +19,8 @@ public class MapManager : MonoBehaviour
 
     // Sự kiện khi người chơi hoàn thành màn
     public event Action<int, int, string, string> OnWinTriggered;
+    
+    public event Action<string, string> OnRelayTriggered;
 
     // Để lưu tạm thông tin chuyển cảnh khi win
     [HideInInspector] public string nextSceneName;
@@ -41,29 +43,14 @@ public class MapManager : MonoBehaviour
 
     void Start()
     {
-        // Tìm đối tượng và tính tổng điểm
-        AutoFindGameObjectsWithTag();
+        // Dọn dẹp các phần tử null nếu có sẵn trong List từ trước
+        activeStars.RemoveAll(item => item == null);
+        
+        // tính tổng điểm sao
         CalculateMaxScore();
     }
 
-    // Tìm các đối tượng Enemy, Coin và Star trong scene để tự động thêm vào danh sách
-    private void AutoFindGameObjectsWithTag()
-    {
-        // Dọn dẹp các phần tử null nếu có sẵn trong List từ trước
-        activeStars.RemoveAll(item => item == null);
-
-        // Quét Star tìm tất cả star có tag thêm vào list
-        // GameObject[] stars = GameObject.FindGameObjectsWithTag("Star");
-        // foreach (GameObject star in stars)
-        // {
-        //     if (star != null && !activeStars.Contains(star))
-        //     {
-        //         activeStars.Add(star);
-        //     }
-        // }
-    }
-
-    /// Tính tổng điểm tối đa trực tiếp từ danh sách sao
+    // Tính tổng điểm tối đa trực tiếp từ danh sách sao
     private void CalculateMaxScore()
     {
         // Tổng số sao trên bản đồ (mặc định là 3 nếu không tìm thấy sao nào)
@@ -107,7 +94,7 @@ public class MapManager : MonoBehaviour
     {
         AddScore(1); // Mỗi ngôi sao ăn được cộng 1 điểm
     }
-
+   
     // Được gọi bởi NextScene khi người chơi va chạm cổng Win
     public void OnLevelComplete(string nextScene, string spawnPointID)
     {
@@ -118,5 +105,13 @@ public class MapManager : MonoBehaviour
         OnWinTriggered?.Invoke(playerCurrentScore, maxScore, nextScene, spawnPointID);
 
         Debug.Log($"[MapManager] Va chạm cổng Win. Điểm đạt được: {playerCurrentScore}/{maxScore}");
+    }
+
+    public void OnRelay(string replayScene, string spawnPointID)
+    {
+        nextSceneName = replayScene;
+        nextSpawnPointID = spawnPointID;
+        
+        OnRelayTriggered?.Invoke(replayScene, spawnPointID);
     }
 }
