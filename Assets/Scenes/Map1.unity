@@ -29518,10 +29518,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Enemy_Demon_Archer1
       objectReference: {fileID: 0}
-    - target: {fileID: 2116958948576311279, guid: 6fbcc6bf4515a4bc7a44d3db641aac1a, type: 3}
-      propertyPath: maxHealth
-      value: 50
-      objectReference: {fileID: 0}
     - target: {fileID: 5026235083170132881, guid: 6fbcc6bf4515a4bc7a44d3db641aac1a, type: 3}
       propertyPath: m_LocalPosition.x
       value: 21.593311
@@ -33373,7 +33369,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6090155807270609828, guid: be64825f1bd224a0b8650d4895deb80b, type: 3}
       propertyPath: maxHealth
-      value: 60
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 6090155807270609828, guid: be64825f1bd224a0b8650d4895deb80b, type: 3}
       propertyPath: currentHealth
@@ -36272,7 +36268,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6090155807270609828, guid: be64825f1bd224a0b8650d4895deb80b, type: 3}
       propertyPath: maxHealth
-      value: 60
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 6090155807270609828, guid: be64825f1bd224a0b8650d4895deb80b, type: 3}
       propertyPath: currentHealth

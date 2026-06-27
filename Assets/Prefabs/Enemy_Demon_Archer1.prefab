@@ -143,7 +143,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1086988431
-  m_SortingLayer: 8
+  m_SortingLayer: 9
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -675295658724836079, guid: dd5288fffcc97e842bf9331ece2d173d, type: 3}
@@ -255,7 +255,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DemonArcher1
   enemyData: {fileID: 11400000, guid: 102155edbe72d674b87bc79201e9a95d, type: 2}
   startPos: {x: 0, y: 0, z: 0}
-  maxHealth: 40
+  maxHealth: 35
   currentHealth: 10
   wallCheck: {fileID: 4244927234359212652}
   ledgeCheck: {fileID: 4163548844636808979}

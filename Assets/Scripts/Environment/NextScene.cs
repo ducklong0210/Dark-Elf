@@ -30,15 +30,19 @@ public class NextScene : MonoBehaviour
             // Thiết lập Spawn Point mục tiêu và hiển thị bảng tổng kết thông qua MapManager
             if (MapManager.instance != null)
             {
-                if (MapManager.instance.maxScore <= 0)
+                MapManager.instance.OnLevelComplete(sceneName, targetSpawnPointID);
+            }
+            else
+            {
+                // Fallback chuyển cảnh ngay lập tức nếu trong scene không có MapManager
+                if (LevelManager.instance != null)
                 {
-                    MapManager.instance.OnRelay(sceneName, targetSpawnPointID);
-                    Debug.Log("Relay");
+                    LevelManager.instance.targetSpawnPointID = targetSpawnPointID;
+                    LevelManager.instance.LoadScene(sceneName);
                 }
                 else
                 {
-                    MapManager.instance.OnLevelComplete(sceneName, targetSpawnPointID);
-                    Debug.Log("Level Complete");
+                    SceneManager.LoadScene(sceneName);
                 }
             }
         }
