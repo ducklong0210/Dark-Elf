@@ -215,7 +215,7 @@ public class LevelManager : MonoBehaviour
 
         yield return new WaitForSecondsRealtime(0.1f);
 
-        // Sau khi load xong scene mới, tìm lại CanvasGroup của scene mới nếu có
+        // Sau khi load xong scene mới, tìm lại CanvasGroup của scene mới
         CanvasGroup[] newGroups = FindObjectsOfType<CanvasGroup>(true);
         if (newGroups.Length > 0)
         {

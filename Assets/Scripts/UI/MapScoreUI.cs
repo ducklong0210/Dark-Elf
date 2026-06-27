@@ -8,6 +8,7 @@ public class MapScoreUI : MonoBehaviour
     public Image fillImage;
 
     public GameObject winPanel;
+    public GameObject replayPanel;
     public Image winFillImage;
     public TextMeshProUGUI winTextRatio;
     public TextMeshProUGUI winTextCoin;
@@ -23,11 +24,18 @@ public class MapScoreUI : MonoBehaviour
             winPanel.SetActive(false);
         }
 
+        if (replayPanel != null)
+        {
+            replayPanel.SetActive(false);
+        }
+
         // Đăng ký nhận sự kiện từ MapManager
         if (MapManager.instance != null)
         {
             MapManager.instance.OnScoreChanged += UpdateHUD;
             MapManager.instance.OnWinTriggered += ShowWinPanel;
+
+            MapManager.instance.OnRelayTriggered += ShowReplayPanel;
         }
     }
 
@@ -38,6 +46,8 @@ public class MapScoreUI : MonoBehaviour
         {
             MapManager.instance.OnScoreChanged -= UpdateHUD;
             MapManager.instance.OnWinTriggered -= ShowWinPanel;
+            
+            MapManager.instance.OnRelayTriggered -= ShowReplayPanel;
         }
     }
 
@@ -67,6 +77,16 @@ public class MapScoreUI : MonoBehaviour
             // Chạy Coroutine tăng thanh điểm và mở khóa sao
             StartCoroutine(AnimateWinPanelRoutine(finalScore, maxScore));
         }
+    }
+
+    private void ShowReplayPanel(string replayScene, string spawnPointID)
+    {
+        if (replayPanel != null)
+        {
+            replayPanel.SetActive(true);
+            Time.timeScale = 0f;
+        }
+        
     }
 
     // Coroutine chạy thanh fill và active sao theo từng mốc điểm
