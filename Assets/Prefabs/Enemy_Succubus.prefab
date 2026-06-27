@@ -687,7 +687,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1086988431
-  m_SortingLayer: 8
+  m_SortingLayer: 9
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 2350827117212737455, guid: cbec86aedca511d428ba42d0fb2d85a7, type: 3}
@@ -821,7 +821,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Succubus
   enemyData: {fileID: 11400000, guid: 7e359d0ec176eca45aadc7bb607a8781, type: 2}
   startPos: {x: 0, y: 0, z: 0}
-  maxHealth: 60
+  maxHealth: 50
   currentHealth: 0
   wallCheck: {fileID: 6670283884628795620}
   ledgeCheck: {fileID: 5730546740269382706}
