@@ -21,6 +21,8 @@ public class GameManager : MonoBehaviour
     public GameObject btnControl;
     private Player player;
 
+
+    public Toggle isControl;
     //Coin
     public TextMeshProUGUI coin;
     public TextMeshProUGUI diamon;
@@ -82,7 +84,8 @@ public class GameManager : MonoBehaviour
         btnPause.SetActive(true);
         btnResume.SetActive(false);
         pauseMenu.SetActive(false);
-        btnControl.SetActive(true);
+        // Bật nút điều khiển nếu Toggle đang ở trạng thái On (mặc định là true nếu không kéo Toggle vào)
+        btnControl.SetActive(isControl != null ? isControl.isOn : true);
         informationMenu.SetActive(false);
         AudioManager.instance.ResumGame();
         isPaused = false;
@@ -112,6 +115,24 @@ public class GameManager : MonoBehaviour
         isPaused = true;
         Time.timeScale = 0;
     }
+    
+    public void isActiveControl(bool isOn)
+        {
+            btnControl.SetActive(isOn);
+    }
+
+    // public void isActiveControl()
+    // {
+    //     if (isControl.value == 0)
+    //     {
+    //         btnControl.SetActive(false);
+    //     }
+    //     else if (isControl.value == 1)
+    //     {
+    //         btnControl.SetActive(true);
+    //     }
+    // }
+
 
     // hàm này dùng để ẩn các gamemanager ở menu và launch tránh lỗi hiển thị ui ở 2 màn menu
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
@@ -135,6 +156,12 @@ public class GameManager : MonoBehaviour
             if (pauseMenu != null) pauseMenu.SetActive(false);
             if (informationMenu != null) informationMenu.SetActive(false);
             if (over != null) over.SetActive(false);
+
+            // Đảm bảo trạng thái nút điều khiển được cập nhật theo cài đặt của Toggle khi vào màn mới
+            if (btnControl != null)
+            {
+                btnControl.SetActive(isControl != null ? isControl.isOn : true);
+            }
         }
     }
 

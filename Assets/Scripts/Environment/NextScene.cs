@@ -5,10 +5,11 @@ using UnityEngine.SceneManagement;
 public class NextScene : MonoBehaviour
 {
     [SerializeField] private string sceneName;
-
-    [Tooltip("ID của Spawn Point cần đến ở map tiếp theo")] [SerializeField]
-    private string targetSpawnPointID;
-
+    [SerializeField] private string targetSpawnPointID;
+    
+    [SerializeField] private string sceneNameMap;
+    [SerializeField] private string targetSpawnPointIDMap;
+    
     private bool hasTriggered = false;
 
     // chạm vào đổi qua scene mới hoặc quay lại scene
@@ -30,7 +31,14 @@ public class NextScene : MonoBehaviour
             // Thiết lập Spawn Point mục tiêu và hiển thị bảng tổng kết thông qua MapManager
             if (MapManager.instance != null)
             {
-                MapManager.instance.OnLevelComplete(sceneName, targetSpawnPointID);
+                if (MapManager.instance.playerCurrentScore >= 1)
+                {
+                    MapManager.instance.OnLevelComplete(sceneName, targetSpawnPointID);
+                }
+                else if (MapManager.instance.playerCurrentScore == 0)
+                {
+                    MapManager.instance.OnReload(sceneNameMap, targetSpawnPointIDMap);
+                }
             }
             else
             {
