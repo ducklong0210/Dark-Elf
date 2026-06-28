@@ -28,6 +28,7 @@ public class Player : MonoBehaviour
     public bool attackPressed;
     public bool hurtPressed;
     public bool kickPressed;
+    public bool rangedPressed;
 
     [Header("Attack")] public bool isAttacking;
 

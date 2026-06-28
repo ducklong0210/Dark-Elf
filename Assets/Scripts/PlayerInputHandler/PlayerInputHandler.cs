@@ -16,7 +16,7 @@ public class PlayerInputHandler : MonoBehaviour
         playerInput = GetComponent<PlayerInput>();
         AssignPlayer();
     }
-
+    // Gán player nếu chưa có
     private void AssignPlayer()
     {
         if (Player.instance != null)
@@ -28,7 +28,7 @@ public class PlayerInputHandler : MonoBehaviour
             player = FindObjectOfType<Player>();
         }
     }
-
+    // Update là nơi nhận input từ bàn phím và joystick
     private void Update()
     {
         if (player == null)
@@ -64,10 +64,11 @@ public class PlayerInputHandler : MonoBehaviour
             player.jumpReleased = true;
             player.attackPressed = false;
             player.kickPressed = false;
+            player.rangedPressed = false;
             player.dashPressed = false;
         }
     }
-
+    // Kiểm tra xem có bị chặn input không
     private bool IsInputBlocked()
     {
         if (TutorialManager.instance != null &&
@@ -132,25 +133,7 @@ public class PlayerInputHandler : MonoBehaviour
             }
         }
     }
-
-    public void MoveRight()
-    {
-        if (player == null) AssignPlayer();
-        if (player == null) return;
-        if (IsInputBlocked()) return;
-        isUIBtnMoving = true;
-        player.moveInput = new Vector2(1f, 0f);
-    }
-
-    public void MoveLeft()
-    {
-        if (player == null) AssignPlayer();
-        if (player == null) return;
-        if (IsInputBlocked()) return;
-        isUIBtnMoving = true;
-        player.moveInput = new Vector2(-1f, 0f);
-    }
-
+    // Dừng di chuyển
     public void StopMove()
     {
         if (player == null) AssignPlayer();
@@ -173,7 +156,7 @@ public class PlayerInputHandler : MonoBehaviour
 
         player.moveInput = inputValue.Get<Vector2>();
     }
-
+// Nhảy
     public void OnJump(InputValue inputValue)
     {
         if (player == null) AssignPlayer();
@@ -197,7 +180,7 @@ public class PlayerInputHandler : MonoBehaviour
             player.jumpReleased = true;
         }
     }
-
+// Đấm
     public void OnAttack(InputValue inputValue)
     {
         if (player == null) AssignPlayer();
@@ -218,7 +201,7 @@ public class PlayerInputHandler : MonoBehaviour
             player.attackPressed = false;
         }
     }
-
+// Đá
     public void OnKick(InputValue inputValue)
     {
         if (player == null) AssignPlayer();
@@ -239,6 +222,27 @@ public class PlayerInputHandler : MonoBehaviour
             player.kickPressed = false;
         }
     }
+// Bắn cung 
+    public void OnRanged(InputValue inputValue)
+    {
+        if (player == null) AssignPlayer();
+        if (player == null) return;
+
+        if (IsInputBlocked())
+        {
+            player.rangedPressed = false;
+            return;
+        }
+
+        if (inputValue.isPressed)
+        {
+            player.rangedPressed = true;
+        }
+        else
+        {
+            player.rangedPressed = false;
+        }
+    }
 
     // Khi Click vào nút bấm trên màn hình
     public void ClickBtnAttack()
@@ -249,7 +253,7 @@ public class PlayerInputHandler : MonoBehaviour
         if (IsInputBlocked()) return;
         player.attackPressed = true;
     }
-
+// Nút bấm nhảy trên màn hình
     public void ClickBtnJump()
     {
         if (player == null) AssignPlayer();
@@ -259,7 +263,7 @@ public class PlayerInputHandler : MonoBehaviour
         player.jumpPressed = true;
         player.jumpReleased = false;
     }
-
+// Nút bấm đá trên màn hình
     public void ClickBtnKick()
     {
         if (player == null) AssignPlayer();
@@ -268,7 +272,7 @@ public class PlayerInputHandler : MonoBehaviour
         if (IsInputBlocked()) return;
         player.kickPressed = true;
     }
-
+// Nút bấm lướt trên màn hình
     public void ClickBtnDash()
     {
         if (player == null) AssignPlayer();
