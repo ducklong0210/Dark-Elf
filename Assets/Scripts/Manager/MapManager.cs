@@ -11,7 +11,7 @@ public class MapManager : MonoBehaviour
 
     [Header("Điểm số ")] 
     public int playerCurrentScore = 0; // điểm của player (số sao ăn được)
-    public int maxScore = 0; // max điểm (tổng số sao)
+    public int maxScore = 0; // tổng số sao
     public int collectedCoinsCount = 0; // Số xu thu thập được trong màn chơi
 
     // Sự kiện khi điểm số thay đổi
@@ -19,10 +19,14 @@ public class MapManager : MonoBehaviour
 
     // Sự kiện khi người chơi hoàn thành màn
     public event Action<int, int, string, string> OnWinTriggered;
+    public event Action<string, string> OnReloadTrigger;
 
     // Để lưu tạm thông tin chuyển cảnh khi win
     [HideInInspector] public string nextSceneName;
     [HideInInspector] public string nextSpawnPointID;
+    
+    [HideInInspector] public string currentSceneName;
+    [HideInInspector] public string currentSpawnPointID;
 
     // Danh sách lưu trữ các Enemy đã chết để tránh bị xử lý trùng lặp
     private List<GameObject> killedEnemies = new List<GameObject>();
@@ -41,29 +45,12 @@ public class MapManager : MonoBehaviour
 
     void Start()
     {
-        // Tìm đối tượng và tính tổng điểm
-        AutoFindGameObjectsWithTag();
+        // Dọn dẹp các phần tử null nếu có sẵn trong List từ trước
+        activeStars.RemoveAll(item => item == null);
         CalculateMaxScore();
     }
 
-    // Tìm các đối tượng Enemy, Coin và Star trong scene để tự động thêm vào danh sách
-    private void AutoFindGameObjectsWithTag()
-    {
-        // Dọn dẹp các phần tử null nếu có sẵn trong List từ trước
-        activeStars.RemoveAll(item => item == null);
-
-        // Quét Star tìm tất cả star có tag thêm vào list
-        // GameObject[] stars = GameObject.FindGameObjectsWithTag("Star");
-        // foreach (GameObject star in stars)
-        // {
-        //     if (star != null && !activeStars.Contains(star))
-        //     {
-        //         activeStars.Add(star);
-        //     }
-        // }
-    }
-
-    /// Tính tổng điểm tối đa trực tiếp từ danh sách sao
+    // Tính tổng điểm tối đa trực tiếp từ danh sách sao
     private void CalculateMaxScore()
     {
         // Tổng số sao trên bản đồ (mặc định là 3 nếu không tìm thấy sao nào)
@@ -108,7 +95,7 @@ public class MapManager : MonoBehaviour
         AddScore(1); // Mỗi ngôi sao ăn được cộng 1 điểm
     }
 
-    // Được gọi bởi NextScene khi người chơi va chạm cổng Win
+    // Được gọi bởi NextScene khi người chơi va chạm cổng 
     public void OnLevelComplete(string nextScene, string spawnPointID)
     {
         nextSceneName = nextScene;
@@ -118,5 +105,14 @@ public class MapManager : MonoBehaviour
         OnWinTriggered?.Invoke(playerCurrentScore, maxScore, nextScene, spawnPointID);
 
         Debug.Log($"[MapManager] Va chạm cổng Win. Điểm đạt được: {playerCurrentScore}/{maxScore}");
+    }
+
+    public void OnReload(string sceneName, string spawnPointID)
+    {
+        currentSceneName = sceneName;
+        currentSpawnPointID = spawnPointID;
+        
+        OnReloadTrigger?.Invoke(sceneName, spawnPointID);
+        Debug.Log("OnReload");
     }
 }

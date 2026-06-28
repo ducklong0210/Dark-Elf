@@ -108,11 +108,11 @@ public class AudioManager : MonoBehaviour
     private void LoadSettings()
     {
         // Load Music
-        float musicVol = PlayerPrefs.GetFloat("MusicVolume", 0.75f); // Mặc định 0.75 nếu chưa có dữ liệu
+        float musicVol = PlayerPrefs.GetFloat("MusicVolume", 0.25f); // Mặc định 0.75 nếu chưa có dữ liệu
         SetMusicVolume(musicVol);
 
         // Load VFX
-        float vfxVol = PlayerPrefs.GetFloat("VFXVolume", 0.75f);
+        float vfxVol = PlayerPrefs.GetFloat("VFXVolume", 0.25f);
         SetVFXVolume(vfxVol);
     }
 
