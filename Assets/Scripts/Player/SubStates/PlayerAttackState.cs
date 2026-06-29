@@ -85,16 +85,16 @@ public class PlayerAttackState : PlayerState
     public override void FixedUpdate()
     {
         base.FixedUpdate();
-        if (setVelocity)
-        {
-            // Velocity được set bởi Animation Event (AnimationStartMovementTrigger)
-            core.Movement.SetVelocityX(velocityToSet * core.Movement.FacingDirection);
-        }
-        else if (isRunningAttack)
+        if (isRunningAttack)
         {
             // Running Attack: nhân vật trượt nhẹ về phía trước (80% run speed)
             float speed = player.runSpeed * 0.8f;
             core.Movement.SetVelocityX(speed * core.Movement.FacingDirection);
+        }
+        else if (setVelocity)
+        {
+            // Velocity được set bởi Animation Event (AnimationStartMovementTrigger)
+            core.Movement.SetVelocityX(velocityToSet * core.Movement.FacingDirection);
         }
         else
         {
