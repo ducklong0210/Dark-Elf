@@ -12,7 +12,7 @@ public class PlayerKickState : PlayerState
         base.Enter();
         KickPressed = false;
         isAbilityDone = false;
-        anim.SetTrigger("isKicking"); 
+        anim.SetBool("isKicking",true); 
  
     }
 
@@ -67,7 +67,7 @@ public class PlayerKickState : PlayerState
     public override void Exit()
     {
         base.Exit();
-        
+        anim.SetBool("isKicking",false);
     }
 
     public override void AnimationFinishTrigger()
