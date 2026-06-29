@@ -1,10 +1,13 @@
+﻿// PlayerData: Cấu trúc dữ liệu lưu trữ thông tin nhân vật (HP, MP, Vàng, Kim Cương, Toạ độ, Cấp độ, Trang bị)
+// PlayerData: Cấu trúc dữ liệu lưu trữ thông tin nhân vật (HP, MP, Vàng, Kim Cương, Tọa độ, Cấp độ, Trang bị)
+
 using System.Collections.Generic;
 using UnityEngine;
 
 public class PlayerData
 {
     public int currentHP; // máu hiện tại
-    public int currentMP ;
+    public int currentMP;
     public int hpMax;
     public int mpMax;
     public int coins = 20;
@@ -28,6 +31,7 @@ public class PlayerData
     public string equippedWeaponId = "";
     public string equippedHelmetId = "";
     public string equippedArmorId = "";
+
     public string equippedPantsId = "";
     // public string equippedShoesId = "";
 }

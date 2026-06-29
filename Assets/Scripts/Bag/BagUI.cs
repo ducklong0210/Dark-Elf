@@ -1,3 +1,5 @@
+﻿// BagUI: Quản lý trạng thái đóng/mở giao diện Túi đồ / Cửa hàng, tạm dừng và tiếp tục game
+
 using UnityEngine;
 
 public class BagUI : MonoBehaviour
@@ -12,8 +14,9 @@ public class BagUI : MonoBehaviour
     {
         img_btn_bag.SetActive(true);
     }
-    
 
+
+    // Mở túi đồ, tạm dừng thời gian game và âm thanh game
     public void OpenBag()
     {
         Time.timeScale = 0f;
@@ -23,6 +26,7 @@ public class BagUI : MonoBehaviour
         AudioManager.instance.PauseGame();
     }
 
+    // Đóng túi đồ, khôi phục thời gian game và âm thanh game
     public void CloseBag()
     {
         Time.timeScale = 1f;

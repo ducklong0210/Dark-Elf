@@ -1,3 +1,5 @@
+﻿// JumpPad: Tấm đệm nảy lò xo đẩy người chơi bay cao lên không trung theo trục Y
+
 using System;
 using UnityEngine;
 
@@ -7,7 +9,10 @@ public class JumpPad : MonoBehaviour
     private Animator anim;
 
     private float lastTriggerTime;
-    private float triggerCooldown = 0.5f; // Tăng lên 0.5 giây để đảm bảo người chơi đã bay hẳn ra xa trước khi nhận lượt nảy tiếp theo
+
+    private float
+        triggerCooldown =
+            0.5f; // Tăng lên 0.5 giây để đảm bảo người chơi đã bay hẳn ra xa trước khi nhận lượt nảy tiếp theo
 
     private Collider2D solidCollider; // collider vật lý (không phải trigger)
 
@@ -46,7 +51,8 @@ public class JumpPad : MonoBehaviour
                 if (solidCollider != null)
                 {
                     solidCollider.enabled = false;
-                    Invoke(nameof(EnableSolidCollider), 0.5f); // Tăng lên 0.5 giây để tránh bật lại quá sớm khi Player chưa bay khỏi phạm vi tấm nhảy
+                    Invoke(nameof(EnableSolidCollider),
+                        0.5f); // Tăng lên 0.5 giây để tránh bật lại quá sớm khi Player chưa bay khỏi phạm vi tấm nhảy
                 }
 
                 // Thay vì dùng AddForce (cộng dồn lực), ta gán trực tiếp vận tốc trục Y để đảm bảo độ cao luôn cố định và không bao giờ bị cộng dồn lực gấp đôi

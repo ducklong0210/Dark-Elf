@@ -1,3 +1,5 @@
+﻿// NextScene: Cổng chuyển cảnh và điều hướng các nút bấm Replay, Next Level, Home tại màn hình kết quả
+
 using System;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -6,10 +8,10 @@ public class NextScene : MonoBehaviour
 {
     [SerializeField] private string sceneName;
     [SerializeField] private string targetSpawnPointID;
-    
+
     [SerializeField] private string sceneNameMap;
     [SerializeField] private string targetSpawnPointIDMap;
-    
+
     private bool hasTriggered = false;
 
     // chạm vào đổi qua scene mới hoặc quay lại scene
@@ -55,7 +57,7 @@ public class NextScene : MonoBehaviour
             }
         }
     }
-        
+
     //Load map level
     public void OnClicktoMap()
     {
@@ -86,6 +88,7 @@ public class NextScene : MonoBehaviour
         }
     }
 
+    // Sự kiện khi click nút chuyển tiếp sang màn chơi mới
     public void OnClickNextScene()
     {
         Time.timeScale = 1f;
@@ -100,6 +103,7 @@ public class NextScene : MonoBehaviour
         }
     }
 
+    // Sự kiện khi click nút chơi lại màn chơi hiện tại (reset tọa độ về 0)
     public void OnClickReplayScene()
     {
         Time.timeScale = 1f;

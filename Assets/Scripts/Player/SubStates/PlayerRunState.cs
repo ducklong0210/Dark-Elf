@@ -30,6 +30,7 @@ public class PlayerRunState : PlayerState
                 {
                     player.audioManager.StopRunPlayer();
                 }
+
                 return;
             }
         }
@@ -49,12 +50,14 @@ public class PlayerRunState : PlayerState
             stateMachine.ChangeState(player.kickState);
             return;
         }
+
         if (CheckJump())
         {
             if (player.audioManager != null)
             {
                 player.audioManager.StopRunPlayer();
             }
+
             return;
         }
 
@@ -79,6 +82,7 @@ public class PlayerRunState : PlayerState
         {
             player.audioManager.StopRunPlayer();
         }
+
         anim.SetBool("isRunning", false);
     }
 }

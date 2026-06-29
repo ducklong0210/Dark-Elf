@@ -1,3 +1,5 @@
+﻿// Weapon: Lớp cơ sở cho toàn bộ vũ khí của nhân vật, chứa các logic kích hoạt và hoạt ảnh
+
 using UnityEngine;
 
 public class Weapon : MonoBehaviour
@@ -13,12 +15,14 @@ public class Weapon : MonoBehaviour
         gameObject.SetActive(false);
     }
 
+    // Gọi khi bắt đầu vào trạng thái tấn công bằng vũ khí này
     public virtual void EnterWeapon()
     {
         gameObject.SetActive(true);
     }
 
     // Gọi khi Player thoát AttackState
+    // Gọi khi thoát khỏi trạng thái tấn công
     public virtual void ExitWeapon()
     {
         gameObject.SetActive(false);

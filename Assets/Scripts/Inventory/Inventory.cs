@@ -1,3 +1,5 @@
+// Inventory: Giao diện hiển thị danh sách trang bị đã sở hữu và các slot đồ đang mặc trên người
+
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
@@ -26,7 +28,7 @@ public class Inventory : MonoBehaviour
     private string lastPantsId;
     private string lastShoesId;
     private bool initialDrawDone = false;
-    
+
     void Awake()
     {
         if (instance == null)
@@ -50,17 +52,18 @@ public class Inventory : MonoBehaviour
         ShowInventory();
     }
 
-   
 
     void Update()
     {
         if (SaveManager.instance == null || SaveManager.instance.currentPlayerData == null) return;
         PlayerData data = SaveManager.instance.currentPlayerData;
 
-        // Lấy chỉ số HP và MP thực tế/liên tục từ PlayerHealth.instance (nếu đang trong scene chơi)
+        // 1. Đồng bộ HP/MP liên tục từ thực thể đang chạy (PlayerHealth) nếu đang chơi trong màn. 
+        // Nếu không có màn chơi (ở Main Menu hoặc Loading), lấy giá trị tĩnh đã lưu trong Save File (data.currentHP)
         int currentHP = (PlayerHealth.instance != null) ? PlayerHealth.instance.currentHealthHP : data.currentHP;
         int currentMP = (PlayerHealth.instance != null) ? PlayerHealth.instance.currentHealthMP : data.currentMP;
 
+        // 2. Gán chuỗi hiển thị lên TextMeshPro cho các chỉ số
         if (textUpdateHP != null)
         {
             textUpdateHP.text = currentHP + " / " + data.hpMax;
@@ -79,7 +82,7 @@ public class Inventory : MonoBehaviour
         bool hasProducts = WeaponShopManager.instance != null && WeaponShopManager.instance.products != null &&
                            WeaponShopManager.instance.products.Count > 0;
 
-        // Tự động vẽ lại hành trang nếu có thay đổi trang bị mặc trên người hoặc chưa vẽ thành công lần đầu khi có dữ liệu
+        // 3. Tự động vẽ lại hành trang nếu phát hiện có bất kỳ sự thay đổi trang bị nào trên cơ thể nhân vật
         if (data.equippedWeaponId != lastWeaponId ||
             data.equippedHelmetId != lastHelmetId ||
             data.equippedArmorId != lastArmorId ||
@@ -96,10 +99,12 @@ public class Inventory : MonoBehaviour
                 initialDrawDone = true;
             }
 
+            // Gọi hàm vẽ lại giao diện
             ShowInventory();
         }
     }
 
+    // Vẽ lại danh sách vật phẩm trong hòm đồ lên giao diện UI
     public void ShowInventory()
     {
         if (SaveManager.instance == null || SaveManager.instance.currentPlayerData == null) return;
@@ -210,15 +215,17 @@ public class Inventory : MonoBehaviour
             product = WeaponShopManager.instance.products.Find(p => p.id == equippedId);
         }
 
+        // 1. Nếu có trang bị trong slot này
         if (product != null)
         {
-            // Tải ảnh từ thư mục Resources/UI/Products/
+            // Tải tài nguyên Sprite động từ thư mục Resources bằng Tên ảnh đã định dạng
             Sprite loadedSprite = Resources.Load<Sprite>("UI/Products/" + product.image_name);
             if (loadedSprite != null)
             {
-                slotImage.sprite = loadedSprite;
+                slotImage.sprite = loadedSprite; // Đắp ảnh lên ô giao diện
                 slotImage.gameObject.SetActive(true);
 
+                // Thiết lập độ đục (Alpha) bằng 1.0f để làm hiện rõ trang bị lên
                 Color c = slotImage.color;
                 c.a = 1f; // Hiện rõ ảnh trang bị
                 slotImage.color = c;
@@ -236,6 +243,7 @@ public class Inventory : MonoBehaviour
             c.a = 0f; // Trong suốt để lộ khung ô trống bên dưới
             slotImage.color = c;
 
+            // Xóa toàn bộ sự kiện bấm (click) của ô trống tránh lỗi
             Button btn = slotImage.GetComponent<Button>();
             if (btn != null)
             {

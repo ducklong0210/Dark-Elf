@@ -1,3 +1,5 @@
+﻿// WeaponAnimationToWeapon: Lớp trung gian chuyển tiếp các sự kiện hoạt ảnh từ Animator của Player sang Weapon
+
 using UnityEngine;
 
 public class WeaponAnimationToWeapon : MonoBehaviour
@@ -28,6 +30,13 @@ public class WeaponAnimationToWeapon : MonoBehaviour
     public void AnimationFinishTrigger()
     {
         if (weapon != null) weapon.AnimationFinishTrigger();
+
+        // Báo kết thúc cho State hiện tại của Player
+        if (Player.instance != null && Player.instance.stateMachine != null &&
+            Player.instance.stateMachine.CurrentState != null)
+        {
+            Player.instance.stateMachine.CurrentState.AnimationFinishTrigger();
+        }
     }
 
     //  bắt đầu di chuyển theo đòn đánh

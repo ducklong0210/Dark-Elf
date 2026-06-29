@@ -1,3 +1,5 @@
+// SaveManager: Quản lý ghi và nạp dữ liệu lưu trữ người chơi (PlayerData) từ file JSON cục bộ
+
 using System.Collections.Generic;
 using System.IO;
 using UnityEngine;
@@ -56,20 +58,28 @@ public class SaveManager : MonoBehaviour
 
     private void LoadDataStart()
     {
-        if (File.Exists(filePathData)) // tồn tại data thì nạp vào
+        // 1. Kiểm tra xem file Save có tồn tại trên đĩa cứng của thiết bị hay không
+        if (File.Exists(filePathData))
         {
+            // Đọc toàn bộ chuỗi ký tự JSON từ file lưu trữ
             string jsonData = File.ReadAllText(filePathData);
+
+            // Giải mã chuỗi JSON và chuyển đổi ngược lại thành đối tượng PlayerData
             currentPlayerData = JsonUtility.FromJson<PlayerData>(jsonData);
+
+            // Kiểm tra phòng ngừa: Nếu file rỗng hoặc lỗi giải mã thì tạo mới PlayerData mặc định
             if (currentPlayerData == null)
             {
                 currentPlayerData = new PlayerData();
             }
 
+            // Đảm bảo danh sách túi đồ (ownedItemIds) luôn được khởi tạo tránh lỗi Null Reference
             if (currentPlayerData.ownedItemIds == null)
             {
                 currentPlayerData.ownedItemIds = new List<string>();
             }
 
+            // Gán giá trị mặc định cho các slot trang bị nếu chúng bị null
             if (currentPlayerData.equippedWeaponId == null) currentPlayerData.equippedWeaponId = "";
             if (currentPlayerData.equippedHelmetId == null) currentPlayerData.equippedHelmetId = "";
             if (currentPlayerData.equippedArmorId == null) currentPlayerData.equippedArmorId = "";
@@ -77,7 +87,7 @@ public class SaveManager : MonoBehaviour
         }
         else
         {
-            // tạo 1 nv mới nếu k có data
+            // 2. Nếu là lần đầu chạy game (chưa có file save), khởi tạo nhân vật hoàn toàn mới
             currentPlayerData = new PlayerData();
         }
     }
@@ -115,6 +125,8 @@ public class SaveManager : MonoBehaviour
         LevelManager.instance.LoadScene("MapMain");
     }
 
+    // Ghi toàn bộ dữ liệu hiện tại vào file trữ
+    // Ghi toàn bộ dữ liệu hiện tại vào file lưu trữ
     public void SavePlayerData()
     {
         if (currentPlayerData != null && currentPlayerData.currentHP <= 0)

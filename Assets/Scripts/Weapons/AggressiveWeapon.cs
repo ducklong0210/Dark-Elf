@@ -1,3 +1,5 @@
+// AggressiveWeapon: Vũ khí cận chiến gây sát thương và đẩy lùi (Knockback) lên kẻ địch trong vùng hitbox
+
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
@@ -24,15 +26,18 @@ public class AggressiveWeapon : Weapon
     }
 
     // Gọi từ WeaponAnimationToWeapon → Animation Event (frame chém chạm vào enemy)
+    // Gọi từ hoạt ảnh chém trúng kẻ địch để gây dame
     public override void AnimationActionTrigger()
     {
         base.AnimationActionTrigger();
         CheckMeleeAttack();
     }
 
+    // Tính toán sát thương tổng quát và áp dụng sát thương/đẩy lùi cho toàn bộ địch trong vùng phát hiện
     private void CheckMeleeAttack()
     {
         WeaponAttackDetails attackDetails = aggressiveWeaponData.attackDetails;
+
 
         int totalDamage = attackDetails.damageAmount;
         if (SaveManager.instance != null && SaveManager.instance.currentPlayerData != null)
@@ -54,6 +59,7 @@ public class AggressiveWeapon : Weapon
         }
     }
 
+    // Thêm kẻ địch vừa đi vào vùng hitbox của vũ khí vào danh sách chờ gây sát thương
     public void AddToDetected(Collider2D collision)
     {
         IDamageable damageable = collision.GetComponentInParent<IDamageable>();
@@ -69,7 +75,7 @@ public class AggressiveWeapon : Weapon
         }
     }
 
-    // Khi collider rời khỏi vùng hitbox — xoá mục tiêu khỏi danh sách
+    // Xóa kẻ địch đã đi ra ngoài vùng hitbox của vũ khí khỏi danh sách
     public void RemoveFromDetected(Collider2D collision)
     {
         IDamageable damageable = collision.GetComponentInParent<IDamageable>();
@@ -78,6 +84,7 @@ public class AggressiveWeapon : Weapon
             detectedDamageables.Remove(damageable);
         }
 
+        // Xóa khỏi danh sách bị đẩy lùi
         IKnockbackable knockbackable = collision.GetComponentInParent<IKnockbackable>();
         if (knockbackable != null)
         {

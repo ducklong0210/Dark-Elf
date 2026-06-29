@@ -1,3 +1,5 @@
+﻿// Trap: Bẫy gây sát thương theo chu kỳ (damage over time) cho Player khi va chạm
+
 using System.Collections;
 using UnityEngine;
 
@@ -71,6 +73,7 @@ public class Trap : MonoBehaviour
         targetPlayer = null;
     }
 
+    // Coroutine gây sát thương liên tục lên người chơi theo chu kỳ nhất định
     private IEnumerator DamageOverTimeRoutine()
     {
         while (targetPlayer != null)

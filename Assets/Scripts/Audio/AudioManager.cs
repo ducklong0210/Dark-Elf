@@ -1,3 +1,5 @@
+// AudioManager: Bộ quản lý âm thanh trung tâm cho toàn bộ game (nhạc nền, âm thanh SFX hiệu ứng, âm lượng)
+
 using UnityEngine;
 using UnityEngine.Audio;
 using UnityEngine.UI;
@@ -39,8 +41,10 @@ public class AudioManager : MonoBehaviour
         }
         else
         {
+            // Nếu có một AudioManager khác được sinh ra ở Scene mới, kiểm tra xem nhạc nền của Scene đó có khác không
             if (this.musicClip != null && this.musicClip != instance.audioSource.clip)
             {
+                // Nếu khác, đổi nhạc nền của AudioManager độc bản sang bài nhạc mới này
                 instance.ChangeBackgroundMusic(this.musicClip);
             }
 
@@ -57,7 +61,7 @@ public class AudioManager : MonoBehaviour
             audioSource.clip = musicClip;
             audioSource.Play();
         }
-        
+
         LoadSettings();
     }
 
@@ -78,6 +82,7 @@ public class AudioManager : MonoBehaviour
     }
 
     // gọi để phát hiệu ứng âm thanh
+    // Phát âm thanh hiệu ứng (SFX) một lần duy nhất
     public void PlaySFX(AudioClip clip)
     {
         if (clip == null) return;
@@ -91,16 +96,25 @@ public class AudioManager : MonoBehaviour
         audioSource.Play();
     }
 
+    // Điều chỉnh âm lượng nhạc nền (Music) và lưu lại
     public void SetMusicVolume(float volume)
     {
+        // Sử dụng công thức chuyển đổi tuyến tính sang Logarithmic Decibel (dB) vì tai người nghe âm thanh theo thang logarit.
+        // Giá trị Volume từ thanh trượt (0.0001 -> 1.0) chuyển thành dB từ (-80dB -> 0dB)
         mainMixer.SetFloat("MusicVolume", Mathf.Log10(volume) * 20);
+
+        // Lưu giá trị âm lượng vào PlayerPrefs trên thiết bị để giữ cấu hình cho lần chơi sau
         PlayerPrefs.SetFloat("MusicVolume", volume);
         PlayerPrefs.Save();
     }
 
+    // Điều chỉnh âm lượng hiệu ứng (VFX) và lưu lại
     public void SetVFXVolume(float volume)
     {
+        // Chuyển đổi tuyến tính sang Logarithmic Decibel (dB) tương tự nhạc nền
         mainMixer.SetFloat("VFXVolume", Mathf.Log10(volume) * 20);
+
+        // Lưu cấu hình âm lượng VFX
         PlayerPrefs.SetFloat("VFXVolume", volume);
         PlayerPrefs.Save();
     }

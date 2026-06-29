@@ -16,7 +16,7 @@ public class Combat : CoreComponent, IDamageable, IKnockbackable
 
         // Nếu Entity này là Enemy
         var parentEnemy = core.transform.parent.GetComponent<Enemy>();
-        if (parentEnemy != null) parentEnemy.OnTakeDamage(damage); // Gọi thẳng hàm xử lý do bạn tạo
+        if (parentEnemy != null) parentEnemy.OnTakeDamage(damage);
     }
 
     public void Die()
@@ -24,6 +24,7 @@ public class Combat : CoreComponent, IDamageable, IKnockbackable
         OnDie?.Invoke();
     }
 
+    // xử lí va chạm với enemy góc bị đẩy đi, độ mạnh khi bị đẩy, hướng bị đẩy
     public void Knockback(Vector2 angle, float strength, int direction)
     {
         core.Movement.SetVelocity(strength, angle, direction);
@@ -39,6 +40,7 @@ public class Combat : CoreComponent, IDamageable, IKnockbackable
         CheckKnokback();
     }
 
+    // kiểm tra va cham khi bị đẩy
     private void CheckKnokback()
     {
         if (isKnokbackActive && core.Movement.CurrentVelocity.y <= 0.01f && core.CollisionSenses.Ground)

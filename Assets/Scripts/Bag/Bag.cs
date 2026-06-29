@@ -1,3 +1,5 @@
+﻿// Bag: Hệ thống hiển thị và quản lý cửa hàng (Shop) mua bán trang bị bằng Vàng và Kim Cương
+
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
@@ -118,14 +120,11 @@ public class Bag : MonoBehaviour
                     }
                 }
             }
-            
+
             if (clickTarget != null)
             {
                 clickTarget.onClick.RemoveAllListeners();
-                clickTarget.onClick.AddListener(() =>
-                {
-                    ShowDetailPopup(product);
-                });
+                clickTarget.onClick.AddListener(() => { ShowDetailPopup(product); });
             }
 
             // Nút hành động: Nếu đang mặc thì hiển thị "Tháo", chưa mặc hiển thị "Mặc"
@@ -175,7 +174,6 @@ public class Bag : MonoBehaviour
     // Hiển thị panel chi tiết thông tin của trang bị khi người chơi click chọn
     public void ShowDetailPopup(WeaponShopProduct product)
     {
-        
         if (detailPopupPanel == null)
         {
             Debug.LogWarning("Bag: Chưa gán detailPopupPanel trong Inspector.");
@@ -199,7 +197,7 @@ public class Bag : MonoBehaviour
                 rarityParent.gameObject.SetActive(i == product.rarity);
             }
         }
-        
+
         if (SaveManager.instance == null || SaveManager.instance.currentPlayerData == null) return;
         PlayerData data = SaveManager.instance.currentPlayerData;
 

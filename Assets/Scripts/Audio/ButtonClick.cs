@@ -1,3 +1,5 @@
+﻿// ButtonClick: Tự động gắn âm thanh click nút UI cho Button component khi được nhấn
+
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -9,6 +11,7 @@ public class ButtonClick : MonoBehaviour
         VoiceButtonClick();
     }
 
+    // Đăng ký sự kiện phát SFX click cho nút bấm UI
     public void VoiceButtonClick()
     {
         Button btn = GetComponent<Button>();

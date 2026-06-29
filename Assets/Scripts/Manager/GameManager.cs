@@ -23,6 +23,7 @@ public class GameManager : MonoBehaviour
 
 
     public Toggle isControl;
+
     //Coin
     public TextMeshProUGUI coin;
     public TextMeshProUGUI diamon;
@@ -115,10 +116,10 @@ public class GameManager : MonoBehaviour
         isPaused = true;
         Time.timeScale = 0;
     }
-    
+
     public void isActiveControl(bool isOn)
-        {
-            btnControl.SetActive(isOn);
+    {
+        btnControl.SetActive(isOn);
     }
 
     // public void isActiveControl()

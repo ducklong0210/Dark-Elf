@@ -1,3 +1,5 @@
+// Projectile: Mũi tên hoặc đạn bắn ra bởi quái vật, bay theo quỹ đạo vật lý và gây sát thương cho Player
+
 using UnityEngine;
 
 // đạn của enemy 
@@ -57,13 +59,17 @@ public class Projectile : MonoBehaviour
 
     private void FixedUpdate()
     {
-        // tính toán độ rơi cho mũi tên khi chưa chạm đất
+        // Chỉ xử lý chuyển động và va chạm nếu đạn chưa cắm xuống đất
         if (!hasHitGround)
         {
+            // 1. Quét vùng va chạm xung quanh đầu mũi tên xem có trúng Player hoặc chạm Đất (Ground) không
             Collider2D damageHit = Physics2D.OverlapCircle(damagePosition.position, damageRadius, whatIsPlayer);
             Collider2D groundHit = Physics2D.OverlapCircle(damagePosition.position, damageRadius, whatIsGround);
+
+            // 2. Nếu trúng Player
             if (damageHit)
             {
+                // Tìm kiếm interface IDamageable để áp dụng trừ máu
                 IDamageable damageable = damageHit.transform.root.GetComponentInChildren<IDamageable>();
                 damageHit.transform.root.SendMessage("Damage", Mathf.RoundToInt(projectileDamage),
                     SendMessageOptions.DontRequireReceiver);
@@ -72,23 +78,27 @@ public class Projectile : MonoBehaviour
                     damageable.Damage(Mathf.RoundToInt(projectileDamage));
                 }
 
+                // Tìm kiếm interface IKnockbackable để áp dụng lực đẩy lùi Player
                 IKnockbackable knockback = damageHit.transform.root.GetComponentInChildren<IKnockbackable>();
                 if (knockback != null)
                 {
                     knockback.Knockback(knockbackAngle, knockbackStrength, facingDirection);
                 }
 
+                // Hủy viên đạn ngay lập tức sau khi trúng đích
                 Destroy(gameObject);
             }
 
+            // 3. Nếu chạm Đất (Găm vào tường/sàn)
             if (groundHit)
             {
-                hasHitGround = true;
-                rb.gravityScale = 0f;
-                rb.linearVelocity = Vector2.zero;
-                Destroy(gameObject, 2f);
+                hasHitGround = true; // Đánh dấu đã chạm đất
+                rb.gravityScale = 0f; // Tắt trọng lực
+                rb.linearVelocity = Vector2.zero; // Triệt tiêu toàn bộ vận tốc bay
+                Destroy(gameObject, 2f); // Hủy mũi tên sau 2 giây găm trên tường
             }
 
+            // 4. Nếu đạn bay vượt quá cự ly bay thẳng tối đa (travelDistance) mà chưa chạm gì, kích hoạt trọng lực rơi tự do (đạn rơi cầu vồng)
             if (Mathf.Abs(xStartPos - transform.position.x) >= travelDistance && !isGravityActive)
             {
                 isGravityActive = true;

@@ -1,7 +1,7 @@
 using UnityEngine;
 
 [CreateAssetMenu(fileName = "_MeleeAttackStateData", menuName = "Data/State Data/Melee Attack State Data")]
-public class 
+public class
     D_MeleeAttackState : ScriptableObject
 {
     public float attackRadius = 0.5f;

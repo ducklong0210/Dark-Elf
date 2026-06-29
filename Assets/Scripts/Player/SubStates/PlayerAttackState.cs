@@ -9,6 +9,7 @@ public class PlayerAttackState : PlayerState
     private bool setVelocity;
     private bool shouldCheckFlip;
 
+
     public PlayerAttackState(Player player, PlayerStateMachine stateMachine, Weapon weapon) : base(player, stateMachine)
     {
         this.weapon = weapon;
@@ -93,12 +94,10 @@ public class PlayerAttackState : PlayerState
         }
         else if (setVelocity)
         {
-            // Velocity được set bởi Animation Event (AnimationStartMovementTrigger)
             core.Movement.SetVelocityX(velocityToSet * core.Movement.FacingDirection);
         }
         else
         {
-            // Normal Attack: đứng yên
             core.Movement.SetVelocityX(0f);
         }
     }
@@ -117,18 +116,6 @@ public class PlayerAttackState : PlayerState
     public override void AnimationFinishTrigger()
     {
         base.AnimationFinishTrigger(); // isAbilityDone = true
-
-        // Đồng bộ trước tham số Animator để tránh lỗi lặp chuyển cảnh vô hạn (infinite loop) ở Entry/Exit
-        if (Mathf.Abs(player.moveInput.x) > 0.1f)
-        {
-            anim.SetBool("isRunning", true);
-            anim.SetBool("isRunningAttack", false);
-        }
-        else
-        {
-            anim.SetBool("isIdle", true);
-            anim.SetBool("isRunningAttack", false);
-        }
     }
 
     // Được gọi từ Animation Event qua WeaponAnimationToWeapon

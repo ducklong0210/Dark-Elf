@@ -30,7 +30,7 @@ public class PlayerJumpState : PlayerState
     {
         base.Update();
         player.ApplyVariableGravity();
-        
+
         int xInput = Mathf.RoundToInt(player.moveInput.x);
         core.Movement.CheckIfShouldFlip(xInput);
 

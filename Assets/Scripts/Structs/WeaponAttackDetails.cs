@@ -1,3 +1,5 @@
+﻿// WeaponAttackDetails: Cấu trúc chứa thông số chi tiết đòn đánh (sát thương, góc đẩy lùi, lực đẩy lùi)
+
 using UnityEngine;
 
 [System.Serializable]
