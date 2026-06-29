@@ -9,8 +9,7 @@ public class MapManager : MonoBehaviour
     [Header("Quản lý các đối tượng trong map")]
     public List<GameObject> activeStars = new List<GameObject>();
 
-    [Header("Điểm số ")] 
-    public int playerCurrentScore = 0; // điểm của player (số sao ăn được)
+    [Header("Điểm số ")] public int playerCurrentScore = 0; // điểm của player (số sao ăn được)
     public int maxScore = 0; // tổng số sao
     public int collectedCoinsCount = 0; // Số xu thu thập được trong màn chơi
 
@@ -24,7 +23,7 @@ public class MapManager : MonoBehaviour
     // Để lưu tạm thông tin chuyển cảnh khi win
     [HideInInspector] public string nextSceneName;
     [HideInInspector] public string nextSpawnPointID;
-    
+
     [HideInInspector] public string currentSceneName;
     [HideInInspector] public string currentSpawnPointID;
 
@@ -111,7 +110,7 @@ public class MapManager : MonoBehaviour
     {
         currentSceneName = sceneName;
         currentSpawnPointID = spawnPointID;
-        
+
         OnReloadTrigger?.Invoke(sceneName, spawnPointID);
         Debug.Log("OnReload");
     }

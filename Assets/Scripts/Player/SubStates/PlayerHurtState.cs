@@ -10,7 +10,7 @@ public class PlayerHurtState : PlayerState
     {
         base.Enter();
         isAbilityDone = false;
-        anim.SetTrigger("isHurt"); 
+        anim.SetTrigger("isHurt");
         core.Movement.SetVelocityX(0f);
         if (player.audioManager != null)
         {
@@ -40,6 +40,7 @@ public class PlayerHurtState : PlayerState
             stateMachine.ChangeState(player.kickState);
             return;
         }
+
         if (CheckJump())
         {
             return;

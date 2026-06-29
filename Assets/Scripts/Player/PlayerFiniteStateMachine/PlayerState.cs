@@ -79,6 +79,7 @@ public abstract class PlayerState : IState
             stateMachine.ChangeState(player.jumpState);
             return true;
         }
+
         return false;
     }
 }

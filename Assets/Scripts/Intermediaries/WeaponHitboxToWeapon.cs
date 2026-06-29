@@ -1,3 +1,5 @@
+﻿// WeaponHitboxToWeapon: Lớp trung gian chuyển tiếp các va chạm trigger từ Hitbox của vũ khí lên AggressiveWeapon để lưu danh sách địch
+
 using UnityEngine;
 
 public class WeaponHitboxToWeapon : MonoBehaviour

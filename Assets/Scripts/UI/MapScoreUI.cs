@@ -78,8 +78,9 @@ public class MapScoreUI : MonoBehaviour
             StartCoroutine(AnimateWinPanelRoutine(finalScore, maxScore));
         }
     }
+
     private void ShowReloadPanel(string sceneName, string spawnPointID)
-    { 
+    {
         reloadPanel.SetActive(true);
         Time.timeScale = 0f;
     }

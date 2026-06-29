@@ -34,8 +34,12 @@ public class PlayerStats : MonoBehaviour
     {
         if (SaveManager.instance != null && SaveManager.instance.currentPlayerData != null)
         {
-            float currentHP = PlayerHealth.instance != null ? PlayerHealth.instance.currentHealthHP : SaveManager.instance.currentPlayerData.currentHP;
-            float currentMP = PlayerHealth.instance != null ? PlayerHealth.instance.currentHealthMP : SaveManager.instance.currentPlayerData.currentMP;
+            float currentHP = PlayerHealth.instance != null
+                ? PlayerHealth.instance.currentHealthHP
+                : SaveManager.instance.currentPlayerData.currentHP;
+            float currentMP = PlayerHealth.instance != null
+                ? PlayerHealth.instance.currentHealthMP
+                : SaveManager.instance.currentPlayerData.currentMP;
 
             UpdateBarHP(currentHP, SaveManager.instance.currentPlayerData.hpMax);
             UpdateBarMP(currentMP, SaveManager.instance.currentPlayerData.mpMax);

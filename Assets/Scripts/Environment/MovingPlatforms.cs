@@ -1,3 +1,5 @@
+﻿// MovingPlatforms: Nền tảng di động tuần hoàn giữa điểm A và điểm B, gắn người chơi làm con khi đứng lên
+
 using System;
 using UnityEngine;
 

@@ -1,3 +1,5 @@
+﻿// UIText: Tiện ích hỗ trợ tìm nhanh các component Text/TMP trong con của GameObject và gán nội dung hiển thị
+
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;

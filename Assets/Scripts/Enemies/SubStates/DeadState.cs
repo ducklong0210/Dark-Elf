@@ -13,7 +13,6 @@ public class DeadState : EnemyState
     public override void Enter()
     {
         base.Enter();
-
     }
 
     public override void Exit()

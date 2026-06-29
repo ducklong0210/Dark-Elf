@@ -1,3 +1,5 @@
+﻿// Core: Trọng tâm quản lý các thành phần cốt lõi của nhân vật như Di chuyển (Movement), Va chạm (CollisionSenses), Chiến đấu (Combat)
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -33,6 +35,7 @@ public class Core : MonoBehaviour
         Combat = GetComponentInChildren<Combat>();
     }
 
+    // Cập nhật logic vật lý và combat mỗi frame
     public void LogicUpdate()
     {
         Movement.LogicUpdate();

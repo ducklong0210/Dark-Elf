@@ -9,6 +9,8 @@ public class GoldShopManager : MonoBehaviour
     [Header("Products Configuration")] public List<GoldShopProduct> products = new List<GoldShopProduct>();
 
     private string configFilePath;
+    public GameObject suceessBuy;
+    public GameObject failBuy;
 
     private void Awake()
     {
@@ -19,10 +21,11 @@ public class GoldShopManager : MonoBehaviour
         }
         else
         {
-            Destroy(gameObject);
             return;
         }
 
+        if (failBuy != null) failBuy.SetActive(false);
+        if (suceessBuy != null) suceessBuy.SetActive(false);
         configFilePath = Path.Combine(Application.dataPath, "Data/gold_shop_products.json");
         LoadProducts();
     }
@@ -43,7 +46,8 @@ public class GoldShopManager : MonoBehaviour
             }
             else
             {
-                Debug.LogError("GoldShopManager: Không tìm thấy file cấu hình trong Resources tại: Data/gold_shop_products");
+                Debug.LogError(
+                    "GoldShopManager: Không tìm thấy file cấu hình trong Resources tại: Data/gold_shop_products");
             }
         }
         catch (System.Exception e)
@@ -72,6 +76,7 @@ public class GoldShopManager : MonoBehaviour
         // Kiểm tra xem người chơi có đủ kim cương không
         if (currentDiamonds < product.price_diamonds)
         {
+            failBuy.SetActive(true);
             Debug.LogWarning("GoldShopManager: Không đủ Kim Cương! Yêu cầu: " + product.price_diamonds +
                              ", Hiện tại: " + currentDiamonds);
             return;
@@ -98,6 +103,7 @@ public class GoldShopManager : MonoBehaviour
             CoinManager.instance.SetCoin(newGold);
         }
 
+        suceessBuy.SetActive(true);
         Debug.Log("GoldShopManager: Đổi vàng thành công! Trừ " + product.price_diamonds + " Kim Cương, Cộng " +
                   product.gold_reward + " Vàng. Vàng hiện tại: " + newGold);
     }

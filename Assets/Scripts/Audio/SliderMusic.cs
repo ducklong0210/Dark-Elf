@@ -1,3 +1,5 @@
+﻿// SliderMusic: Liên kết Slider UI với AudioManager để thay đổi âm lượng Nhạc/VFX và lưu vào PlayerPrefs
+
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -28,6 +30,7 @@ public class SliderMusic : MonoBehaviour
         slider.onValueChanged.AddListener(HandleSliderChange);
     }
 
+    // Xử lý sự kiện khi thanh trượt Slider thay đổi giá trị
     private void HandleSliderChange(float value)
     {
         if (AudioManager.instance == null) return;

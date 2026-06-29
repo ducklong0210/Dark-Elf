@@ -10,12 +10,17 @@ public class PlayerInputHandler : MonoBehaviour
     private bool wasJoystickActive = false;
     private bool wasKeyboardActive = false;
     private bool isUIBtnMoving = false;
+    private static float attackPressTime;
+    private static float kickPressTime;
+    private static float dashPressTime;
+    private const float inputBufferTime = 0.3f;
 
     private void Awake()
     {
         playerInput = GetComponent<PlayerInput>();
         AssignPlayer();
     }
+
     // Gán player nếu chưa có
     private void AssignPlayer()
     {
@@ -28,6 +33,7 @@ public class PlayerInputHandler : MonoBehaviour
             player = FindObjectOfType<Player>();
         }
     }
+
     // Update là nơi nhận input từ bàn phím và joystick
     private void Update()
     {
@@ -50,9 +56,15 @@ public class PlayerInputHandler : MonoBehaviour
 
         if (player != null && !IsInputBlocked())
         {
-            if (Input.GetKeyDown(KeyCode.Q))
+            // Clear expired buffered inputs
+            if (player.attackPressed && Time.time - attackPressTime > inputBufferTime)
             {
-                player.dashPressed = true;
+                player.attackPressed = false;
+            }
+
+            if (player.kickPressed && Time.time - kickPressTime > inputBufferTime)
+            {
+                player.kickPressed = false;
             }
         }
 
@@ -68,6 +80,7 @@ public class PlayerInputHandler : MonoBehaviour
             player.dashPressed = false;
         }
     }
+
     // Kiểm tra xem có bị chặn input không
     private bool IsInputBlocked()
     {
@@ -133,6 +146,7 @@ public class PlayerInputHandler : MonoBehaviour
             }
         }
     }
+
     // Dừng di chuyển
     public void StopMove()
     {
@@ -156,6 +170,7 @@ public class PlayerInputHandler : MonoBehaviour
 
         player.moveInput = inputValue.Get<Vector2>();
     }
+
 // Nhảy
     public void OnJump(InputValue inputValue)
     {
@@ -180,6 +195,7 @@ public class PlayerInputHandler : MonoBehaviour
             player.jumpReleased = true;
         }
     }
+
 // Đấm
     public void OnAttack(InputValue inputValue)
     {
@@ -195,12 +211,10 @@ public class PlayerInputHandler : MonoBehaviour
         if (inputValue.isPressed)
         {
             player.attackPressed = true;
-        }
-        else
-        {
-            player.attackPressed = false;
+            attackPressTime = Time.time;
         }
     }
+
 // Đá
     public void OnKick(InputValue inputValue)
     {
@@ -216,12 +230,10 @@ public class PlayerInputHandler : MonoBehaviour
         if (inputValue.isPressed)
         {
             player.kickPressed = true;
-        }
-        else
-        {
-            player.kickPressed = false;
+            kickPressTime = Time.time;
         }
     }
+
 // Bắn cung 
     public void OnRanged(InputValue inputValue)
     {
@@ -244,6 +256,24 @@ public class PlayerInputHandler : MonoBehaviour
         }
     }
 
+    public void OnDash(InputValue inputValue)
+    {
+        if (player == null) AssignPlayer();
+        if (player == null) return;
+
+        if (IsInputBlocked())
+        {
+            player.dashPressed = false;
+            return;
+        }
+
+        if (inputValue.isPressed)
+        {
+            player.dashPressed = true;
+            dashPressTime = Time.time;
+        }
+    }
+
     // Khi Click vào nút bấm trên màn hình
     public void ClickBtnAttack()
     {
@@ -252,7 +282,9 @@ public class PlayerInputHandler : MonoBehaviour
 
         if (IsInputBlocked()) return;
         player.attackPressed = true;
+        attackPressTime = Time.time;
     }
+
 // Nút bấm nhảy trên màn hình
     public void ClickBtnJump()
     {
@@ -263,6 +295,7 @@ public class PlayerInputHandler : MonoBehaviour
         player.jumpPressed = true;
         player.jumpReleased = false;
     }
+
 // Nút bấm đá trên màn hình
     public void ClickBtnKick()
     {
@@ -271,7 +304,9 @@ public class PlayerInputHandler : MonoBehaviour
 
         if (IsInputBlocked()) return;
         player.kickPressed = true;
+        kickPressTime = Time.time;
     }
+
 // Nút bấm lướt trên màn hình
     public void ClickBtnDash()
     {
@@ -280,5 +315,6 @@ public class PlayerInputHandler : MonoBehaviour
 
         if (IsInputBlocked()) return;
         player.dashPressed = true;
+        dashPressTime = Time.time;
     }
 }

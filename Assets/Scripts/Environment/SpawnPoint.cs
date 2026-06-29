@@ -1,3 +1,5 @@
+﻿// SpawnPoint: Điểm xuất hiện của người chơi hoặc quái vật trong màn chơi
+
 using System;
 using UnityEngine;
 

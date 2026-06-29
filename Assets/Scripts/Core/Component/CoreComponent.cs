@@ -1,3 +1,5 @@
+﻿// CoreComponent: Lớp cơ sở cho các thành phần con thuộc hệ thống Core của nhân vật
+
 using UnityEngine;
 
 public class CoreComponent : MonoBehaviour

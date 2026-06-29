@@ -9,5 +9,4 @@ public class D_RangedAttackState : ScriptableObject
     public float projectileSpeed = 12f; // Tốc độ
     public float projectileTravelDistance; // khoảng cách
     public float attackCoolDown = 1.5f; // delay quái đánh 1 lần
-    
 }

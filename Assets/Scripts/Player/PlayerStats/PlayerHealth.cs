@@ -90,7 +90,7 @@ public class PlayerHealth : MonoBehaviour
             currentHealthHP = SaveManager.instance.currentPlayerData.hpMax;
         }
     }
-    
+
     private void Update()
     {
     }

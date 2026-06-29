@@ -8,6 +8,9 @@ public class WeaponShopManager : MonoBehaviour
 
     [Header("Products Configuration")] public List<WeaponShopProduct> products = new List<WeaponShopProduct>();
     public string configFilePath;
+    public GameObject suceessBuy;
+    public GameObject failBuy;
+    public GameObject hasProductBuy;
 
     private void Awake()
     {
@@ -15,13 +18,17 @@ public class WeaponShopManager : MonoBehaviour
         {
             instance = this;
             DontDestroyOnLoad(gameObject);
-            configFilePath = Path.Combine(Application.dataPath, "Data/shop_products.json");
-            LoadProducts();
         }
-        else if (instance != this)
+        else
         {
-            // Destroy(gameObject);
+            return;
         }
+
+        if (suceessBuy != null) suceessBuy.SetActive(false);
+        if (failBuy != null) failBuy.SetActive(false);
+        if (hasProductBuy != null) hasProductBuy.SetActive(false);
+        configFilePath = Path.Combine(Application.dataPath, "Data/shop_products.json");
+        LoadProducts();
     }
 
     private void LoadProducts()
@@ -69,25 +76,28 @@ public class WeaponShopManager : MonoBehaviour
         {
             SaveManager.instance.currentPlayerData.ownedItemIds = new List<string>();
         }
-        
+
         if (SaveManager.instance.currentPlayerData.ownedItemIds.Contains(product.id))
         {
+            hasProductBuy.SetActive(true);
             Debug.LogWarning("WeaponShopManager: Bạn đã sở hữu vật phẩm này rồi!");
             return;
         }
-            
+
         int currentDiamonds = SaveManager.instance.currentPlayerData.diamons;
         int currentGold = SaveManager.instance.currentPlayerData.coins;
 
         // Kiểm tra xem người chơi có đủ tiền không (phải đủ cả hai loại giá nếu có)
         if (currentDiamonds < product.price_diamonds)
         {
+            failBuy.SetActive(true);
             Debug.LogWarning("WeaponShopManager: Không đủ Kim Cương để mua sản phẩm!");
             return;
         }
 
         if (currentGold < product.price_golds)
         {
+            failBuy.SetActive(true);
             Debug.LogWarning("WeaponShopManager: Không đủ Vàng để mua sản phẩm!");
             return;
         }
@@ -116,6 +126,7 @@ public class WeaponShopManager : MonoBehaviour
             CoinManager.instance.SetCoin(newGold);
         }
 
+        suceessBuy.SetActive(true);
         Debug.Log("WeaponShopManager: Mua vũ khí '" + product.name + "' thành công! Trừ " + product.price_diamonds +
                   " Kim Cương và " + product.price_golds + " Vàng. Phần thưởng (rewards): " + product.rewards);
     }

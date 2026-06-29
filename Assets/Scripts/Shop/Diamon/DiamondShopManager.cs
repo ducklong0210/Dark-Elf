@@ -10,6 +10,8 @@ public class DiamondShopManager : MonoBehaviour
     [Header("Products Configuration")] public List<DiamondShopProduct> products = new List<DiamondShopProduct>();
 
     private string configFilePath;
+    public GameObject suceessBuy;
+    public GameObject failBuy;
 
     private void Awake()
     {
@@ -20,10 +22,11 @@ public class DiamondShopManager : MonoBehaviour
         }
         else
         {
-            Destroy(gameObject);
             return;
         }
 
+        if (failBuy != null) failBuy.SetActive(false);
+        if (suceessBuy != null) suceessBuy.SetActive(false);
         configFilePath = Path.Combine(Application.dataPath, "Data/diamond_shop_products.json");
         LoadProducts();
     }
@@ -45,7 +48,8 @@ public class DiamondShopManager : MonoBehaviour
             }
             else
             {
-                Debug.LogError("DiamondShopManager: Không tìm thấy file cấu hình trong Resources tại: Data/diamond_shop_products");
+                Debug.LogError(
+                    "DiamondShopManager: Không tìm thấy file cấu hình trong Resources tại: Data/diamond_shop_products");
             }
         }
         catch (System.Exception e)
@@ -80,11 +84,13 @@ public class DiamondShopManager : MonoBehaviour
                 DiamonManager.instance.SetDiamon(newDiamonds);
             }
 
+            suceessBuy.SetActive(true);
             Debug.Log("DiamondShopManager: Nạp thành công! Đã cộng " + product.diamond_reward +
                       " Kim Cương. Tổng số Kim Cương hiện tại: " + newDiamonds);
         }
         else
         {
+            failBuy.SetActive(true);
             Debug.LogError("DiamondShopManager: Không tìm thấy SaveManager hoặc dữ liệu người chơi chưa được nạp!");
         }
     }

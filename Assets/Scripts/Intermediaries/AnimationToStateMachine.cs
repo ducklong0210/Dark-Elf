@@ -1,3 +1,5 @@
+﻿// AnimationToStateMachine: Lớp trung gian nhận sự kiện hoạt ảnh từ Animator để báo lại cho State Machine (thường cho Enemy)
+
 using UnityEngine;
 
 public class AnimationToStateMachine : MonoBehaviour
