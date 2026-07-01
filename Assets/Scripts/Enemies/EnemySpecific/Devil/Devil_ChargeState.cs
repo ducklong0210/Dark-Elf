@@ -26,7 +26,7 @@ public class Devil_ChargeState : ChargeState
                 // chưa đủ thời gian sẽ chuyển vào cái này
                 enemyStateMachine.ChangeState(devil.playerDetectedState);
         }
-        else if (!isDetectingLedge && isDetectingWall)
+        else if (!isDetectingLedge || isDetectingWall)
         {
             enemyStateMachine.ChangeState(devil.lookForPlayerState);
         }
