@@ -31,7 +31,7 @@ public class Succubus_ChargeState : ChargeState
                 enemyStateMachine.ChangeState(succubus.playerDetectedState);
             }
         }
-        else if (!isDetectingLedge && isDetectingWall)
+        else if (!isDetectingLedge || isDetectingWall)
         {
             enemyStateMachine.ChangeState(succubus.lookForPlayerState);
         }

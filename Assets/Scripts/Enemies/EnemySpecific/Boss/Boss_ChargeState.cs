@@ -32,7 +32,7 @@ public class Boss_ChargeState : ChargeState
                 enemyStateMachine.ChangeState(boss.playerDetectedState);
             }
         }
-        else if (!isDetectingLedge && isDetectingWall)
+        else if (!isDetectingLedge || isDetectingWall)
         {
             enemyStateMachine.ChangeState(boss.lookForPlayerState);
         }

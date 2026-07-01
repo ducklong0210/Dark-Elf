@@ -14,7 +14,7 @@ public class Enemy : MonoBehaviour
     public float currentHealth; // máu hiện tại
     [SerializeField] private Transform wallCheck; // kiểm tra quái có chạm tường k
     [SerializeField] private Transform ledgeCheck; // kiểm tra dưới chân có vực k 
-    [SerializeField] private Transform playerCheck; // tìm player
+    [SerializeField] protected Transform playerCheck; // tìm player
     [SerializeField] private Transform groundCheck; // kiểm tra mặt đất
     [SerializeField] private GameObject damepopup;
     [SerializeField] private float popupHeight = 1.5f;

@@ -31,7 +31,7 @@ public class HellKnight_ChargeState : ChargeState
                 enemyStateMachine.ChangeState(hellKnight.playerDetectedState);
             }
         }
-        else if (!isDetectingLedge && isDetectingWall)
+        else if (!isDetectingLedge || isDetectingWall)
         {
             enemyStateMachine.ChangeState(hellKnight.lookForPlayerState);
         }

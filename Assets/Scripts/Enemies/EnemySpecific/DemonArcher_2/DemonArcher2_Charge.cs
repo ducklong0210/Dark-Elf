@@ -32,7 +32,7 @@ public class DemonArcher2_ChargeState : ChargeState
                 enemyStateMachine.ChangeState(demonArcher2.playerDetectedState);
             }
         }
-        else if (!isDetectingLedge && isDetectingWall)
+        else if (!isDetectingLedge || isDetectingWall)
         {
             enemyStateMachine.ChangeState(demonArcher2.lookForPlayerState);
         }
