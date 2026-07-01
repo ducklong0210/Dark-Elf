@@ -426,7 +426,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1950612479
-  m_SortingLayer: 10
+  m_SortingLayer: 9
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 6928226594873521105, guid: 3eee2e50974ce6a4c847b87aa6b12524, type: 3}
@@ -580,7 +580,7 @@ MonoBehaviour:
   isAttacking: 0
   normalGravity: 3
   jumpGravity: 8
-  fallGravity: 4
+  fallGravity: 8
   CFXR: {fileID: 4553287630450876385, guid: d848462639b762c4cba48d8eb46de00e, type: 3}
   dashPressed: 0
   dashCooldown: 1

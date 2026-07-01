@@ -37,9 +37,11 @@ public class AggressiveWeapon : Weapon
     private void CheckMeleeAttack()
     {
         WeaponAttackDetails attackDetails = aggressiveWeaponData.attackDetails;
-
-
         int totalDamage = attackDetails.damageAmount;
+        if (Player.instance.stateMachine.CurrentState is PlayerKickState)
+        {
+            totalDamage = SaveManager.instance.currentPlayerData.damage;
+        }
         if (SaveManager.instance != null && SaveManager.instance.currentPlayerData != null)
         {
             totalDamage += SaveManager.instance.currentPlayerData.damage;

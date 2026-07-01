@@ -3,13 +3,14 @@ using UnityEngine.InputSystem;
 
 public class PlayerInputHandler : MonoBehaviour
 {
-    // tạm thời không dùng joystick
-    [Header("UI Components")] public Joystick Joystick;
+    
+    [Header("UI Components")]
+    public Joystick Joystick;
     private PlayerInput playerInput;
     private Player player;
-    private bool wasJoystickActive = false;
-    private bool wasKeyboardActive = false;
-    private bool isUIBtnMoving = false;
+    private bool wasJoystickActive = false; // để check khi không dùng joystick
+    private bool wasKeyboardActive = false; // để check khi không dùng keyboard
+    private bool isUIBtnMoving = false; // để check khi dùng joystick
     private static float attackPressTime;
     private static float kickPressTime;
     private static float dashPressTime;
@@ -110,12 +111,14 @@ public class PlayerInputHandler : MonoBehaviour
         // 1. Kiểm tra Joystick
         if (Joystick != null)
         {
-            Vector2 joyInput = new Vector2(Joystick.Horizontal, Joystick.Vertical);
+            // dùng joystick 
+            Vector2 joyInput = new Vector2(Joystick.Horizontal, 0f); // chỉ di chuyển ngang
             if (joyInput.magnitude > 0.1f)
             {
+                // gán moveInput của player bằng joystickInput
                 player.moveInput = joyInput;
-                wasJoystickActive = true;
-                wasKeyboardActive = false;
+                wasJoystickActive = true; // set đã dùng joystick
+                wasKeyboardActive = false; // reset không dùng keyboard
                 return;
             }
             else if (wasJoystickActive)
@@ -145,15 +148,6 @@ public class PlayerInputHandler : MonoBehaviour
                 }
             }
         }
-    }
-
-    // Dừng di chuyển
-    public void StopMove()
-    {
-        if (player == null) AssignPlayer();
-        if (player == null) return;
-        isUIBtnMoving = false;
-        player.moveInput = Vector2.zero;
     }
 
     // Hàm này setup cái player input ở inspector

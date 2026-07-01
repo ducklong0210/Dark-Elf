@@ -88,3 +88,21 @@ if (enemy.CheckPlayerInMinAgroRange())
 | RangedAttackState — bắn projectile | 🟡 Trung | Chưa xong |
 | Enemy2 — enemy thứ 2 | 🟢 Thấp | Chưa xong |
 
+---
+
+## 🔍 CẢNH BÁO TRÀN BỘ NHỚ & ĐỀ XUẤT NÂNG CẤP HỆ THỐNG
+
+### 1. Tràn bộ nhớ đối tượng (Object Leak) từ các Shop Managers (Cảnh Báo Đỏ 🔴)
+* **Vấn đề hiện tại:** Trong Awake của các file `WeaponShopManager.cs`, `DiamondShopManager.cs`, và `GoldShopManager.cs`, khối lệnh hủy bản sao trùng lặp `Destroy(gameObject)` đang bị comment out hoặc xóa đi (chỉ gọi `return`).
+* **Hậu quả:** Mỗi lần người chơi đổi cảnh, chơi lại màn hoặc quay về Menu chính, Unity sẽ sinh thêm một bản sao mới của các Shop này mà không hề hủy đi. Sau vài lần chuyển cảnh, bộ nhớ sẽ bị tràn vì tích tụ hàng chục GameObject rác chạy ngầm song song, gây suy giảm FPS nghiêm trọng và xung đột logic nút bấm.
+* **Cách khắc phục:** Khôi phục lại lệnh `Destroy(gameObject);` trong khối `else` sau khi đã chuyển giao tham chiếu UI sang cho thực thể Singleton.
+
+### 2. Tràn bộ nhớ phân bổ (Garbage Collection Spikes) từ Projectiles (Đề xuất 🟡)
+* **Vấn đề hiện tại:** Mỗi lần quái vật (như `DemonArcher`) bắn tên, một GameObject đạn mới được tạo bằng lệnh `Instantiate` và sau đó bị `Destroy` khi găm vào đất hoặc trúng Player. Việc gọi liên tục Instantiate/Destroy tạo ra áp lực cực lớn cho Garbage Collector của Unity, gây ra hiện tượng giật giật màn hình (micro-stuttering) trên điện thoại cấu hình yếu.
+* **Cách nâng cấp:** Triển khai mẫu thiết kế **Object Pooling** (Bể chứa đối tượng) cho mũi tên và đạn. Thay vì hủy, ta chỉ tắt hoạt động đạn (`SetActive(false)`) và tái sử dụng nó khi bắn đợt tiếp theo.
+
+### 3. Sự phụ thuộc cứng (Tight Coupling) giữa Logic Mua Hàng và UI Panels (Đề xuất 🟢)
+* **Vấn đề hiện tại:** Lớp logic `WeaponShopManager` trực tiếp lưu trữ và bật/tắt các đối tượng UI như `suceessBuy` hay `failBuy`. Khi chuyển đổi giao diện hoặc thiết kế lại UI, ta rất dễ gặp lỗi mất gán biến (NullReference).
+* **Cách nâng cấp:** Sử dụng mẫu sự kiện **Event-Driven Architecture** (Cơ chế sự kiện). Khi mua hàng thành công hoặc thất bại, Manager chỉ cần kích hoạt một sự kiện (ví dụ `onBuySuccess` hoặc `onBuyFail` kiểu `UnityEvent` hoặc `System.Action`), còn việc hiển thị Panel nào sẽ do các Script UI phụ trách lắng nghe và thực hiện. Cách này tách biệt hoàn toàn logic tính tiền và logic đồ họa UI.
+
+

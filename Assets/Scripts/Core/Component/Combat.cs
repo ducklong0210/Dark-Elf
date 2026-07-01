@@ -5,7 +5,7 @@ public class Combat : CoreComponent, IDamageable, IKnockbackable
 {
     private bool isKnokbackActive;
     private float knokbackStartTime;
-
+    public event Action OnDie;
     public void Damage(int damage)
     {
         Debug.Log(core.transform.parent.name + " Damaged: " + damage);
@@ -33,7 +33,6 @@ public class Combat : CoreComponent, IDamageable, IKnockbackable
         knokbackStartTime = Time.time;
     }
 
-    public event Action OnDie;
 
     public void LogicUpdate()
     {

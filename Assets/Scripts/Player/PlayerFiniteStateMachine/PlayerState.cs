@@ -6,8 +6,10 @@ public abstract class PlayerState : IState
     protected PlayerStateMachine stateMachine;
     protected Core core;
     protected Animator anim;
-    protected bool isAbilityDone;
+    protected bool isAnimationFinished; // check animation has finished
+    protected bool isExitingState;
 
+    // các biến để check input
     protected bool JumpPressed
     {
         get => player.jumpPressed;
@@ -48,10 +50,13 @@ public abstract class PlayerState : IState
 
     public virtual void Enter()
     {
+        isAnimationFinished = false;
+        isExitingState = false;
     }
 
     public virtual void Exit()
     {
+        isExitingState = true;
     }
 
     public virtual void Update()
@@ -64,7 +69,7 @@ public abstract class PlayerState : IState
 
     public virtual void AnimationFinishTrigger()
     {
-        isAbilityDone = true;
+        isAnimationFinished = true;
     }
 
     // kiểm tra nhảy

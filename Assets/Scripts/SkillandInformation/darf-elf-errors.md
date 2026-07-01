@@ -54,6 +54,20 @@
 
 ---
 
+### [2026-06-30] - Fix Controls, Kick Damage, and Shop UI references (Đợt 5 - Hôm Nay)
+
+| # | File bị lỗi | Mô tả lỗi | Cách sửa |
+|:-:|-------------|-----------|----------|
+| 21 | `PlayerInputHandler.cs` | Lỗi hết hạn Buffer của đòn Dash ngay lập tức trong cùng frame khi nhấn phím, do check so sánh với `player.lastDashTime` thay vì thời điểm nhấn phím thực tế. | Đổi so sánh thời gian trong hàm `Update()` sang `dashPressTime` để buffer hoạt động chính xác. |
+| 22 | `PlayerInputHandler.cs` | Đăng ký 2 bộ Input Handler (trên Player cho bàn phím và trên UI Canvas cho Touch) ghi đè phím của nhau làm nhân vật không nhận phím. | Chuyển đổi các biến ghi nhận thời điểm bấm nút (`attackPressTime`, `kickPressTime`, `dashPressTime`) thành `static` để đồng bộ thời gian giữa bàn phím và touch. |
+| 23 | `WeaponAnimationToWeapon.cs` | Nhân vật bị kẹt cứng ở trạng thái đá (KickState) không tự động thoát về Idle/Run được. | Sửa đổi sự kiện kết thúc hoạt ảnh `AnimationFinishTrigger()` để gửi tiếp tín hiệu hoàn thành sang State Machine đang hoạt động của Player (`Player.instance.stateMachine.CurrentState`). |
+| 24 | `PlayerKickState.cs` | Đòn đá không gây sát thương lên quái vì không kích hoạt được collider/hitbox của vũ khí. | Bổ sung lệnh `player.weapon.EnterWeapon()` trong `Enter()` và `player.weapon.ExitWeapon()` trong `Exit()` của KickState để bật/tắt collider trong hoạt ảnh đá. |
+| 25 | `AggressiveWeapon.cs` | Đòn đá gây sát thương bằng đúng sát thương của thanh kiếm đang cầm (Vũ khí trang bị). | Sửa đổi hàm `CheckMeleeAttack()` để kiểm tra nếu người chơi đang đá (`PlayerKickState`), sẽ bỏ qua chỉ số vũ khí và dùng lực đá cơ bản `15` + sát thương gốc nhân vật. |
+| 26 | `WeaponShopManager.cs` / `DiamondShopManager.cs` / `GoldShopManager.cs` | Lỗi UnassignedReferenceException trỏ vào UI (`failBuy`) khi mua hàng sau khi load/chuyển scene. | Chuyển đổi logic Singleton: Khi scene mới được load, đối tượng Shop mới sẽ bàn giao các tham chiếu UI của scene hiện tại cho instance duy nhất rồi mới tự hủy. |
+| 27 | `WeaponShopManager.cs` / `DiamondShopManager.cs` / `GoldShopManager.cs` | Tràn bộ nhớ đối tượng (Object Leak) do người dùng comment out lệnh hủy bản sao Shop Manager (`Destroy(gameObject)`) trong khối `else` của hàm Awake. | Khuyến cáo khôi phục `Destroy(gameObject)` trong phần `else` để tránh nhân bản hàng chục đối tượng Shop chạy song song khi chuyển cảnh liên tục. |
+
+---
+
 ## 🚧 TODO / Chưa hoàn thiện
 
 | Ưu tiên | File/Tính năng | Việc cần làm |

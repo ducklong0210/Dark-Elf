@@ -9,7 +9,6 @@ public class PlayerHurtState : PlayerState
     public override void Enter()
     {
         base.Enter();
-        isAbilityDone = false;
         anim.SetTrigger("isHurt");
         core.Movement.SetVelocityX(0f);
         if (player.audioManager != null)
@@ -22,7 +21,7 @@ public class PlayerHurtState : PlayerState
     {
         base.Update();
 
-        if (isAbilityDone)
+        if (isAnimationFinished)
         {
             stateMachine.ChangeState(player.idleState);
         }

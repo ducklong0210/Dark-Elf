@@ -19,7 +19,6 @@ public class PlayerDashState : PlayerState
     public override void Enter()
     {
         base.Enter();
-        isAbilityDone = false;
         _dashTime = dashDuration;
         dashDirection = core.Movement.FacingDirection;
         player.lastDashTime = Time.time;
@@ -61,10 +60,10 @@ public class PlayerDashState : PlayerState
 
         if (_dashTime <= 0f) // Nếu thời gian còn lại của cú lướt nhỏ hơn 0
         {
-            isAbilityDone = true; // Kết thúc cú lướt
+            isAnimationFinished = true; // Kết thúc cú lướt
         }
 
-        if (isAbilityDone)
+        if (isAnimationFinished)
         {
             if (Mathf.Abs(player.moveInput.x) > 0.1f)
             {

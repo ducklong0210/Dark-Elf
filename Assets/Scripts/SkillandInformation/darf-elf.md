@@ -302,9 +302,13 @@ Cả Player lẫn Enemy đều dùng FSM:
 
 Input được tách riêng thành `PlayerInputHandler.cs`:
 - **Joystick**: Ưu tiên cao nhất — đọc `Joystick.Horizontal/Vertical` mỗi frame
-- **Keyboard**: Fallback khi Joystick magnitude < 0.1 — qua Unity Input System `PlayerInput`
-- **UI Buttons**: `ClickBtnAttack()`, `ClickBtnJump()`, `ClickBtnKick()` — set flags trực tiếp
-- Tất cả input được lưu vào `Player` fields: `moveInput`, `jumpPressed`, `attackPressed`, `kickPressed`
+- **Keyboard**: Fallback khi Joystick magnitude < 0.1 — qua Unity Input System `PlayerInput` với cấu hình ánh xạ:
+  * **Dash (Lướt nhanh)**: Phím **Left Shift**, phím **Q**, hoặc các nút vai trên Gamepad (thay thế cho tính năng Sprint cũ).
+  * **Đá (Kick)**: Phím **E**.
+  * **Tương tác (Interact)**: Phím **F** (để tránh đè phím với E đá).
+- **UI Buttons**: `ClickBtnAttack()`, `ClickBtnJump()`, `ClickBtnKick()`, `ClickBtnDash()` — đặt các flag tương ứng trực tiếp.
+- **Đồng bộ hóa Bàn phím & Touch UI**: Các biến lưu thời điểm nhấn phím (`attackPressTime`, `kickPressTime`, `dashPressTime`) được định nghĩa dạng `static` để đồng bộ thời gian hết hạn buffer giữa bộ điều khiển bàn phím (trên Player) và màn hình cảm ứng (trên Canvas UI).
+- Tất cả input được lưu vào `Player` fields: `moveInput`, `jumpPressed`, `attackPressed`, `kickPressed`, `dashPressed`.
 
 ### Weapon System (Player)
 
@@ -371,6 +375,21 @@ stateDiagram-v2
 | 8 | Frame cuối Animation Event gọi `WeaponAnimationToWeapon.AnimationFinishTrigger()` |
 | 9 | → `weapon.AnimationFinishTrigger()` → `attackState.AnimationFinishTrigger()` → `isAbilityDone = true` |
 | 10 | `PlayerAttackState.Update()` detect `isAbilityDone == true` → chuyển state tiếp theo |
+
+**Luồng hoạt động Đá - Kick Flow (từng bước chi tiết):**
+
+| Bước | Mô tả |
+|:----:|-------|
+| 1 | Input → `PlayerInputHandler` set `player.kickPressed = true` (qua phím E hoặc nút ảo UI) |
+| 2 | `PlayerIdleState` hoặc `PlayerRunState` detect `KickPressed` → `ChangeState(kickState)` |
+| 3 | `PlayerKickState.Enter()` → reset flags → kích hoạt vũ khí tạm thời `player.weapon.EnterWeapon()` để dùng chung vùng trigger hitbox → set hoạt ảnh `isKicking = true` |
+| 4 | Animator chạy clip hoạt ảnh đá |
+| 5 | Frame đá chạm mục tiêu gọi sự kiện hoạt ảnh `AnimationActionTrigger` |
+| 6 | → `weapon.AnimationActionTrigger()` → `AggressiveWeapon.CheckMeleeAttack()` |
+| 7 | **Tách biệt sát thương**: `CheckMeleeAttack` kiểm tra thấy State hiện tại là `PlayerKickState` → bỏ qua chỉ số vật lý của thanh kiếm đang cầm → tính sát thương đá = lực đá mặc định (`15`) + sát thương cơ bản nhân vật (`damageBase`) → trừ máu và đẩy lùi kẻ địch |
+| 8 | Frame cuối cùng của hoạt ảnh đá gọi sự kiện hoạt ảnh `AnimationFinishTrigger` |
+| 9 | → `WeaponAnimationToWeapon.AnimationFinishTrigger()` → báo kết thúc trực tiếp cho State Machine hiện hành `Player.instance.stateMachine.CurrentState.AnimationFinishTrigger()` → set `isAbilityDone = true` |
+| 10 | `PlayerKickState.Update()` nhận diện `isAbilityDone == true` → tự động đưa nhân vật thoát về trạng thái di chuyển (RunState) hoặc đứng yên (IdleState) |
 
 > ⚠️ **QUAN TRỌNG — Animation Event ĐÚNG cho Player:**
 > - Frame gây damage: `AnimationActionTrigger` (KHÔNG phải `TriggerAttack` — cái đó cho Enemy)
@@ -1119,6 +1138,7 @@ public interface IKnockbackable {
 | isAttacking | `AnimationFinishTrigger` | WeaponAnimationToWeapon | Báo animation xong |
 | isRunningAttack | `AnimationActionTrigger` | WeaponAnimationToWeapon | Gây damage frame đánh chạm |
 | isRunningAttack | `AnimationFinishTrigger` | WeaponAnimationToWeapon | Báo animation xong |
+| isKicking | `AnimationActionTrigger` | WeaponAnimationToWeapon | Gây damage frame đá chạm |
 | isKicking | `AnimationFinishTrigger` | WeaponAnimationToWeapon | Báo animation xong |
 | isHurt | `AnimationFinishTrigger` | WeaponAnimationToWeapon | Báo animation xong |
 
