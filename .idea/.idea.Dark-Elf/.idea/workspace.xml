@@ -11,55 +11,40 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="5b41b6d3-b63f-4b13-9316-6ab335583a42" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerStats/EffectGhostDash.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerStats/EffectGhostDash.cs.meta" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Dark-Elf/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Dark-Elf/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/Attack.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/Attack.anim" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/Kicking.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/Kicking.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/Player.controller" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/Player.controller" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/RunAttack.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Dark_Elves/RunAttack.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/InputSystem_Actions.inputactions" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/InputSystem_Actions.inputactions" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Player.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Player.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Data/shop_products.json" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Data/shop_products.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Background/Background_01.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Background/Background_01.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Background/Background_02.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Map/Map3/Background/Background_02.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Launch.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Launch.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Loading.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Loading.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Map1.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Map1.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Map2.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Map2.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Map3.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Map3.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/MapMain.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/MapMain.unity" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scenes/MenuNew.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/MenuNew.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Audio/AudioManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Audio/AudioManager.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Audio/ButtonClick.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Audio/ButtonClick.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Audio/SliderMusic.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Audio/SliderMusic.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Bag/Bag.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Bag/Bag.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Bag/BagUI.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Bag/BagUI.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Core/Component/CollisionSenses.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Core/Component/CollisionSenses.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/Core/Component/Combat.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Core/Component/Combat.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Core/Component/CoreComponent.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Core/Component/CoreComponent.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/Core/Component/Movement.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Core/Component/Movement.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Core/Core.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Core/Core.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Core/StateMachine.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Core/StateMachine.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/DataPersistence/Data/GameSettingsData.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/DataPersistence/Data/GameSettingsData.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/DataPersistence/Data/PlayerData.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/DataPersistence/Data/PlayerData.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/DataPersistence/SaveManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/DataPersistence/SaveManager.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Environment/HealthPotion.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Environment/HealthPotion.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/Environment/JumpPad.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Environment/JumpPad.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/Environment/MovingPlatforms.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Environment/MovingPlatforms.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Environment/NextScene.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Environment/NextScene.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Environment/SpawnPoint.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Environment/SpawnPoint.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Environment/Trap.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Environment/Trap.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Intermediaries/AnimationToStateMachine.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Intermediaries/AnimationToStateMachine.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Intermediaries/WeaponAnimationToWeapon.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Intermediaries/WeaponAnimationToWeapon.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Intermediaries/WeaponHitboxToWeapon.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Intermediaries/WeaponHitboxToWeapon.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Inventory/Inventory.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Inventory/Inventory.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Inventory/InventoryManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Inventory/InventoryManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Generics/GenericNotImplementedError.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Generics/GenericNotImplementedError.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerFiniteStateMachine/Player.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerFiniteStateMachine/Player.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerFiniteStateMachine/PlayerState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Player/PlayerFiniteStateMachine/PlayerState.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/Player/SubStates/PlayerAttackState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Player/SubStates/PlayerAttackState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Player/SubStates/PlayerDashState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Player/SubStates/PlayerDashState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Player/SubStates/PlayerHurtState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Player/SubStates/PlayerHurtState.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/Player/SubStates/PlayerKickState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Player/SubStates/PlayerKickState.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/PlayerInputHandler/PlayerInputHandler.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/PlayerInputHandler/PlayerInputHandler.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Projectiles/Projectile.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Projectiles/Projectile.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/Shop/Diamon/DiamondShopManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Shop/Diamon/DiamondShopManager.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/Shop/Gold/GoldShopManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Shop/Gold/GoldShopManager.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/Shop/Weapons/WeaponShopManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Shop/Weapons/WeaponShopManager.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Structs/WeaponAttackDetails.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Structs/WeaponAttackDetails.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Util/UIText.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Util/UIText.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/SkillandInformation/BUGS.md" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/SkillandInformation/BUGS.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/SkillandInformation/darf-elf-errors.md" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/SkillandInformation/darf-elf-errors.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/SkillandInformation/darf-elf.md" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/SkillandInformation/darf-elf.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/Weapons/AggressiveWeapon.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Weapons/AggressiveWeapon.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Weapons/Weapon.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Weapons/Weapon.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Dark-Elf.sln" beforeDir="false" afterPath="$PROJECT_DIR$/Dark-Elf.sln" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" afterDir="false" />
     </list>
@@ -72,7 +57,7 @@
     <option name="firstShow" value="false" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="11" />
+    <option name="cachedIndexableFilesCount" value="123" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="Git.Settings">
@@ -102,12 +87,12 @@
     }
   ]
 }</component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/ducklong0210/Dark-Elf.git",
-    "accountId": "7dec94b2-ad18-42c6-abe7-51c76e074b8e"
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/ducklong0210/Dark-Elf.git&quot;,
+    &quot;accountId&quot;: &quot;7dec94b2-ad18-42c6-abe7-51c76e074b8e&quot;
   }
-}]]></component>
+}</component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/b7840b1dfe7b4a73b466889f96810c49212400/39/2e030772/MonoBehaviour.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/InputSystem_Actions.inputactions" root0="FORCE_HIGHLIGHTING" />
@@ -431,7 +416,9 @@
       <workItem from="1782223360098" duration="9661000" />
       <workItem from="1782612905954" duration="6388000" />
       <workItem from="1782728769683" duration="811000" />
-      <workItem from="1782758282514" duration="8122000" />
+      <workItem from="1782758282514" duration="8472000" />
+      <workItem from="1782802590138" duration="7459000" />
+      <workItem from="1782825792251" duration="3894000" />
     </task>
     <task id="LOCAL-00001" summary="Commit thử">
       <option name="closed" value="true" />

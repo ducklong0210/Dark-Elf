@@ -6,17 +6,18 @@ public class Player : MonoBehaviour
 {
     public static Player instance;
 
-    [Header("Movement Stats")] public float runSpeed;
+    [Header("Movement Stats")] 
+    public float runSpeed;
     public float jumpForce;
     public float jumpCutMultiplier = 0.5f; // Hệ số giảm lực nhảy khi thả nút nhảy
 
-    [Header("Jump Assist Settings")] public float coyoteTime = 0.2f;
+    [Header("Jump Assist Settings")] 
+    public float coyoteTime = 0.2f;
     public float jumpBufferTime = 0.2f;
 
-    public float coyoteTimeCounter;
-    public float jumpBufferTimeCounter;
-    private bool lastJumpPressed;
-
+    public float coyoteTimeCounter; // thời gian còn lại có thể nhảy khi rời khỏi mặt đất
+    public float jumpBufferTimeCounter; // thời gian còn lại có thể nhảy khi bấm nút jump trước khi rời khỏi mặt đất
+    
     [Header("Input Variables")]
     // Lưu trữ việc người chơi đang bấm gì để các State đọc và xử lý
     public Vector2 moveInput;
@@ -29,7 +30,8 @@ public class Player : MonoBehaviour
     public bool kickPressed;
     public bool rangedPressed;
 
-    [Header("Attack")] public bool isAttacking;
+    [Header("Attack")] 
+    public bool isAttacking;
 
     [Header("Gravity")]
     // Trọng lực thay đổi để tạo cảm giác nhảy mượt thay vì chỉnh trong inspector
@@ -57,7 +59,6 @@ public class Player : MonoBehaviour
     [Header("Dash Control")] public bool dashPressed;
     public float dashCooldown = 1.0f; // hồi chieu
     public float lastDashTime = -10f; // thời điểm bắt đầu hồi chiêu
-
 
     private Coroutine dashCoroutine; // Quản lý luồng Coroutine tạo bóng mờ tàn ảnh
 
@@ -123,23 +124,27 @@ public class Player : MonoBehaviour
         core.LogicUpdate();
 
         // Cập nhật Coyote Time
-        if (core.CollisionSenses.Ground)
+        if (core.CollisionSenses.Ground) 
         {
+            // Nếu chạm đất thì reset thời gian còn lại có thể nhảy
             coyoteTimeCounter = coyoteTime;
         }
         else
         {
+            // Giảm thời gian còn lại có thể nhảy
             coyoteTimeCounter -= Time.deltaTime;
         }
 
         // Cập nhật Jump Buffer
         if (jumpPressed)
         {
+            // Nếu bấm jump thì reset thời gian còn lại có thể nhảy
             jumpBufferTimeCounter = jumpBufferTime;
             jumpPressed = false; // Reset ngay để không bị kẹt khi nhấn giữ hoặc dùng nút UI
         }
         else
         {
+            // Giảm thời gian còn lại có thể nhảy
             jumpBufferTimeCounter -= Time.deltaTime;
         }
 
@@ -170,6 +175,7 @@ public class Player : MonoBehaviour
         // Destroy(gameObject,1f);
     }
 
+    // xử lý animation của player
     private void HandleAnimation()
     {
         anim.SetBool("isGrounded", core.CollisionSenses.Ground);
@@ -190,7 +196,7 @@ public class Player : MonoBehaviour
     {
         if (playerHealth != null && playerHealth.currentHealthHP <= 0)
         {
-            Debug.LogWarning("Không lưu khi nv die");
+            Debug.LogWarning("Không lưu khi player die");
             return;
         }
 
@@ -203,6 +209,7 @@ public class Player : MonoBehaviour
         Debug.Log("Lưu daata thành công");
     }
 
+    // Lưu dữ liệu của player vào bộ nhớ
     public void SaveDataPlayerInMemory()
     {
         if (SaveManager.instance != null && SaveManager.instance.currentPlayerData != null)
@@ -224,6 +231,7 @@ public class Player : MonoBehaviour
         }
     }
 
+    //reset data của player
     public void ResetPlayerState()
     {
         if (playerHealth != null)

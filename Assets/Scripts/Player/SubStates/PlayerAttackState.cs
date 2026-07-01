@@ -5,9 +5,9 @@ public class PlayerAttackState : PlayerState
     private Weapon weapon;
     private bool isRunningAttack;
 
-    private float velocityToSet;
-    private bool setVelocity;
-    private bool shouldCheckFlip;
+    private float velocityToSet;// tốc độ di chuyển sau khi tấn công
+    private bool setVelocity;// tốc độ di chuyển
+    private bool shouldCheckFlip;//  flip hướng
 
 
     public PlayerAttackState(Player player, PlayerStateMachine stateMachine, Weapon weapon) : base(player, stateMachine)
@@ -20,7 +20,6 @@ public class PlayerAttackState : PlayerState
     public override void Enter()
     {
         base.Enter();
-        isAbilityDone = false;
         setVelocity = false;
         shouldCheckFlip = true;
         AttackPressed = false;
@@ -56,7 +55,7 @@ public class PlayerAttackState : PlayerState
         }
 
         // Chỉ cho phép chuyển state sau khi animation attack kết thúc
-        if (isAbilityDone)
+        if (isAnimationFinished)
         {
             if (AttackPressed)
             {
@@ -89,7 +88,7 @@ public class PlayerAttackState : PlayerState
         if (isRunningAttack)
         {
             // Running Attack: nhân vật trượt nhẹ về phía trước (80% run speed)
-            float speed = player.runSpeed * 0.8f;
+            float speed = player.runSpeed * 0.7f;
             core.Movement.SetVelocityX(speed * core.Movement.FacingDirection);
         }
         else if (setVelocity)

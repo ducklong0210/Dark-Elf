@@ -11,7 +11,6 @@ public class PlayerKickState : PlayerState
     {
         base.Enter();
         KickPressed = false;
-        isAbilityDone = false;
         anim.SetBool("isKicking", true);
         if (player.weapon != null)
         {
@@ -23,7 +22,7 @@ public class PlayerKickState : PlayerState
     {
         base.Update();
 
-        if (!isAbilityDone) return;
+        if (!isAnimationFinished) return;
 
         if (CheckJump())
         {

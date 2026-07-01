@@ -21,6 +21,10 @@ public class WeaponShopManager : MonoBehaviour
         }
         else
         {
+            // Cập nhật lại các tham chiếu UI của Scene mới cho instance 
+            instance.suceessBuy = this.suceessBuy;
+            instance.failBuy = this.failBuy;
+            instance.hasProductBuy = this.hasProductBuy;
             return;
         }
 

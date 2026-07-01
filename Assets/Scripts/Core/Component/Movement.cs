@@ -94,7 +94,6 @@ public class Movement : CoreComponent
         }
     }
 
-    // lật mặt quái
     // Lật mặt nhân vật xoay 180 độ quanh trục Y
     public void Flip()
     {

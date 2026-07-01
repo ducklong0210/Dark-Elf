@@ -21,12 +21,13 @@ public class MovingPlatforms : MonoBehaviour
             rb.bodyType = RigidbodyType2D.Kinematic;
             rb.simulated = true;
         }
-
+        //gán vị trí đích ban đầu là điểm A
         targetPos = posA.transform.position;
     }
 
     void Update()
     {
+        // nếu khoảng cách từ nền tảng đến vị trí đích nhỏ hơn 0.1f thì đổi vị trí đích
         if (Vector3.Distance(transform.position, targetPos) < 0.1f)
         {
             if (targetPos == posA.position) // tới A di chuyển về B
@@ -67,7 +68,7 @@ public class MovingPlatforms : MonoBehaviour
             collision.transform.SetParent(null);
 
             // kích thước Player không bị co giãn 
-            collision.transform.localScale = Vector3.one;
+            // collision.transform.localScale = Vector3.one;
 
             // đối tượng Player tiếp tục không bị hủy
             DontDestroyOnLoad(collision.gameObject);
