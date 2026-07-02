@@ -63,7 +63,7 @@ public class GameManager : MonoBehaviour
         GamePlay();
     }
 
-
+    // 
     public void GamePlay()
     {
         if (Input.GetKeyDown(KeyCode.Escape))
