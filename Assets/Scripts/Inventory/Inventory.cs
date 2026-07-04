@@ -8,26 +8,23 @@ using TMPro;
 public class Inventory : MonoBehaviour
 {
     public static Inventory instance;
-    public GameObject inventoryItems;
-    public Transform contentInventoryItems;
+    public GameObject inventoryItems; // khung chứa các item
+    public Transform contentInventoryItems; // khu vực hiển thị item
 
-    public TextMeshProUGUI textUpdateHP;
-    public TextMeshProUGUI textUpdateMP;
-    public TextMeshProUGUI textUpdateDame;
+    public TextMeshProUGUI textUpdateHP; // text hiển thị hp hiện tại / hp tối đa
+    public TextMeshProUGUI textUpdateMP; // text hiển thị mp hiện tại / mp tối đa
+    public TextMeshProUGUI textUpdateDame; // text hiển thị sát thương tối đa
 
-    public Image weaponImage;
+    public Image weaponImage; // ảnh vũ khí
+    public Image helmetImage; // ảnh mũ
+    public Image bodyImage; // ảnh áo giáp
+    public Image pantsImage; // ảnh quần
 
-    public Image helmetImage;
-    public Image bodyImage;
-    public Image pantsImage;
-    public Image shoesImage;
-
-    private string lastWeaponId;
-    private string lastHelmetId;
-    private string lastArmorId;
-    private string lastPantsId;
-    private string lastShoesId;
-    private bool initialDrawDone = false;
+    private string lastWeaponId; // id vũ khí cuối cùng
+    private string lastHelmetId; // id mũ cuối cùng
+    private string lastArmorId; // id áo giáp cuối cùng
+    private string lastPantsId; // id quần cuối cùng
+    private bool initialDrawDone = false; // đã vẽ UI lần đầu tiên chưa
 
     void Awake()
     {
@@ -82,7 +79,7 @@ public class Inventory : MonoBehaviour
         bool hasProducts = WeaponShopManager.instance != null && WeaponShopManager.instance.products != null &&
                            WeaponShopManager.instance.products.Count > 0;
 
-        // 3. Tự động vẽ lại hành trang nếu phát hiện có bất kỳ sự thay đổi trang bị nào trên cơ thể nhân vật
+        // 3. Kiểm tra nếu có bất kỳ sự thay đổi trang bị nào trên cơ thể nhân vật thì vẽ lại danh sách item trong hành trang
         if (data.equippedWeaponId != lastWeaponId ||
             data.equippedHelmetId != lastHelmetId ||
             data.equippedArmorId != lastArmorId ||
@@ -94,12 +91,13 @@ public class Inventory : MonoBehaviour
             lastArmorId = data.equippedArmorId;
             lastPantsId = data.equippedPantsId;
 
+            // lần đầu tiên vẽ danh sách item trong hòm đồ
             if (hasProducts)
             {
                 initialDrawDone = true;
             }
 
-            // Gọi hàm vẽ lại giao diện
+            // Gọi hàm vẽ lại danh sách item trong hòm đồ
             ShowInventory();
         }
     }
@@ -117,8 +115,7 @@ public class Inventory : MonoBehaviour
         UpdateSlotImage(pantsImage, data.equippedPantsId, "Quần");
 
         // Cập nhật danh sách cuộn cũ
-        bool hasFixedImages = (weaponImage != null || helmetImage != null || bodyImage != null || pantsImage != null ||
-                               shoesImage != null);
+        bool hasFixedImages = (weaponImage != null || helmetImage != null || bodyImage != null || pantsImage != null);
 
         if (hasFixedImages)
         {
@@ -229,6 +226,31 @@ public class Inventory : MonoBehaviour
                 Color c = slotImage.color;
                 c.a = 1f; // Hiện rõ ảnh trang bị
                 slotImage.color = c;
+
+                Button btn = slotImage.GetComponent<Button>();
+
+                // Tự động thêm Button nếu chưa có để bắt sự kiện click
+                if (btn == null)
+                {
+                    btn = slotImage.gameObject.AddComponent<Button>();
+                }
+
+                if (btn != null)
+                {
+                    btn.onClick.RemoveAllListeners(); // xóa hết sự kiện cũ
+                    btn.onClick.AddListener(() =>
+                    {
+                        Bag bagUI = FindAnyObjectByType<Bag>();
+                        if (bagUI != null)
+                        {
+                            bagUI.ShowDetailPopup(product); // mở ra bảng chi tiết
+                        }
+                        else
+                        {
+                            Debug.LogWarning("Inventory: Không tìm thấy đối tượng Bag để hiển thị detail popup.");
+                        }
+                    });
+                }
             }
             else
             {
@@ -238,10 +260,10 @@ public class Inventory : MonoBehaviour
         else
         {
             // Trống: Làm trong suốt ảnh 
-            slotImage.sprite = null;
-            Color c = slotImage.color;
+            slotImage.sprite = null; // xóa ảnh hiện tại
+            Color c = slotImage.color; // lấy màu gốc
             c.a = 0f; // Trong suốt để lộ khung ô trống bên dưới
-            slotImage.color = c;
+            slotImage.color = c; // gán lại màu đã chỉnh
 
             // Xóa toàn bộ sự kiện bấm (click) của ô trống tránh lỗi
             Button btn = slotImage.GetComponent<Button>();

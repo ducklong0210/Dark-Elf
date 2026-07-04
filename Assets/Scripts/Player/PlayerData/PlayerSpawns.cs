@@ -110,15 +110,18 @@ public class PlayerSpawns : MonoBehaviour
 
             player = Player.instance.gameObject;
             Debug.Log("Dịch chuyển Player hiện tại tới vị trí spawn: " + spawnPosition);
-
-            // reset trạng thái player cũ
-            Player.instance.ResetPlayerState();
         }
         else
         {
             // Nếu chưa có Player trong game (ví dụ bấm Play test thẳng trong Scene này), tạo mới
             player = Instantiate(playerPrefab, spawnPosition, Quaternion.identity);
             Debug.Log("Tạo mới Player tại vị trí spawn: " + spawnPosition);
+        }
+
+        // Đảm bảo Player.instance được thiết lập trạng thái đầy đủ ngay lập tức trước khi thực hiện các hoạt động khác (như Save)
+        if (Player.instance != null)
+        {
+            Player.instance.ResetPlayerState();
         }
 
         CinemachineCamera[] cams = FindObjectsOfType<CinemachineCamera>(true);

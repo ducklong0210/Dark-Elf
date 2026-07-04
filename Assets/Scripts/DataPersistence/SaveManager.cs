@@ -3,6 +3,7 @@
 using System.Collections.Generic;
 using System.IO;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class SaveManager : MonoBehaviour
 {
@@ -119,13 +120,16 @@ public class SaveManager : MonoBehaviour
         currentPlayerData.y = 3f;
         currentPlayerData.z = 0f;
 
+        // Tìm build index của MapMain (để tránh mặc định level = 0 dẫn đến load về LoadingApp)
+        int mapMainIndex = SceneUtility.GetBuildIndexByScenePath("Assets/Scenes/MapMain.unity");
+        currentPlayerData.level = mapMainIndex >= 0 ? mapMainIndex : 3;
+
         // Lưu dữ liệu nhân vật mới xuống ổ cứng ngay lập tức
         SavePlayerData();
 
         LevelManager.instance.LoadScene("MapMain");
     }
 
-    // Ghi toàn bộ dữ liệu hiện tại vào file trữ
     // Ghi toàn bộ dữ liệu hiện tại vào file lưu trữ
     public void SavePlayerData()
     {
@@ -139,6 +143,10 @@ public class SaveManager : MonoBehaviour
         string data = JsonUtility.ToJson(currentPlayerData);
         // Ghi chuỗi vào ổ cứng
         File.WriteAllText(filePathData, data);
+
+        // Buộc đồng bộ dữ liệu filesystem trên WebGL xuống IndexedDB
+        PlayerPrefs.Save();
+
         Debug.Log(" Viết data vào game " + data);
     }
 
@@ -152,7 +160,15 @@ public class SaveManager : MonoBehaviour
         if (File.Exists(filePathData))
         {
             currentPlayerData = JsonUtility.FromJson<PlayerData>(File.ReadAllText(filePathData));
-            LevelManager.instance.LoadSceneByIndex(currentPlayerData.level);
+
+            // Đảm bảo không load về các scene hệ thống như Loading (0), MenuNew (1), Launch (2)
+            int targetLevel = currentPlayerData.level;
+            if (targetLevel < 3)
+            {
+                targetLevel = 3; // Mặc định về MapMain (màn chơi đầu tiên) nếu level không hợp lệ
+            }
+
+            LevelManager.instance.LoadSceneByIndex(targetLevel);
         }
     }
 }
