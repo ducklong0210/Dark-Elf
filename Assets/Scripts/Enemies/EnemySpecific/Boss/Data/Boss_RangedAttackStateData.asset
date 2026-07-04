@@ -16,4 +16,4 @@ MonoBehaviour:
   projectileDamage: 40
   projectileSpeed: 16
   projectileTravelDistance: 12
-  attackCoolDown: 0.8
+  attackCoolDown: 0.4

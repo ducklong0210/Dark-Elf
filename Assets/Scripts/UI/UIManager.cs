@@ -38,13 +38,6 @@ public class UIManager : MonoBehaviour
     }
 
     // Gọi thông qua instance
-    public void UpdateCoinText()
-    {
-    }
-
-    public void UpdateDiamondText()
-    {
-    }
 
     public void OnClickLaunch()
     {

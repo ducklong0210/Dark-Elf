@@ -1389,8 +1389,8 @@ Transform:
   m_GameObject: {fileID: 97539914}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.11, y: -0.08, z: 10}
-  m_LocalScale: {x: 1.8, y: 1.8, z: 1}
+  m_LocalPosition: {x: -0.2221, y: -0.08, z: 10}
+  m_LocalScale: {x: 2.2237573, y: 1.8, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 519420032}
@@ -2543,8 +2543,8 @@ Transform:
   m_GameObject: {fileID: 161988640}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.045, y: -0.045, z: 10}
-  m_LocalScale: {x: 1.8, y: 1.8, z: 1}
+  m_LocalPosition: {x: -0.1419, y: -0.045, z: 10}
+  m_LocalScale: {x: 2.2237573, y: 1.8, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 519420032}
@@ -8505,12 +8505,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0
+  m_MatchWidthOrHeight: 1
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
@@ -10161,7 +10161,7 @@ MonoBehaviour:
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0.5
+  m_MatchWidthOrHeight: 1
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
@@ -12735,7 +12735,7 @@ MonoBehaviour:
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0.5
+  m_MatchWidthOrHeight: 1
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
@@ -12840,7 +12840,7 @@ MonoBehaviour:
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0.5
+  m_MatchWidthOrHeight: 1
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
@@ -14629,8 +14629,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 1920, y: 1080}
+  m_AnchoredPosition: {x: -4.65, y: 0}
+  m_SizeDelta: {x: 2372.09, y: 1080}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &702461531
 MonoBehaviour:
@@ -27667,7 +27667,7 @@ MonoBehaviour:
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0
+  m_MatchWidthOrHeight: 1
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
@@ -29475,13 +29475,17 @@ PrefabInstance:
       propertyPath: m_Name
       value: MovingPlatforms
       objectReference: {fileID: 0}
+    - target: {fileID: 2048506103235976474, guid: 15c5c6b23dc1f4245b2fefd6372cd739, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5134953002837375628, guid: 15c5c6b23dc1f4245b2fefd6372cd739, type: 3}
       propertyPath: m_LocalPosition.x
       value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 5134953002837375628, guid: 15c5c6b23dc1f4245b2fefd6372cd739, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 9
+      value: 3.88
       objectReference: {fileID: 0}
     - target: {fileID: 6604249341368120875, guid: 15c5c6b23dc1f4245b2fefd6372cd739, type: 3}
       propertyPath: m_LocalPosition.x
@@ -29489,7 +29493,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6604249341368120875, guid: 15c5c6b23dc1f4245b2fefd6372cd739, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2
+      value: -4.22
       objectReference: {fileID: 0}
     - target: {fileID: 8894713918480966640, guid: 15c5c6b23dc1f4245b2fefd6372cd739, type: 3}
       propertyPath: m_LocalPosition.x
@@ -35700,7 +35704,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5134953002837375628, guid: 15c5c6b23dc1f4245b2fefd6372cd739, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 4
+      value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 6604249341368120875, guid: 15c5c6b23dc1f4245b2fefd6372cd739, type: 3}
       propertyPath: m_LocalPosition.x
@@ -35708,11 +35712,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6604249341368120875, guid: 15c5c6b23dc1f4245b2fefd6372cd739, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -3
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8894713918480966640, guid: 15c5c6b23dc1f4245b2fefd6372cd739, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 37.96
+      value: 41.92
       objectReference: {fileID: 0}
     - target: {fileID: 8894713918480966640, guid: 15c5c6b23dc1f4245b2fefd6372cd739, type: 3}
       propertyPath: m_LocalPosition.y

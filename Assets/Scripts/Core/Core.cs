@@ -9,7 +9,7 @@ public class Core : MonoBehaviour
     private Movement movement;
     private CollisionSenses collisionSenses;
     private Combat combat;
-
+    
     public Movement Movement
     {
         get => GenericNotImplementedError<Movement>.TryGet(movement, transform.name);
