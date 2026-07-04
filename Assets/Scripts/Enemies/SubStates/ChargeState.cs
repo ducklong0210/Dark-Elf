@@ -5,11 +5,11 @@ public class ChargeState : EnemyState
 {
     public D_ChargeState stateData;
 
-    protected bool isPlayerInMinAgroRange;
+    protected bool isPlayerInMinAgroRange; // check player
     protected bool isDetectingLedge; // mép vực
     protected bool isDetectingWall; // tường
     protected bool isChargeTimeOver; // thời gian mà quái tới player
-    protected bool performCloseRangeAction;
+    protected bool performCloseRangeAction; // hành động tầm gần
 
     public ChargeState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName, D_ChargeState stateData) :
         base(enemy, enemyStateMachine, animBoolName)
@@ -34,7 +34,7 @@ public class ChargeState : EnemyState
     public override void Update()
     {
         base.Update();
-
+        // check player
         isPlayerInMinAgroRange = enemy.CheckPlayerInMinAgroRange();
         performCloseRangeAction = enemy.CheckPlayerInCloseRangeAction();
         isDetectingLedge = core.CollisionSenses.LedgeVertical;

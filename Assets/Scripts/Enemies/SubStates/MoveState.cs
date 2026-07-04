@@ -31,7 +31,7 @@ public class MoveState : EnemyState
         float rightBound = enemy.startPos.x + stateData.moveDistance;
         float leftBound = enemy.startPos.x - stateData.moveDistance;
 
-
+        // kiểm tra mép vực và tường
         if (!core.CollisionSenses.LedgeVertical || core.CollisionSenses.WallFront)
         {
             ChangeToIdleState();

@@ -40,11 +40,13 @@ public class MeleeAttackState : AttackState
     public override void TriggerAttack()
     {
         base.TriggerAttack();
-
+        // tạo vòng tròn xung quanh quái để check player
         Collider2D[] detecedObjects =
             Physics2D.OverlapCircleAll(attackPosition.position, stateData.attackRadius, stateData.whatIsPlayer);
+        // duyệt qua các object bị va chạm
         foreach (Collider2D obj in detecedObjects)
         {
+            // nếu object có component IDamageable thì gây sát thương
             IDamageable damage = obj.GetComponent<IDamageable>();
             if (damage != null)
             {
@@ -52,7 +54,7 @@ public class MeleeAttackState : AttackState
             }
 
             IKnockbackable knockback = obj.GetComponent<IKnockbackable>();
-
+            // nếu object có component IKnockbackable thì đẩy lùi
             if (knockback != null)
             {
                 knockback.Knockback(stateData.knocknackAngle, stateData.knockbackStrength,

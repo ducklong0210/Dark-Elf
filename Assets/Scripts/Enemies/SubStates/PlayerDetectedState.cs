@@ -34,7 +34,7 @@ public class PlayerDetectedState : EnemyState
     public override void Update()
     {
         base.Update();
-
+        
         isPlayerInMinAgroRange = enemy.CheckPlayerInMinAgroRange();
         isPlayerInMaxAgroRange = enemy.CheckPlayerInMaxAgroRange();
         performCloseRangeAction = enemy.CheckPlayerInCloseRangeAction();
