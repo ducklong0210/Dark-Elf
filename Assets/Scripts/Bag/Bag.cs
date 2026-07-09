@@ -1,4 +1,4 @@
-﻿// Bag: Hệ thống hiển thị và quản lý cửa hàng (Shop) mua bán trang bị bằng Vàng và Kim Cương
+// Bag: Hệ thống hiển thị và quản lý cửa hàng (Shop) mua bán trang bị bằng Vàng và Kim Cương
 
 using System.Collections.Generic;
 using UnityEngine;

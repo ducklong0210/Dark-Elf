@@ -40,6 +40,23 @@ public class SaveManager : MonoBehaviour
             DontDestroyOnLoad(gameObject);
             filePathData = Application.persistentDataPath + "/PlayerSaveData.dat";
             LoadDataStart();
+
+            // Tự động khởi tạo các Shop Manager nếu chưa tồn tại (ví dụ khi Play trực tiếp màn chơi)
+            if (WeaponShopManager.instance == null)
+            {
+                GameObject go = new GameObject("WeaponShopManager");
+                go.AddComponent<WeaponShopManager>();
+            }
+            if (DiamondShopManager.instance == null)
+            {
+                GameObject go = new GameObject("DiamondShopManager");
+                go.AddComponent<DiamondShopManager>();
+            }
+            if (GoldShopManager.instance == null)
+            {
+                GameObject go = new GameObject("GoldShopManager");
+                go.AddComponent<GoldShopManager>();
+            }
         }
         else
         {

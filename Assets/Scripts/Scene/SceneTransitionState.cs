@@ -66,6 +66,7 @@ public class SceneTransitionState : IState
 
     public void Exit()
     {
+      
         //Chạy hiệu ứng Fade In mở màn hình ra
         // UIManager.instance.FadeIn();
 
