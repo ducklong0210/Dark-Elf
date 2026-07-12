@@ -1894,6 +1894,7 @@ GameObject:
   - component: {fileID: 128292185}
   - component: {fileID: 128292187}
   - component: {fileID: 128292186}
+  - component: {fileID: 128292188}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -2020,6 +2021,46 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 128292184}
   m_CullTransparentMesh: 1
+--- !u!114 &128292188
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 128292184}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Components.LocalizeStringEvent
+  m_StringReference:
+    m_TableReference:
+      m_TableCollectionName: GUID:9a9353eefc034c94b8b632adcdae6c56
+    m_TableEntryReference:
+      m_KeyId: 82229733179392
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  m_FormatArguments: []
+  m_UpdateString:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 128292186}
+        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
+        m_MethodName: set_text
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 1
+  references:
+    version: 2
+    RefIds: []
 --- !u!1 &141214150
 GameObject:
   m_ObjectHideFlags: 0
@@ -2257,6 +2298,7 @@ GameObject:
   - component: {fileID: 175440567}
   - component: {fileID: 175440566}
   - component: {fileID: 175440565}
+  - component: {fileID: 175440568}
   m_Layer: 5
   m_Name: Settings
   m_TagString: Untagged
@@ -2401,6 +2443,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 175440563}
   m_CullTransparentMesh: 1
+--- !u!114 &175440568
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 175440563}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84126c8b6c5535f4da21bffc04a46909, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonClick
 --- !u!1 &199299556
 GameObject:
   m_ObjectHideFlags: 0
@@ -10231,6 +10285,7 @@ GameObject:
   - component: {fileID: 1018846234}
   - component: {fileID: 1018846233}
   - component: {fileID: 1018846232}
+  - component: {fileID: 1018846235}
   m_Layer: 5
   m_Name: bg_return
   m_TagString: Untagged
@@ -10363,6 +10418,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1018846230}
   m_CullTransparentMesh: 1
+--- !u!114 &1018846235
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1018846230}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84126c8b6c5535f4da21bffc04a46909, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonClick
 --- !u!1 &1022881779
 GameObject:
   m_ObjectHideFlags: 0
@@ -11517,7 +11584,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1625558613}
+      - m_Target: {fileID: 1062379709}
         m_TargetAssemblyTypeName: LanguageManager, Assembly-CSharp
         m_MethodName: ChangeToEnglish
         m_Mode: 1
@@ -11701,6 +11768,7 @@ GameObject:
   - component: {fileID: 1062379704}
   - component: {fileID: 1062379703}
   - component: {fileID: 1062379708}
+  - component: {fileID: 1062379709}
   m_Layer: 5
   m_Name: GameManager
   m_TagString: Untagged
@@ -11742,7 +11810,7 @@ MonoBehaviour:
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0.6
+  m_MatchWidthOrHeight: 0.4
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
@@ -11811,6 +11879,18 @@ MonoBehaviour:
   isActiveSelectScene: {fileID: 1370948508}
   coinText: {fileID: 316317671}
   diamondText: {fileID: 1393748877}
+--- !u!114 &1062379709
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1062379702}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26c256047711ee9469037ec30fd4132e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LanguageManager
 --- !u!1 &1065442436
 GameObject:
   m_ObjectHideFlags: 0
@@ -14479,7 +14559,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1625558613}
+      - m_Target: {fileID: 1062379709}
         m_TargetAssemblyTypeName: LanguageManager, Assembly-CSharp
         m_MethodName: ChangeToVietnamese
         m_Mode: 1
@@ -22266,6 +22346,7 @@ GameObject:
   - component: {fileID: 1953475644}
   - component: {fileID: 1953475643}
   - component: {fileID: 1953475642}
+  - component: {fileID: 1953475645}
   m_Layer: 5
   m_Name: bg_return
   m_TagString: Untagged
@@ -22398,6 +22479,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1953475640}
   m_CullTransparentMesh: 1
+--- !u!114 &1953475645
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1953475640}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84126c8b6c5535f4da21bffc04a46909, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonClick
 --- !u!1 &1975550092
 GameObject:
   m_ObjectHideFlags: 0

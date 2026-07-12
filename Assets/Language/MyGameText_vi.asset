@@ -172,6 +172,88 @@ MonoBehaviour:
       gi\u1EDBi c\xF4ng ngh\u1EC7!"
     m_Metadata:
       m_Items: []
+  - m_Id: 82229733179392
+    m_Localized: "NG\xD4N NG\u1EEE"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10452373946368
+    m_Localized: "M\u0169"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12024650743808
+    m_Localized: "B\u1ECF qua (SPACE)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12032972242944
+    m_Localized: "\u0110\xE2y l\xE0 m\xE1u v\xE0 n\u0103ng l\u01B0\u1EE3ng c\u1EE7a
+      b\u1EA1n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12042333929472
+    m_Localized: "\u0110\xE2y l\xE0 t\xFAi \u0111\u1ED3 c\u1EE7a b\u1EA1n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12049728487424
+    m_Localized: "\u0110\xE2y l\xE0 xu v\xE0 kim c\u01B0\u01A1ng c\u1EE7a b\u1EA1n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93474678980608
+    m_Localized: "ch\xE0o m\u1EEBng \u0111\u1EBFn v\u1EDBi m\u1EA3nh \u0111\u1EA5t
+      Letheia"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93369737494528
+    m_Localized: "\u0110\u1EC3 t\xECm l\u1EA1i ch\xEDnh m\xECnh, h\xE3y v\u01B0\u1EE3t
+      qua 3 t\u1EA7ng th\u1EED th\xE1ch \u0111\u1EA7y c\u1EA1m b\u1EABy ph\xEDa tr\u01B0\u1EDBc."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93355321671680
+    m_Localized: "B\u1EA1n l\xE0 <color=#8B0000><b>Dark Elf</b></color> \u2014 chi\u1EBFn
+      binh duy nh\u1EA5t c\xF2n s\xF3t l\u1EA1i."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93321381363712
+    m_Localized: "T\u1EC9nh d\u1EADy trong b\xF3ng t\u1ED1i... k\xFD \u1EE9c c\u1EE7a
+      b\u1EA1n ho\xE0n to\xE0n tr\u1ED1ng r\u1ED7ng."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93382291046400
+    m_Localized: "M\u1EA3nh v\u1EE1 qu\xE1 kh\u1EE9 \u0111ang \u0111\u1EE3i b\u1EA1n
+      \u1EDF cu\u1ED1i con \u0111\u01B0\u1EDDng.\nH\xE0nh tr\xECnh b\u1EAFt \u0111\u1EA7u!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93398015492096
+    m_Localized: "TI\u1EBEP THEO"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93413798658048
+    m_Localized: "B\u1ECE QUA>>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96488831664128
+    m_Localized: "HO\xC0N TH\xC0NH"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96592468721664
+    m_Localized: "TH\u1EA4T B\u1EA0I"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96774929334272
+    m_Localized: "V\xE0ng Nh\u1EADn \u0110\u01B0\u1EE3c"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96894731239424
+    m_Localized: "CH\u01A0I L\u1EA0I"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96936003190784
+    m_Localized: "TRANG CH\u1EE6"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96953380192256
+    m_Localized: "CH\u01A0I TI\u1EBEP"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

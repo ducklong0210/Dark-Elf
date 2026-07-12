@@ -168,23 +168,75 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 12024650743808
-    m_Key: game_tutorial_2
+    m_Key: game_tutorial_next
     m_Metadata:
       m_Items: []
   - m_Id: 12032972242944
-    m_Key: game_tutorial_3
+    m_Key: game_tutorial_2
     m_Metadata:
       m_Items: []
   - m_Id: 12042333929472
-    m_Key: game_tutorial_4
+    m_Key: game_tutorial_3
     m_Metadata:
       m_Items: []
   - m_Id: 12049728487424
-    m_Key: game_tutorial_5
+    m_Key: game_tutorial_4
     m_Metadata:
       m_Items: []
-  - m_Id: 12057135628288
-    m_Key: game_tutorial_6
+  - m_Id: 82229733179392
+    m_Key: menu_language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93321381363712
+    m_Key: intro_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93355321671680
+    m_Key: intro_2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93369737494528
+    m_Key: intro_3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93382291046400
+    m_Key: intro_4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93398015492096
+    m_Key: intro_next
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93413798658048
+    m_Key: intro_skip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93474678980608
+    m_Key: intro_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96488831664128
+    m_Key: map_ui_win_tile
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96592468721664
+    m_Key: map_ui_lose_tile
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96774929334272
+    m_Key: map_ui_coin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96894731239424
+    m_Key: map_ui_return
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96936003190784
+    m_Key: map_ui_home
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96953380192256
+    m_Key: map_ui_next
     m_Metadata:
       m_Items: []
   m_Metadata:
