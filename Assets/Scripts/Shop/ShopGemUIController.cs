@@ -50,13 +50,16 @@ public class ShopGemUIController : MonoBehaviour
             }
         }
 
+        // danh sách kim cương
         List<DiamondShopProduct> diamondProducts = DiamondShopManager.instance.products;
 
         for (int i = 0; i < diamondProducts.Count; i++)
         {
+            // lấy từng sản phẩm
             DiamondShopProduct product = diamondProducts[i];
+            // tạo UI từ prefab đã tạo trước đó
             GameObject itemUI = Instantiate(productItemPrefab, contentContainer);
-            itemUI.transform.localScale = Vector3.one;
+            itemUI.transform.localScale = Vector3.one; // reset scale về 1
 
             // Gán dữ liệu Chữ
             UIText.instance.SetText(itemUI, "NameText", product.name);
@@ -92,13 +95,16 @@ public class ShopGemUIController : MonoBehaviour
             }
         }
 
+        // lấy danh sách gold shop
         List<GoldShopProduct> goldProducts = GoldShopManager.instance.products;
 
         for (int i = 0; i < goldProducts.Count; i++)
         {
+            // lấy từng sản phẩm
             GoldShopProduct product = goldProducts[i];
+            // tạo UI từ prefab
             GameObject itemUI = Instantiate(productItemPrefab, contentContainer);
-            itemUI.transform.localScale = Vector3.one;
+            itemUI.transform.localScale = Vector3.one; // reset scale về 1
 
             // Gán dữ liệu Chữ
             UIText.instance.SetText(itemUI, "NameText", product.name);

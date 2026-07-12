@@ -27,6 +27,8 @@ EditorBuildSettings:
     path: Assets/Scenes/Map3.unity
     guid: 36d4169e2d9af4fff80b4226643f2784
   m_configObjects:
+    com.unity.addressableassets: {fileID: 11400000, guid: f78ffd62911dcc747a4c795c2d9de997, type: 2}
     com.unity.input.settings: {fileID: 11400000, guid: c437d610408b22940ae24a019d6c781d, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+    com.unity.localization.settings: {fileID: 11400000, guid: e2d714a71a51b2a4697213506873586d, type: 2}
   m_UseUCBPForAssetBundles: 0

@@ -12,6 +12,7 @@ public class EffectGhostDash : MonoBehaviour
     public Material ghostMaterial; // material bóng mờ
     public float dashDelaySeconds; // Khoảng thời gian trễ giữa mỗi lần sinh ra 1 bóng mờ khi đang lướt
 
+
     void Awake()
     {
         if (instance == null)
@@ -58,7 +59,7 @@ public class EffectGhostDash : MonoBehaviour
                     }
                 }
 
-                // Thực hiện coroutine làm mờ dần và tự hủy đối tượng bóng mờ
+                // Thực hiện coroutine làm mờ dần và tự hủy đối tượng bóng mờ( nếu không hủy sẽ tràn bộ nhớ)
                 StartCoroutine(FadeGhostCoroutine(ghost, 0.35f));
             }
 

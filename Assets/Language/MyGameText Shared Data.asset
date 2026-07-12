@@ -1,0 +1,200 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: MyGameText Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: MyGameText
+  m_TableCollectionNameGuidString: 9a9353eefc034c94b8b632adcdae6c56
+  m_Entries:
+  - m_Id: 46125367296
+    m_Key: menu_play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690995412992
+    m_Key: menu_shop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 693184839680
+    m_Key: menu_tutorial
+    m_Metadata:
+      m_Items: []
+  - m_Id: 696548671488
+    m_Key: menu_title_setting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1161344663552
+    m_Key: menu_setting_effect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1255410319360
+    m_Key: menu_setting_music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2803582451712
+    m_Key: menu_play_continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2900076609536
+    m_Key: menu_play_newgame
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2941596024832
+    m_Key: menu_play_select
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3069077700608
+    m_Key: menu_play_back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4724036812800
+    m_Key: menu_tutorial_pause
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4777157672960
+    m_Key: menu_tutorial_dash
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4856144805888
+    m_Key: menu_tutorial_jump
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4946020352000
+    m_Key: menu_tutorial_attack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5098818846720
+    m_Key: menu_tutorial_movement
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5722218250240
+    m_Key: menu_shop_diamon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5754292092928
+    m_Key: menu_shop_coin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5908248215552
+    m_Key: menu_shop_weapon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6249098330112
+    m_Key: menu_shop_success
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6303397789696
+    m_Key: menu_shop_fail
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6489528418304
+    m_Key: game_continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9002629545984
+    m_Key: game_home
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9023294881792
+    m_Key: game_option
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9054353702912
+    m_Key: game_out
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9075740459008
+    m_Key: game_sound
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9349972443136
+    m_Key: game_music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9472353845248
+    m_Key: game_control
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10240666451968
+    m_Key: game_information
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10452373946368
+    m_Key: game_infor_helmet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10508485345280
+    m_Key: game_infor_weapon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10527103860736
+    m_Key: game_infor_hp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10546003394560
+    m_Key: game_infor_mp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10558775050240
+    m_Key: game_infor_dame
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10569525051392
+    m_Key: game_infor_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10577783635968
+    m_Key: game_infor_pant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11495178584064
+    m_Key: game_infor_inventory
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11630017069056
+    m_Key: game_infor_bag
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11988445511680
+    m_Key: game_tutorial_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12024650743808
+    m_Key: game_tutorial_2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12032972242944
+    m_Key: game_tutorial_3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12042333929472
+    m_Key: game_tutorial_4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12049728487424
+    m_Key: game_tutorial_5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12057135628288
+    m_Key: game_tutorial_6
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 8425512801348616489
+  references:
+    version: 2
+    RefIds:
+    - rid: 8425512801348616489
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1783857791040

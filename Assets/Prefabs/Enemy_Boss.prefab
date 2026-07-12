@@ -361,7 +361,6 @@ GameObject:
   - component: {fileID: 4156904145524848510}
   - component: {fileID: 7693975826725421854}
   - component: {fileID: 5021703296734516165}
-  - component: {fileID: 588415004520197116}
   - component: {fileID: 8969908319495301798}
   - component: {fileID: 5793189602971122427}
   m_Layer: 7
@@ -437,7 +436,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1086988431
-  m_SortingLayer: 9
+  m_SortingLayer: 8
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 3797447339431470682, guid: 7abc1664520e1444fafa09acb8e62372, type: 3}
@@ -554,18 +553,6 @@ PlatformEffector2D:
   m_UseSideFriction: 0
   m_UseSideBounce: 0
   m_SideArc: 1
---- !u!114 &588415004520197116
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4225961846056893795}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2e940880a88514a689e3482d4275c3a2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::AutoRevive
 --- !u!114 &8969908319495301798
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -590,6 +577,7 @@ MonoBehaviour:
   popupHeight: 1.5
   bloodEffect: {fileID: 6823200998282874702, guid: a31c3001a97d6eb4a9f359a1b1072a2f, type: 3}
   isActiveHp: {fileID: 2657604460701672238}
+  hurtCooldown: 0.4
   idleStateData: {fileID: 11400000, guid: d8821c42fe0564a45b00a09067f20174, type: 2}
   moveStateData: {fileID: 11400000, guid: 59a96efd0c4b8814888ca6044f08084e, type: 2}
   rangedAttackStateData: {fileID: 11400000, guid: a66f6b47d1b73d54eb3aeeaa71b0a2a2, type: 2}

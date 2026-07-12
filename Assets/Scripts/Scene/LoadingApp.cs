@@ -9,10 +9,9 @@ public class LoadingApp : MonoBehaviour
 {
     public static string sceneName = "MenuNew";
 
-    [Header("UI References")] public GameObject loadingScreen;
-    public TextMeshProUGUI loadingText;
-
-    private float loadingTime = 3f;
+    [Header("UI References")] public GameObject loadingScreen; // màn hình loading
+    public TextMeshProUGUI loadingText; // text % loading
+    private float loadingTime = 3f; // thời gian tải scene tối thiểu
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -23,8 +22,8 @@ public class LoadingApp : MonoBehaviour
 
     private IEnumerator LoadSceneWithResourcesRoutine(string targetScene)
     {
-        float timeElapsed = 0f;
-        bool resourcesLoaded = false;
+        float timeElapsed = 0f; // thời gian tải scene
+        bool resourcesLoaded = false; // kiểm tra xem đã tải tài nguyên xong chưa
 
         // tải tài nguyên chạy ngầm
         StartCoroutine(PreloadResourcesRoutine(() => { resourcesLoaded = true; }));
@@ -78,22 +77,12 @@ public class LoadingApp : MonoBehaviour
         SceneManager.LoadScene(targetScene);
     }
 
-    // Nạp dữ liệu game và tài nguyên (ảnh, dữ liệu save, cấu hình JSON) vào bộ nhớ đệm RAM ngầm
+    // Tải tài nguyên (ảnh, dữ liệu save, cấu hình JSON) vào bộ nhớ đệm RAM ngầm
     private IEnumerator PreloadResourcesRoutine(Action onComplete)
     {
         Debug.Log("LoadingApp: Bắt đầu nạp trước tài nguyên game...");
 
-        // 1. Kiểm tra / Tải dữ liệu Save của người chơi (vàng, kim cương...)
-        if (SaveManager.instance != null)
-        {
-            Debug.Log("- Đang nạp dữ liệu Save Coin/Diamond...");
-            // Giao dịch đọc file save đã tự chạy ở Awake của SaveManager, 
-            // nhưng bạn có thể gọi thêm các hàm nạp dữ liệu cụ thể tại đây nếu cần.
-        }
-
-        yield return new WaitForSeconds(0.1f); // Tạm dừng 1 frame tránh nghẽn
-
-        // 2. Kích hoạt sớm dữ liệu Shop (tự động đọc các file JSON nạp lên RAM)
+        // Kích hoạt sớm dữ liệu Shop (tự động đọc các file JSON nạp lên RAM)
         if (DiamondShopManager.instance == null)
         {
             GameObject diaGo = new GameObject("DiamondShopManager (Preloaded)");
@@ -113,30 +102,6 @@ public class LoadingApp : MonoBehaviour
         }
 
         yield return new WaitForSeconds(0.1f);
-
-        // Điều này giúp mở shop lần đầu không bị khựng hình (stutter) do tải ảnh đồng bộ.
-        string[] productImages = new string[]
-        {
-            "diamond_pack_small",
-            "diamond_pack_medium",
-            "diamond_pack_large",
-            "gold_pack_small",
-            "gold_pack_medium",
-            "gold_pack_large"
-        };
-
-        foreach (string imgName in productImages)
-        {
-            // Tải bất đồng bộ (Async) ảnh vào RAM
-            ResourceRequest request = Resources.LoadAsync<Sprite>("UI/Products/" + imgName);
-            while (!request.isDone)
-            {
-                yield return null;
-            }
-
-            Debug.Log($"- Preloaded Sprite: UI/Products/{imgName}");
-        }
-
         Debug.Log("LoadingApp: Hoàn tất nạp trước toàn bộ tài nguyên game!");
         onComplete?.Invoke();
     }

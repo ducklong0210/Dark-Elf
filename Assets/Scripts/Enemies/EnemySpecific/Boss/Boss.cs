@@ -64,12 +64,14 @@ public class Boss : Enemy
         if (hit) return true;
 
         var oppositeDirection = -direction;
-        var hitOpposite = Physics2D.Raycast(playerCheck.position, oppositeDirection, enemyData.minAgroDistance, enemyData.whatIsPlayer);
+        var hitOpposite = Physics2D.Raycast(playerCheck.position, oppositeDirection, enemyData.minAgroDistance,
+            enemyData.whatIsPlayer);
         if (hitOpposite)
         {
             core.Movement.Flip();
             return true;
         }
+
         return false;
     }
 
@@ -80,28 +82,33 @@ public class Boss : Enemy
         if (hit) return true;
 
         var oppositeDirection = -direction;
-        var hitOpposite = Physics2D.Raycast(playerCheck.position, oppositeDirection, enemyData.maxAgroDistance, enemyData.whatIsPlayer);
+        var hitOpposite = Physics2D.Raycast(playerCheck.position, oppositeDirection, enemyData.maxAgroDistance,
+            enemyData.whatIsPlayer);
         if (hitOpposite)
         {
             core.Movement.Flip();
             return true;
         }
+
         return false;
     }
 
     public override bool CheckPlayerInCloseRangeAction()
     {
         var direction = Vector2.right * core.Movement.FacingDirection;
-        var hit = Physics2D.Raycast(playerCheck.position, direction, enemyData.closeRangeActionDistance, enemyData.whatIsPlayer);
+        var hit = Physics2D.Raycast(playerCheck.position, direction, enemyData.closeRangeActionDistance,
+            enemyData.whatIsPlayer);
         if (hit) return true;
 
         var oppositeDirection = -direction;
-        var hitOpposite = Physics2D.Raycast(playerCheck.position, oppositeDirection, enemyData.closeRangeActionDistance, enemyData.whatIsPlayer);
+        var hitOpposite = Physics2D.Raycast(playerCheck.position, oppositeDirection, enemyData.closeRangeActionDistance,
+            enemyData.whatIsPlayer);
         if (hitOpposite)
         {
             core.Movement.Flip();
             return true;
         }
+
         return false;
     }
 

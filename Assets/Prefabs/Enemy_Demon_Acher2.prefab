@@ -229,7 +229,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1086988431
-  m_SortingLayer: 9
+  m_SortingLayer: 8
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 3797447339431470682, guid: 5286b3da9e7b03542918664e4463409d, type: 3}
@@ -392,6 +392,7 @@ MonoBehaviour:
   popupHeight: 1.5
   bloodEffect: {fileID: 6823200998282874702, guid: a31c3001a97d6eb4a9f359a1b1072a2f, type: 3}
   isActiveHp: {fileID: 8770341158541295538}
+  hurtCooldown: 0.4
   idleStateData: {fileID: 11400000, guid: b625353b398c7be41b7cd99fe68ada01, type: 2}
   moveStateData: {fileID: 11400000, guid: 0f9032c671dd01b47aac919bb369f1ae, type: 2}
   rangedAttackStateData: {fileID: 11400000, guid: 78d1b45f474e6ab48af3c4d070c56bd3, type: 2}
@@ -529,7 +530,7 @@ Transform:
   m_GameObject: {fileID: 3272753775476067460}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.35, y: -0.91, z: 0}
+  m_LocalPosition: {x: 0.5, y: -0.91, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

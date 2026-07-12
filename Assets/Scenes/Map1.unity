@@ -9264,7 +9264,7 @@ CompositeCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
-  m_GeometryType: 1
+  m_GeometryType: 0
   m_GenerationType: 0
   m_EdgeRadius: 0
   m_ColliderPaths:
@@ -23524,6 +23524,7 @@ MonoBehaviour:
   btnResume: {fileID: 1224209414}
   btnInformation: {fileID: 357784973}
   btnControl: {fileID: 1891651771}
+  txtGhostDash: {fileID: 0}
   isControl: {fileID: 1780694765}
   coin: {fileID: 894579695}
   diamon: {fileID: 1990581877}

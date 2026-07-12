@@ -583,7 +583,7 @@ MonoBehaviour:
   fallGravity: 8
   CFXR: {fileID: 4553287630450876385, guid: d848462639b762c4cba48d8eb46de00e, type: 3}
   dashPressed: 0
-  dashCooldown: 1
+  dashCooldown: 2
   lastDashTime: -10
 --- !u!114 &2069554343110594179
 MonoBehaviour:

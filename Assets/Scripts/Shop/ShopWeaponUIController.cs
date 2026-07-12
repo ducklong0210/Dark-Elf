@@ -10,7 +10,6 @@ public class
 
     public Transform contentContainer;
 
-    // public List<Sprite> shopSprites = new List<Sprite>();
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -45,16 +44,19 @@ public class
             }
         }
 
+        // lấy danh sách vũ khí
         List<WeaponShopProduct> weaponShopProducts = WeaponShopManager.instance.products;
         if (weaponShopProducts == null) return;
 
         for (int i = 0; i < weaponShopProducts.Count; i++)
         {
+            // lấy từng sản phẩm
             WeaponShopProduct product = weaponShopProducts[i];
+            // tạo UI từ prefab
             GameObject itemUI = Instantiate(productItemPrefab, contentContainer);
-            itemUI.transform.localScale = Vector3.one;
+            itemUI.transform.localScale = Vector3.one; // reset scale về 1
 
-            // Gán dữ liệu
+            // Gán dữ liệu Chữ
             UIText.instance.SetText(itemUI, "NameText", product.name);
             UIText.instance.SetText(itemUI, "DescText", product.description);
             bool showGem = product.price_diamonds > 0;
@@ -67,7 +69,7 @@ public class
             Transform goldIcon = UIText.instance.FindChildRecursive(itemUI.transform, "GoldIcon");
             if (goldIcon != null) goldIcon.gameObject.SetActive(showGold);
 
-            // Xử lý hiển thị PriceText duy nhất
+            // Xử lý hiển thị PriceText duy nhất không hiển thị đồng thời
             Transform priceTextTrans = UIText.instance.FindChildRecursive(itemUI.transform, "PriceText");
             if (priceTextTrans != null)
             {
@@ -88,6 +90,7 @@ public class
 
             // Gán hiển thị độ hiếm (Rarity)
             string rarityImageName = "Rarity_" + product.rarity;
+            //
             Transform rarityParent = UIText.instance.FindChildRecursive(itemUI.transform, rarityImageName);
             if (rarityParent != null)
             {

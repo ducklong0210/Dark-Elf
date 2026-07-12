@@ -4,6 +4,7 @@ public class MeleeAttackState : AttackState
 {
     protected D_MeleeAttackState stateData;
 
+    // khởi tạo state
     public MeleeAttackState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName,
         Transform attackPosition, D_MeleeAttackState stateData) : base(enemy, enemyStateMachine, animBoolName,
         attackPosition)

@@ -22,19 +22,13 @@ public class DemonArcher2_LookForPlayerState : LookForPlayerState
     {
         base.Update();
 
-        // tìm người chơi theo khoảng thời gian
-        if (Time.time >= lastCheckTime + checkTime)
+        if (isPlayerInMinAgroRange)
         {
-            isPlayerInMinAgroRange = enemy.CheckPlayerInMinAgroRange();
-
-            if (isPlayerInMinAgroRange)
-            {
-                enemyStateMachine.ChangeState(demonArcher2.playerDetectedState);
-            }
-            else
-            {
-                enemyStateMachine.ChangeState(demonArcher2.enemyMoveState);
-            }
+            enemyStateMachine.ChangeState(demonArcher2.playerDetectedState);
+        }
+        else if (isAllTurnsTimeDone)
+        {
+            enemyStateMachine.ChangeState(demonArcher2.enemyMoveState);
         }
     }
 

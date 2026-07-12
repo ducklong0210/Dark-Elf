@@ -13,12 +13,13 @@ public class Bag : MonoBehaviour
     [Header("Detail Popup Configuration")]
     public GameObject detailPopupPanel; // Panel chi tiết hiển thị khi click vật phẩm
 
+    // để check lần cuối trang bị món đồ nào
     private string lastBagWeaponId;
     private string lastBagHelmetId;
     private string lastBagArmorId;
     private string lastBagPantsId;
     private string lastBagShoesId;
-    private bool initialBagDrawDone = false;
+    private bool initialBagDrawDone = false; // để check lần đầu gọi ShowBag()
 
 
     void Start()
@@ -33,7 +34,7 @@ public class Bag : MonoBehaviour
 
         bool hasProducts = WeaponShopManager.instance != null && WeaponShopManager.instance.products != null &&
                            WeaponShopManager.instance.products.Count > 0;
-
+        // logic để check xem có cần update lại túi đồ không
         if (data.equippedWeaponId != lastBagWeaponId ||
             data.equippedHelmetId != lastBagHelmetId ||
             data.equippedArmorId != lastBagArmorId ||
@@ -59,6 +60,7 @@ public class Bag : MonoBehaviour
         ShowBag();
     }
 
+    // show tất cả đồ người chơi sở hữu vào túi đồ
     public void ShowBag()
     {
         if (contentBagItems == null || bagItemPrefab == null) return;

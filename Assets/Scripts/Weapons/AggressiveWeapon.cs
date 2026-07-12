@@ -42,6 +42,7 @@ public class AggressiveWeapon : Weapon
         {
             totalDamage = SaveManager.instance.currentPlayerData.damage;
         }
+
         if (SaveManager.instance != null && SaveManager.instance.currentPlayerData != null)
         {
             totalDamage += SaveManager.instance.currentPlayerData.damage;

@@ -2,7 +2,6 @@ using UnityEngine;
 
 public class CoinManager : MonoBehaviour
 {
-
     public static CoinManager instance;
     public int coin; // số coin
 
@@ -22,6 +21,7 @@ public class CoinManager : MonoBehaviour
             GameManager.instance.CoinAdd(coin);
         }
     }
+
     // set coin và add cho gamemanager
     public void SetCoin(int coins)
     {
@@ -31,11 +31,13 @@ public class CoinManager : MonoBehaviour
             GameManager.instance.CoinAdd(coin);
         }
     }
+
     // lấy ra số coin
     public int GetCoin()
     {
         return coin;
     }
+
     // tăng coin
     public void IncrementCoin()
     {

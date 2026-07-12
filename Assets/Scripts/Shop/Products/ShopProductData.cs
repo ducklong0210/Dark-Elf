@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-
+// các class này để chứa data từ json
 [System.Serializable]
 public class WeaponStats
 {

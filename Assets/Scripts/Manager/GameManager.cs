@@ -20,7 +20,7 @@ public class GameManager : MonoBehaviour
     // button game mobile
     public GameObject btnControl;
     private Player player;
-
+    public TextMeshProUGUI txtGhostDash;
 
     public Toggle isControl;
 
@@ -52,12 +52,22 @@ public class GameManager : MonoBehaviour
 
     public void Update()
     {
-        if (SaveManager.instance.currentPlayerData != null)
+        if (SaveManager.instance != null && SaveManager.instance.currentPlayerData != null)
         {
             if (coin != null)
                 coin.text = SaveManager.instance.currentPlayerData.coins.ToString();
             if (diamon != null)
                 diamon.text = SaveManager.instance.currentPlayerData.diamons.ToString();
+        }
+
+        if (player == null)
+        {
+            player = FindObjectOfType<Player>();
+        }
+
+        if (txtGhostDash != null && player != null)
+        {
+            txtGhostDash.text = (Time.deltaTime + player.lastDashTime + player.dashCooldown).ToString("0.0");
         }
 
         GamePlay();

@@ -1,0 +1,180 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: MyGameText_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 9a9353eefc034c94b8b632adcdae6c56, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 46125367296
+    m_Localized: PLAY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 690995412992
+    m_Localized: "SHOP\t"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 693184839680
+    m_Localized: TUTORIAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 696548671488
+    m_Localized: SETTING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1161344663552
+    m_Localized: SOUND
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1255410319360
+    m_Localized: MUSIC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2803582451712
+    m_Localized: CONTINUE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2900076609536
+    m_Localized: NEW GAME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2941596024832
+    m_Localized: SELECT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3069077700608
+    m_Localized: BACK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4724036812800
+    m_Localized: PAUSE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4777157672960
+    m_Localized: DASH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4856144805888
+    m_Localized: JUMP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4946020352000
+    m_Localized: ATTACK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5098818846720
+    m_Localized: MOVEMENT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5722218250240
+    m_Localized: DIAMON
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5754292092928
+    m_Localized: COIN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5908248215552
+    m_Localized: Weapon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6249098330112
+    m_Localized: SUCCESS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6303397789696
+    m_Localized: FAIL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6489528418304
+    m_Localized: CONTINUE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9002629545984
+    m_Localized: HOME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9023294881792
+    m_Localized: OPTIONS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9054353702912
+    m_Localized: OUT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9075740459008
+    m_Localized: SOUND
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9349972443136
+    m_Localized: MUSIC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9472353845248
+    m_Localized: CONTROL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10240666451968
+    m_Localized: '<b>Explore the world of Dark-Elf:</b>
+
+      Collect ancient gold
+      coins, wield your sharp sword to slay monsters, utilize jumping pads and mobile
+      platforms to traverse the abyss and reach the teleportation gate, save your
+      data, and unlock the next land!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10577783635968
+    m_Localized: PANT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10569525051392
+    m_Localized: BODY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10558775050240
+    m_Localized: Dame
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10546003394560
+    m_Localized: Mp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10527103860736
+    m_Localized: Hp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10508485345280
+    m_Localized: WEAPON
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10452373946368
+    m_Localized: HELMET
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11495178584064
+    m_Localized: Player
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11630017069056
+    m_Localized: Bag
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11988445511680
+    m_Localized: Welcome, knight, to the world of technology!
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

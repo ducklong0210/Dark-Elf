@@ -9,10 +9,10 @@ public class Movement : CoreComponent
     public Rigidbody2D rb2d { get; private set; }
 
     public int FacingDirection { get; private set; } // hướng nhân vật
-    public bool CanSetVelocity { get; set; }
-    public Vector2 CurrentVelocity { get; private set; }
+    public bool CanSetVelocity { get; set; } // biến này dùng để kiểm soát việc có thể thay đổi vận tốc hay không
+    public Vector2 CurrentVelocity { get; private set; } // vận tốc hiện tại của nhân vật
 
-    private Vector2 workspace; // tính toán trước khi áp dụng vào
+    private Vector2 workspace; // tính toán trước khi áp dụng vào ( biến này là biến tạm thời để tính toán vận tốc)
 
     protected override void Awake()
     {
@@ -27,21 +27,17 @@ public class Movement : CoreComponent
         CurrentVelocity = rb2d.linearVelocity;
     }
 
-    // dừng chuyển động
     // Dừng toàn bộ chuyển động của nhân vật (gán vận tốc bằng 0)
     public void SetVelocityZero()
     {
-        // Gán vector tạm thời bằng 0
         workspace = Vector2.zero;
-        // Áp dụng vector tạm thời lên Rigidbody2D thực tế
         SetFinalVelocity();
     }
 
-// đẩy theo hướng chéo
     // Đẩy nhân vật theo hướng chéo góc với lực và hướng nhất định
     public void SetVelocity(float velocity, Vector2 angle, int direction)
     {
-        // Chuẩn hóa vector góc (đưa độ dài vector về 1) để đảm bảo độ mạnh lực tác động đồng đều
+        // Chuẩn hóa vector góc (đưa độ dài vector về 1) 
         angle.Normalize();
         // Tính toán lực đẩy: X nhân với hướng quay mặt (direction), Y giữ nguyên lực nâng lên
         workspace.Set(angle.x * velocity * direction, angle.y * velocity);
@@ -72,8 +68,7 @@ public class Movement : CoreComponent
         SetFinalVelocity();
     }
 
-    // kiểm tra các vector
-    // Áp dụng vector tạm thời (workspace) lên Rigidbody2D của nhân vật để thực thi di chuyển vật lý
+    // Áp dụng vector tạm thời(workspace) lên Rigidbody2D của nhân vật để thực thi di chuyển vật lý
     private void SetFinalVelocity()
     {
         if (CanSetVelocity)
