@@ -11,7 +11,7 @@ public class D_Enemy : ScriptableObject
     public float minAgroDistance = 3f; // khoảng cách tối thiểu để nhận biết player
     public float maxAgroDistance = 4f; // khoảng cách tối đa để nhận biết player
 
-    public float reviveTime = 120f; // thời gian hồi sinh
+    // public float reviveTime = 120f; // thời gian hồi sinh
     public float closeRangeActionDistance = 1f; // khoảng cách để thực hiện hành động tầm gần
 
     // public GameObject hitParticle;

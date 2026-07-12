@@ -4,6 +4,7 @@ using UnityEngine;
 public class UIManager : MonoBehaviour
 {
     public GameObject isActiveContinue;
+    public GameObject isActiveSelectScene;
     [SerializeField] private TextMeshProUGUI coinText;
     [SerializeField] private TextMeshProUGUI diamondText;
 
@@ -18,6 +19,14 @@ public class UIManager : MonoBehaviour
             else
                 // Nếu chưa có dữ liệu và hp < 0, ẩn nút Continue đi
                 isActiveContinue.SetActive(false);
+        }
+
+        if (isActiveSelectScene != null)
+        {
+            if (SaveManager.instance.currentPlayerData.currentHP > 0)
+                isActiveSelectScene.SetActive(true);
+            else
+                isActiveSelectScene.SetActive(false);
         }
 
         if (coinText != null)

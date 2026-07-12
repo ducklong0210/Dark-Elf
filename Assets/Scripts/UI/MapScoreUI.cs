@@ -105,17 +105,18 @@ public class MapScoreUI : MonoBehaviour
         // Chờ một chút trước khi bắt đầu chạy hoạt ảnh (Dùng thời gian thực vì Time.timeScale = 0)
         yield return new WaitForSecondsRealtime(0.2f);
 
-        float elapsed = 0f;
+        float elapsed = 0f; // thời gian đã trôi qua
         bool star1Triggered = false;
         bool star2Triggered = false;
         bool star3Triggered = false;
-
+        // tính tỉ lệ hoàn thành mục tiêu
         float targetPercent = maxScore > 0 ? (float)finalScore / maxScore : 0f;
 
         while (elapsed < animationDuration)
         {
-            elapsed += Time.unscaledDeltaTime; // Dùng thời gian thực
-            float t = elapsed / animationDuration;
+            // Dùng thời gian thực
+            elapsed += Time.unscaledDeltaTime;
+            float t = elapsed / animationDuration; // tỉ lệ phần trăm hoàn thành
 
             // Tính tỉ lệ fill hiện tại theo khung hình
             float currentRatio = Mathf.Lerp(0f, targetPercent, t);
@@ -131,8 +132,8 @@ public class MapScoreUI : MonoBehaviour
                 winTextRatio.text = $"{Mathf.RoundToInt(currentRatio * 100f)} %";
             }
 
-            // Kích hoạt active(true) cho từng sao khi cây fill đi qua đúng mốc
-            if (currentRatio >= 0.3f && !star1Triggered && targetPercent >= 0.3f)
+            // Kích hoạt active(true) cho từng sao khi cây fill đi qua đúng mốc 
+            if (currentRatio >= 0.33f && !star1Triggered && targetPercent >= 0.33f)
             {
                 star1Triggered = true;
                 if (stars.Length > 0 && stars[0] != null)
@@ -141,7 +142,7 @@ public class MapScoreUI : MonoBehaviour
                 }
             }
 
-            if (currentRatio >= 0.65f && !star2Triggered && targetPercent >= 0.65f)
+            if (currentRatio >= 0.66f && !star2Triggered && targetPercent >= 0.66f)
             {
                 star2Triggered = true;
                 if (stars.Length > 1 && stars[1] != null)
@@ -150,7 +151,7 @@ public class MapScoreUI : MonoBehaviour
                 }
             }
 
-            if (currentRatio >= 0.95f && !star3Triggered && targetPercent >= 0.95f)
+            if (currentRatio >= 0.99f && !star3Triggered && targetPercent >= 0.99f)
             {
                 star3Triggered = true;
                 if (stars.Length > 2 && stars[2] != null)
@@ -176,17 +177,17 @@ public class MapScoreUI : MonoBehaviour
         }
 
         // Quét lại để đảm bảo không bị thiếu sao khi tỉ lệ đạt mốc nhưng bị trễ khung hình
-        if (targetPercent >= 0.3f && !star1Triggered && stars.Length > 0 && stars[0] != null)
+        if (targetPercent >= 0.33f && !star1Triggered && stars.Length > 0 && stars[0] != null)
         {
             stars[0].SetActive(true);
         }
 
-        if (targetPercent >= 0.65f && !star2Triggered && stars.Length > 1 && stars[1] != null)
+        if (targetPercent >= 0.66f && !star2Triggered && stars.Length > 1 && stars[1] != null)
         {
             stars[1].SetActive(true);
         }
 
-        if (targetPercent >= 0.95f && !star3Triggered && stars.Length > 2 && stars[2] != null)
+        if (targetPercent >= 0.99f && !star3Triggered && stars.Length > 2 && stars[2] != null)
         {
             stars[2].SetActive(true);
         }

@@ -1,7 +1,6 @@
-﻿// WeaponAttackDetails: Cấu trúc chứa thông số chi tiết đòn đánh (sát thương, góc đẩy lùi, lực đẩy lùi)
+﻿using UnityEngine;
 
-using UnityEngine;
-
+//chi tiết đòn đánh
 [System.Serializable]
 public struct WeaponAttackDetails
 {

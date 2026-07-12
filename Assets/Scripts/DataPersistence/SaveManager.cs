@@ -7,38 +7,22 @@ using UnityEngine.SceneManagement;
 
 public class SaveManager : MonoBehaviour
 {
-    private static SaveManager _instance;
+    // static instance để truy cập từ các class khác
+    public static SaveManager instance;
 
-    public static SaveManager instance
-    {
-        get
-        {
-            if (_instance == null)
-            {
-                _instance = FindAnyObjectByType<SaveManager>();
-                if (_instance == null)
-                {
-                    GameObject go = new GameObject("SaveManager");
-                    _instance = go.AddComponent<SaveManager>();
-                }
-            }
-
-            return _instance;
-        }
-        private set { _instance = value; }
-    }
-
-
+    // dữ liệu người chơi
     public PlayerData currentPlayerData;
+
+    // đường dẫn file lưu trữ
     public string filePathData;
 
     void Awake()
     {
-        if (_instance == null)
+        if (instance == null)
         {
-            _instance = this;
+            instance = this;
             DontDestroyOnLoad(gameObject);
-            filePathData = Application.persistentDataPath + "/PlayerSaveData.dat";
+            filePathData = Application.persistentDataPath + "/PlayerSaveData.dat"; // gán đường dẫn file
             LoadDataStart();
 
             // Tự động khởi tạo các Shop Manager nếu chưa tồn tại (ví dụ khi Play trực tiếp màn chơi)
@@ -47,11 +31,13 @@ public class SaveManager : MonoBehaviour
                 GameObject go = new GameObject("WeaponShopManager");
                 go.AddComponent<WeaponShopManager>();
             }
+
             if (DiamondShopManager.instance == null)
             {
                 GameObject go = new GameObject("DiamondShopManager");
                 go.AddComponent<DiamondShopManager>();
             }
+
             if (GoldShopManager.instance == null)
             {
                 GameObject go = new GameObject("GoldShopManager");

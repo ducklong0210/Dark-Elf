@@ -22,19 +22,13 @@ public class Boss_LookForPlayerState : LookForPlayerState
     {
         base.Update();
 
-        // tìm người chơi theo khoảng thời gian
-        if (Time.time >= lastCheckTime + checkTime)
+        if (isPlayerInMinAgroRange)
         {
-            isPlayerInMinAgroRange = enemy.CheckPlayerInMinAgroRange();
-
-            if (isPlayerInMinAgroRange)
-            {
-                enemyStateMachine.ChangeState(boss.playerDetectedState);
-            }
-            else
-            {
-                enemyStateMachine.ChangeState(boss.enemyMoveState);
-            }
+            enemyStateMachine.ChangeState(boss.playerDetectedState);
+        }
+        else if (isAllTurnsTimeDone)
+        {
+            enemyStateMachine.ChangeState(boss.enemyMoveState);
         }
     }
 

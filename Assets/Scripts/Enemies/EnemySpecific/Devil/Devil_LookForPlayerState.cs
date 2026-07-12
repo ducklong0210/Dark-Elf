@@ -21,15 +21,14 @@ public class Devil_LookForPlayerState : LookForPlayerState
     public override void Update()
     {
         base.Update();
-        // tìm người chơi theo khoảng thời gian
-        if (Time.time >= lastCheckTime + checkTime)
-        {
-            isPlayerInMinAgroRange = enemy.CheckPlayerInMinAgroRange();
 
-            if (isPlayerInMinAgroRange)
-                enemyStateMachine.ChangeState(devil.playerDetectedState);
-            else
-                enemyStateMachine.ChangeState(devil.enemyMoveState);
+        if (isPlayerInMinAgroRange)
+        {
+            enemyStateMachine.ChangeState(devil.playerDetectedState);
+        }
+        else if (isAllTurnsTimeDone)
+        {
+            enemyStateMachine.ChangeState(devil.enemyMoveState);
         }
     }
 

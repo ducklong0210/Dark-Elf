@@ -5,9 +5,9 @@ public class PlayerAttackState : PlayerState
     private Weapon weapon;
     private bool isRunningAttack;
 
-    private float velocityToSet;// tốc độ di chuyển sau khi tấn công
-    private bool setVelocity;// tốc độ di chuyển
-    private bool shouldCheckFlip;//  flip hướng
+    private float velocityToSet; // tốc độ di chuyển sau khi tấn công
+    private bool setVelocity; // tốc độ di chuyển
+    private bool shouldCheckFlip; //  flip hướng
 
 
     public PlayerAttackState(Player player, PlayerStateMachine stateMachine, Weapon weapon) : base(player, stateMachine)
@@ -88,7 +88,7 @@ public class PlayerAttackState : PlayerState
         if (isRunningAttack)
         {
             // Running Attack: nhân vật trượt nhẹ về phía trước (80% run speed)
-            float speed = player.runSpeed * 0.7f;
+            float speed = player.runSpeed * 0.6f;
             core.Movement.SetVelocityX(speed * core.Movement.FacingDirection);
         }
         else if (setVelocity)

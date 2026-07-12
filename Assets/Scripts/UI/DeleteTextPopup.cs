@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class DeleteTextPopup : MonoBehaviour
 {
-    [SerializeField] private float destructTime; //
+    [SerializeField] private float destructTime; // thời gian huỷ object
     private float timer;
 
     public void Start()

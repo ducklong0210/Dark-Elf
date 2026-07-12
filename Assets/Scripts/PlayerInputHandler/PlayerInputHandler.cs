@@ -3,9 +3,7 @@ using UnityEngine.InputSystem;
 
 public class PlayerInputHandler : MonoBehaviour
 {
-    
-    [Header("UI Components")]
-    public Joystick Joystick;
+    [Header("UI Components")] public Joystick Joystick;
     private PlayerInput playerInput;
     private Player player;
     private bool wasJoystickActive = false; // để check khi không dùng joystick

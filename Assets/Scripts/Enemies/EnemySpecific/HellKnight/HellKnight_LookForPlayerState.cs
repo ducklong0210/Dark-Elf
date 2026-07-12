@@ -21,19 +21,14 @@ public class HellKnight_LookForPlayerState : LookForPlayerState
     public override void Update()
     {
         base.Update();
-        // tìm người chơi theo khoảng thời gian
-        if (Time.time >= lastCheckTime + checkTime)
-        {
-            isPlayerInMinAgroRange = enemy.CheckPlayerInMinAgroRange();
 
-            if (isPlayerInMinAgroRange)
-            {
-                enemyStateMachine.ChangeState(hellKnight.playerDetectedState);
-            }
-            else
-            {
-                enemyStateMachine.ChangeState(hellKnight.enemyMoveState);
-            }
+        if (isPlayerInMinAgroRange)
+        {
+            enemyStateMachine.ChangeState(hellKnight.playerDetectedState);
+        }
+        else if (isAllTurnsTimeDone)
+        {
+            enemyStateMachine.ChangeState(hellKnight.enemyMoveState);
         }
     }
 

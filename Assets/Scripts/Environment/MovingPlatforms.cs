@@ -21,6 +21,7 @@ public class MovingPlatforms : MonoBehaviour
             rb.bodyType = RigidbodyType2D.Kinematic;
             rb.simulated = true;
         }
+
         //gán vị trí đích ban đầu là điểm A
         targetPos = posA.transform.position;
     }

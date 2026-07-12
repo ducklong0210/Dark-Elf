@@ -21,6 +21,7 @@ public class DiamonManager : MonoBehaviour
         }
     }
 
+    // set số kim cương
     public void SetDiamon(int diamons)
     {
         diamon = diamons;
@@ -30,11 +31,13 @@ public class DiamonManager : MonoBehaviour
         }
     }
 
+    // lấy số kim cương
     public int GetDiamon()
     {
         return diamon;
     }
 
+    // cộng thêm 1 kim cương
     public void IncrementDiamon()
     {
         diamon++;

@@ -37,9 +37,11 @@ public class GoldShopManager : MonoBehaviour
     {
         try
         {
+            // Tải file JSON từ Resources
             TextAsset jsonAsset = Resources.Load<TextAsset>("Data/gold_shop_products");
             if (jsonAsset != null)
             {
+                // giải mã json sang dạng mà unity đọc được
                 GoldShopListWrapper wrapper = JsonUtility.FromJson<GoldShopListWrapper>(jsonAsset.text);
                 if (wrapper != null && wrapper.products != null)
                 {
@@ -61,6 +63,7 @@ public class GoldShopManager : MonoBehaviour
 
     public void BuyGoldPack(string productId)
     {
+        // tìm sản phẩm theo id
         GoldShopProduct product = products.Find(p => p.id == productId);
         if (product == null)
         {
@@ -85,17 +88,17 @@ public class GoldShopManager : MonoBehaviour
             return;
         }
 
-        // Thực hiện giao dịch: Trừ kim cương và Cộng vàng trực tiếp trên Save Data
+        // Trừ kim cương và Cộng vàng 
         int newDiamonds = currentDiamonds - product.price_diamonds;
         int newGold = SaveManager.instance.currentPlayerData.coins + product.gold_reward;
 
         SaveManager.instance.currentPlayerData.diamons = newDiamonds;
         SaveManager.instance.currentPlayerData.coins = newGold;
 
-        // Lưu dữ liệu vào file lưu trữ ngay lập tức
+        // Lưu dữ liệu vào file lưu trữ
         SaveManager.instance.SavePlayerData();
 
-        // Đồng bộ lên các Manager trong màn chơi Gameplay
+        // Đồng bộ lên các Manager trong màn chơi
         if (DiamonManager.instance != null)
         {
             DiamonManager.instance.SetDiamon(newDiamonds);

@@ -25,11 +25,6 @@ public class SceneTransitionState : IState
 
     public void Update()
     {
-        // Nếu dùng FSM thuần Update, bạn có thể kiểm tra điều kiện chuyển state tại đây
-        if (isLoadingComplete)
-        {
-            // StateMachine.ChangeState(nextStateName);
-        }
     }
 
     public void FixedUpdate()
@@ -45,12 +40,9 @@ public class SceneTransitionState : IState
         AsyncOperation asyncLoad = SceneManager.LoadSceneAsync(targetSceneName);
         asyncLoad.allowSceneActivation = false;
 
+        // chờ load xong thì kích hoạt scene
         while (!asyncLoad.isDone)
         {
-            // Cập nhật thanh Loading Bar nếu FSM của bạn quản lý UI Loading
-            float progress = Mathf.Clamp01(asyncLoad.progress / 0.9f);
-            // UIManager.Instance.UpdateLoadingBar(progress);
-
             if (asyncLoad.progress >= 0.9f)
             {
                 // Cho phép kích hoạt scene
@@ -66,11 +58,5 @@ public class SceneTransitionState : IState
 
     public void Exit()
     {
-      
-        //Chạy hiệu ứng Fade In mở màn hình ra
-        // UIManager.instance.FadeIn();
-
-        // Mở lại Input cho người chơi
-        // InputManager.Instance.ToggleInput(true);
     }
 }

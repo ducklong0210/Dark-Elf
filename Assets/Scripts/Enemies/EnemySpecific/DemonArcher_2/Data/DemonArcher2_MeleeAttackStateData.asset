@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4b55175baacaaab4f86e98c460b0c159, type: 3}
   m_Name: DemonArcher2_MeleeAttackStateData
   m_EditorClassIdentifier: Assembly-CSharp::D_MeleeAttackState
-  attackRadius: 0.8
+  attackRadius: 0.4
   attackDame: 12
   knocknackAngle: {x: 1, y: 0.5}
   knockbackStrength: 10

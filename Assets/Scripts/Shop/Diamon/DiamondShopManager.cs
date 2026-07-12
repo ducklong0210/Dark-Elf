@@ -38,9 +38,11 @@ public class DiamondShopManager : MonoBehaviour
     {
         try
         {
+            // Tải file JSON từ Resources
             TextAsset jsonAsset = Resources.Load<TextAsset>("Data/diamond_shop_products");
             if (jsonAsset != null)
             {
+                // giải mã json sang dạng mà unity đọc được
                 DiamondShopListWrapper wrapper = JsonUtility.FromJson<DiamondShopListWrapper>(jsonAsset.text);
                 if (wrapper != null && wrapper.products != null)
                 {

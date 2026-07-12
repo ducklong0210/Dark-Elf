@@ -1,4 +1,5 @@
 using System.Collections;
+using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -6,18 +7,16 @@ public class Player : MonoBehaviour
 {
     public static Player instance;
 
-    [Header("Movement Stats")] 
-    public float runSpeed;
-    public float jumpForce;
+    [Header("Movement Stats")] public float runSpeed;
+    public float jumpForce; // lực nhảy
     public float jumpCutMultiplier = 0.5f; // Hệ số giảm lực nhảy khi thả nút nhảy
 
-    [Header("Jump Assist Settings")] 
-    public float coyoteTime = 0.2f;
+    [Header("Jump Assist Settings")] public float coyoteTime = 0.2f;
     public float jumpBufferTime = 0.2f;
 
     public float coyoteTimeCounter; // thời gian còn lại có thể nhảy khi rời khỏi mặt đất
     public float jumpBufferTimeCounter; // thời gian còn lại có thể nhảy khi bấm nút jump trước khi rời khỏi mặt đất
-    
+
     [Header("Input Variables")]
     // Lưu trữ việc người chơi đang bấm gì để các State đọc và xử lý
     public Vector2 moveInput;
@@ -30,8 +29,7 @@ public class Player : MonoBehaviour
     public bool kickPressed;
     public bool rangedPressed;
 
-    [Header("Attack")] 
-    public bool isAttacking;
+    [Header("Attack")] public bool isAttacking;
 
     [Header("Gravity")]
     // Trọng lực thay đổi để tạo cảm giác nhảy mượt thay vì chỉnh trong inspector
@@ -124,7 +122,7 @@ public class Player : MonoBehaviour
         core.LogicUpdate();
 
         // Cập nhật Coyote Time
-        if (core.CollisionSenses.Ground) 
+        if (core.CollisionSenses.Ground)
         {
             // Nếu chạm đất thì reset thời gian còn lại có thể nhảy
             coyoteTimeCounter = coyoteTime;

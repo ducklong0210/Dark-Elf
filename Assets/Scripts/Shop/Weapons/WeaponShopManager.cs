@@ -31,7 +31,7 @@ public class WeaponShopManager : MonoBehaviour
         if (suceessBuy != null) suceessBuy.SetActive(false);
         if (failBuy != null) failBuy.SetActive(false);
         if (hasProductBuy != null) hasProductBuy.SetActive(false);
-        configFilePath = Path.Combine(Application.dataPath, "Data/shop_products.json");
+        configFilePath = Path.Combine(Application.dataPath, "Data/shop_products.json"); // đường dẫn file json
         LoadProducts();
     }
 
@@ -39,9 +39,11 @@ public class WeaponShopManager : MonoBehaviour
     {
         try
         {
+            // Tải file JSON từ Resources
             TextAsset jsonAsset = Resources.Load<TextAsset>("Data/shop_products");
             if (jsonAsset != null)
             {
+                // giải mã json sang dạng mà unity đọc được
                 WeaponShopListWrapper wrapper = JsonUtility.FromJson<WeaponShopListWrapper>(jsonAsset.text);
                 if (wrapper != null && wrapper.products != null)
                 {

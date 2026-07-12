@@ -22,19 +22,14 @@ public class Succubus_LookForPlayerState : LookForPlayerState
     public override void Update()
     {
         base.Update();
-        // tìm người chơi theo khoảng thời gian
-        if (Time.time >= lastCheckTime + checkTime)
-        {
-            isPlayerInMinAgroRange = enemy.CheckPlayerInMinAgroRange();
 
-            if (isPlayerInMinAgroRange)
-            {
-                enemyStateMachine.ChangeState(succubus.playerDetectedState);
-            }
-            else
-            {
-                enemyStateMachine.ChangeState(succubus.enemyMoveState);
-            }
+        if (isPlayerInMinAgroRange)
+        {
+            enemyStateMachine.ChangeState(succubus.playerDetectedState);
+        }
+        else if (isAllTurnsTimeDone)
+        {
+            enemyStateMachine.ChangeState(succubus.enemyMoveState);
         }
     }
 

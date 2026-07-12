@@ -6,6 +6,7 @@ public class CoreComponent : MonoBehaviour
 {
     protected Core core;
 
+    // hàm khởi tạo, lấy core từ đối tượng cha
     protected virtual void Awake()
     {
         core = transform.parent.GetComponent<Core>();

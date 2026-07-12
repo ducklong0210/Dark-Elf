@@ -10,9 +10,12 @@ public class JumpPad : MonoBehaviour
 
     private float lastTriggerTime;
 
-    private float triggerCooldown = 0.5f; // Tăng lên 0.5 giây để đảm bảo người chơi đã bay hẳn ra xa trước khi nhận lượt nảy tiếp theo
+    private float
+        triggerCooldown =
+            0.5f; // Tăng lên 0.5 giây để đảm bảo người chơi đã bay hẳn ra xa trước khi nhận lượt nảy tiếp theo
 
     private Collider2D solidCollider; // collider vật lý (không phải trigger
+
     void Start()
     {
         anim = GetComponent<Animator>();

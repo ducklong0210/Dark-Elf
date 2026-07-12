@@ -241,7 +241,6 @@ GameObject:
   - component: {fileID: 383778406462703417}
   - component: {fileID: 5700214658775344582}
   - component: {fileID: 7613783012387258444}
-  - component: {fileID: 3264098890498993532}
   m_Layer: 7
   m_Name: Enemy_Devil
   m_TagString: Enemy
@@ -314,7 +313,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1086988431
-  m_SortingLayer: 9
+  m_SortingLayer: 8
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3870111225395658323, guid: 90a06427ad85e4d41b5fef3edb000665, type: 3}
@@ -458,6 +457,7 @@ MonoBehaviour:
   popupHeight: 1.5
   bloodEffect: {fileID: 6823200998282874702, guid: a31c3001a97d6eb4a9f359a1b1072a2f, type: 3}
   isActiveHp: {fileID: 6054055727754638306}
+  hurtCooldown: 0.4
   chargeStateData: {fileID: 11400000, guid: bc06a2f5ed4e40247b44a2320d6ace72, type: 2}
   deadStateData: {fileID: 11400000, guid: cf921c60b21d2e6409296c362e3cd811, type: 2}
   hurtStateData: {fileID: 11400000, guid: 54b39d6366e5bec4284875bbc2ad24c4, type: 2}
@@ -486,18 +486,6 @@ PlatformEffector2D:
   m_UseSideFriction: 0
   m_UseSideBounce: 0
   m_SideArc: 1
---- !u!114 &3264098890498993532
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5014003065281697620}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2e940880a88514a689e3482d4275c3a2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::AutoRevive
 --- !u!1 &6054055727754638306
 GameObject:
   m_ObjectHideFlags: 0
@@ -818,7 +806,7 @@ Transform:
   m_GameObject: {fileID: 8780629268470351110}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.51, y: -0.46, z: 0}
+  m_LocalPosition: {x: 0.89, y: -0.69, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

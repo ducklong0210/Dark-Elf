@@ -3,9 +3,11 @@ using UnityEngine;
 
 public class Combat : CoreComponent, IDamageable, IKnockbackable
 {
-    private bool isKnokbackActive;
-    private float knokbackStartTime;
+    private bool isKnokbackActive; // check va chạm khi bị đẩy
+    private float knokbackStartTime; // thời gian bắt đầu va chạm
     public event Action OnDie;
+
+    // nhận sát thương
     public void Damage(int damage)
     {
         Debug.Log(core.transform.parent.name + " Damaged: " + damage);

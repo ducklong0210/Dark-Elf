@@ -25,7 +25,7 @@ Transform:
   m_GameObject: {fileID: 401366294414586520}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.51, y: -0.46, z: 0}
+  m_LocalPosition: {x: 0.81, y: -0.73, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -613,7 +613,6 @@ GameObject:
   - component: {fileID: 5258259472203534227}
   - component: {fileID: 1879193124946104790}
   - component: {fileID: 6090155807270609828}
-  - component: {fileID: -2206411631311750107}
   - component: {fileID: 8345513947457944325}
   m_Layer: 7
   m_Name: Enemy_Succubus
@@ -687,7 +686,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1086988431
-  m_SortingLayer: 9
+  m_SortingLayer: 8
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 2350827117212737455, guid: cbec86aedca511d428ba42d0fb2d85a7, type: 3}
@@ -831,6 +830,7 @@ MonoBehaviour:
   popupHeight: 3
   bloodEffect: {fileID: 6823200998282874702, guid: a31c3001a97d6eb4a9f359a1b1072a2f, type: 3}
   isActiveHp: {fileID: 633072098377011923}
+  hurtCooldown: 0.4
   idleStateData: {fileID: 11400000, guid: 90f5f036eb816bb43a257117a8f4a184, type: 2}
   moveStateData: {fileID: 11400000, guid: 9ff800d952d25c5449f16d4b7f4448b7, type: 2}
   hurtStateData: {fileID: 11400000, guid: a61459ee29bdf0f4d9c29d1863aae7d2, type: 2}
@@ -840,18 +840,6 @@ MonoBehaviour:
   meleeAttackStateData: {fileID: 11400000, guid: 7c06ff1eec95803499e7516a871b9db0, type: 2}
   chargeStateData: {fileID: 11400000, guid: 3f5c65eb6980c38428f8264a1b90f3f7, type: 2}
   meleeAttackPosition: {fileID: 1238463217306012939}
---- !u!114 &-2206411631311750107
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8420308294153592082}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2e940880a88514a689e3482d4275c3a2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::AutoRevive
 --- !u!251 &8345513947457944325
 PlatformEffector2D:
   m_ObjectHideFlags: 0
