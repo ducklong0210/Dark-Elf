@@ -1,6 +1,6 @@
 using UnityEngine;
 
-// tiens tơi player
+// lao tơi player
 public class ChargeState : EnemyState
 {
     public D_ChargeState stateData;

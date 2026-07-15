@@ -42,6 +42,7 @@ public class PlayerDetectedState : EnemyState
 
 
         core.Movement.SetVelocityX(0f);
+        // sau 1 khoảng thời gian thì sẽ thực hiện tấn công tầm xa
         if (Time.time >= startTime + stateData.longRangeActionTime)
         {
             performLongRangeAction = true;

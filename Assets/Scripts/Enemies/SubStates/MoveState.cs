@@ -37,7 +37,7 @@ public class MoveState : EnemyState
             ChangeToIdleState();
             return;
         }
-
+        // quai sang phải và vị trí của enemy lớn hơn hoặc bằng điểm bên phải sẽ quay đầu lại
         if (core.Movement.FacingDirection == 1 &&
             enemy.transform.position.x >= enemy.startPos.x + stateData.moveDistance)
         {
@@ -64,16 +64,17 @@ public class MoveState : EnemyState
     {
         base.FixedUpdate();
     }
-
+    
     private void ChangeToIdleState()
     {
         enemy.enemyIdleState.SetFlipAfterIdle(true, this);
         enemyStateMachine.ChangeState(enemy.enemyIdleState);
     }
 
-    // quái định vị lại nhà và lật mặt cho đúng hướng
+    // quái định vị lại nhà và lật mặt cho đúng hướng 
     private void CheckAndPointToHome()
     {
+        // tạo 2 điểm giới hạn trung tâm là nhân vật 
         float rightBound = enemy.startPos.x + stateData.moveDistance;
         float leftBound = enemy.startPos.x - stateData.moveDistance;
         // Nếu sang bên phải  lật sang trái để về vị trí ban dau

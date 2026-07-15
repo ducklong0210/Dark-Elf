@@ -40,7 +40,7 @@ public class LookForPlayerState : EnemyState
         core.Movement.SetVelocityX(0f);
         // check khoảng cách tối thiểu tới player
         isPlayerInMinAgroRange = enemy.CheckPlayerInMinAgroRange();
-
+        // sau 1 khoảng thời gian thì sẽ thực hiện quay đầu
         if (!isAllTurnsDone)
         {
             if (Time.time >= lastTurnTime + stateData.timeBetweenTurns)

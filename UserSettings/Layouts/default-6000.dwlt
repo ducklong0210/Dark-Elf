@@ -14,12 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEditor.dll::UnityEditor.ContainerWindow
   m_PixelRect:
     serializedVersion: 2
-    x: 424
-    y: 167
+    x: 670
+    y: 129
     width: 1875
     height: 1224
   m_ShowMode: 4
-  m_Title: Game
+  m_Title: Inspector
   m_RootView: {fileID: 2}
   m_MinSize: {x: 875, y: 300}
   m_MaxSize: {x: 10000, y: 10000}
@@ -1252,9 +1252,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: -0.7005359, y: -0.080148414, z: 1.1121862}
+    m_Target: {x: 1.582966, y: 2.0675406, z: -0.24505258}
     speed: 2
-    m_Value: {x: -0.7005359, y: -0.080148414, z: 1.1121862}
+    m_Value: {x: 1.582966, y: 2.0675406, z: -0.24505258}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1304,9 +1304,9 @@ MonoBehaviour:
     speed: 2
     m_Value: {x: 0, y: 0, z: 0, w: 1}
   m_Size:
-    m_Target: 6.209958
+    m_Target: 26.412603
     speed: 2
-    m_Value: 6.209958
+    m_Value: 26.412603
   m_Ortho:
     m_Target: 1
     speed: 2
@@ -1943,115 +1943,12 @@ MonoBehaviour:
       m_LastClickedID:
         m_Data: 0
       m_ExpandedIDs:
-      - m_Data: -110686
-      - m_Data: -107824
-      - m_Data: -104636
-      - m_Data: -103020
-      - m_Data: -92242
-      - m_Data: -91164
-      - m_Data: -88778
-      - m_Data: -80456
-      - m_Data: -70394
-      - m_Data: -70062
-      - m_Data: -67952
-      - m_Data: -66552
-      - m_Data: -65156
-      - m_Data: -64644
-      - m_Data: -64614
-      - m_Data: -64546
-      - m_Data: -64516
-      - m_Data: -46716
-      - m_Data: -28308
-      - m_Data: -26376
-      - m_Data: -24426
-      - m_Data: -22544
-      - m_Data: -21520
-      - m_Data: -19622
-      - m_Data: -17552
-      - m_Data: -14060
-      - m_Data: -13994
-      - m_Data: -13888
-      - m_Data: -13822
-      - m_Data: -13702
-      - m_Data: -11728
-      - m_Data: -11662
-      - m_Data: -11422
-      - m_Data: -9348
-      - m_Data: -6154
-      - m_Data: -4342
-      - m_Data: -1364
+      - m_Data: -3012
+      - m_Data: -2380
+      - m_Data: -1330
       - m_Data: -12
-      - m_Data: 118798
-      - m_Data: 123910
-      - m_Data: 128514
-      - m_Data: 133080
-      - m_Data: 188842
-      - m_Data: 188882
-      - m_Data: 189160
-      - m_Data: 189256
-      - m_Data: 189276
-      - m_Data: 189286
-      - m_Data: 189322
-      - m_Data: 189376
-      - m_Data: 189424
-      - m_Data: 189452
-      - m_Data: 189470
-      - m_Data: 189482
-      - m_Data: 189526
-      - m_Data: 189754
-      - m_Data: 189876
-      - m_Data: 189964
-      - m_Data: 189982
-      - m_Data: 190036
-      - m_Data: 190048
-      - m_Data: 190100
-      - m_Data: 190160
-      - m_Data: 190242
-      - m_Data: 190300
-      - m_Data: 190328
-      - m_Data: 190358
-      - m_Data: 190374
-      - m_Data: 190406
-      - m_Data: 190614
-      - m_Data: 199946
-      - m_Data: 200246
-      - m_Data: 200682
-      - m_Data: 212180
-      - m_Data: 212838
-      - m_Data: 212988
-      - m_Data: 213114
-      - m_Data: 213398
-      - m_Data: 214076
-      - m_Data: 216192
-      - m_Data: 216406
-      - m_Data: 216480
-      - m_Data: 216818
-      - m_Data: 216834
-      - m_Data: 216942
-      - m_Data: 217040
-      - m_Data: 217160
-      - m_Data: 217592
-      - m_Data: 217676
-      - m_Data: 217844
-      - m_Data: 217864
-      - m_Data: 218236
-      - m_Data: 218262
-      - m_Data: 218316
-      - m_Data: 218350
-      - m_Data: 218398
-      - m_Data: 218616
-      - m_Data: 232736
-      - m_Data: 232788
-      - m_Data: 233218
-      - m_Data: 233372
-      - m_Data: 233544
-      - m_Data: 233670
-      - m_Data: 233946
-      - m_Data: 234022
-      - m_Data: 234168
-      - m_Data: 234220
-      - m_Data: 234258
-      - m_Data: 234474
+      - m_Data: 69172
+      - m_Data: 70140
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -2396,7 +2293,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/Prefabs
+    - Assets/Scenes
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -2419,37 +2316,35 @@ MonoBehaviour:
       m_Data: 45606
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 54814
-    - m_Data: 57608
-    - m_Data: 57656
-    - m_Data: 58586
-    - m_Data: 59678
-    - m_Data: 65240
-    - m_Data: 71104
-    - m_Data: 71106
-    - m_Data: 71108
-    - m_Data: 71110
-    - m_Data: 71112
-    - m_Data: 71114
-    - m_Data: 71116
-    - m_Data: 71118
-    - m_Data: 71120
-    - m_Data: 71122
-    - m_Data: 71124
-    - m_Data: 71126
-    - m_Data: 71128
-    - m_Data: 71130
-    - m_Data: 71132
-    - m_Data: 71134
-    - m_Data: 71136
-    - m_Data: 71138
-    - m_Data: 71140
-    - m_Data: 71142
-    - m_Data: 71144
-    - m_Data: 71146
-    - m_Data: 71148
-    - m_Data: 71150
-    - m_Data: 71152
+    - m_Data: 54634
+    - m_Data: 56036
+    - m_Data: 57152
+    - m_Data: 57946
+    - m_Data: 59668
+    - m_Data: 62826
+    - m_Data: 68780
+    - m_Data: 68782
+    - m_Data: 68784
+    - m_Data: 68786
+    - m_Data: 68788
+    - m_Data: 68790
+    - m_Data: 68792
+    - m_Data: 68794
+    - m_Data: 68796
+    - m_Data: 68798
+    - m_Data: 68800
+    - m_Data: 68802
+    - m_Data: 68804
+    - m_Data: 68806
+    - m_Data: 68808
+    - m_Data: 68810
+    - m_Data: 68812
+    - m_Data: 68814
+    - m_Data: 68816
+    - m_Data: 68818
+    - m_Data: 68820
+    - m_Data: 68822
+    - m_Data: 68824
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -2476,44 +2371,41 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
   m_AssetTreeState:
-    scrollPos: {x: 0, y: 340}
-    m_SelectedIDs:
-    - m_Data: -110680
+    scrollPos: {x: 0, y: 480}
+    m_SelectedIDs: []
     m_LastClickedID:
       m_Data: 0
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 54814
-    - m_Data: 57608
-    - m_Data: 57656
-    - m_Data: 58586
-    - m_Data: 59678
-    - m_Data: 65240
-    - m_Data: 71104
-    - m_Data: 71106
-    - m_Data: 71108
-    - m_Data: 71110
-    - m_Data: 71112
-    - m_Data: 71114
-    - m_Data: 71116
-    - m_Data: 71118
-    - m_Data: 71120
-    - m_Data: 71122
-    - m_Data: 71124
-    - m_Data: 71126
-    - m_Data: 71128
-    - m_Data: 71130
-    - m_Data: 71132
-    - m_Data: 71134
-    - m_Data: 71136
-    - m_Data: 71138
-    - m_Data: 71140
-    - m_Data: 71142
-    - m_Data: 71144
-    - m_Data: 71146
-    - m_Data: 71148
-    - m_Data: 71150
-    - m_Data: 71152
+    - m_Data: 54634
+    - m_Data: 56036
+    - m_Data: 57152
+    - m_Data: 57946
+    - m_Data: 59668
+    - m_Data: 62826
+    - m_Data: 68780
+    - m_Data: 68782
+    - m_Data: 68784
+    - m_Data: 68786
+    - m_Data: 68788
+    - m_Data: 68790
+    - m_Data: 68792
+    - m_Data: 68794
+    - m_Data: 68796
+    - m_Data: 68798
+    - m_Data: 68800
+    - m_Data: 68802
+    - m_Data: 68804
+    - m_Data: 68806
+    - m_Data: 68808
+    - m_Data: 68810
+    - m_Data: 68812
+    - m_Data: 68814
+    - m_Data: 68816
+    - m_Data: 68818
+    - m_Data: 68820
+    - m_Data: 68822
+    - m_Data: 68824
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -2540,9 +2432,8 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
   m_ListAreaState:
-    m_SelectedInstanceIDs:
-    - m_Data: -110680
-    m_LastClickedInstanceID: -110680
+    m_SelectedInstanceIDs: []
+    m_LastClickedInstanceID: 0
     m_HadKeyboardFocusLastEvent: 0
     m_ExpandedInstanceIDs: []
     m_RenameOverlay:
@@ -2646,8 +2537,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Console\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1944
-    y: 218
+    x: 1540
+    y: 158
     width: 353
     height: 1142
   m_SerializedDataModeController:
