@@ -29,7 +29,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0.67707, y: 2.95722, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 7410006614062603236}
@@ -81,7 +81,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1086988431
-  m_SortingLayer: 9
+  m_SortingLayer: 8
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -4346244404228752641, guid: ef64210ccf755d7459cadc875d2b03ca, type: 3}
@@ -135,8 +135,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Projectile
   knockbackAngle: {x: 1, y: 2}
   knockbackStrength: 4
-  gravity: 2
-  damageRadius: 0.12
+  gravity: 2.5
+  damageRadius: 0.24
   whatIsGround:
     serializedVersion: 2
     m_Bits: 64

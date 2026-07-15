@@ -112,7 +112,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1086988431
-  m_SortingLayer: 9
+  m_SortingLayer: 8
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -4346244404228752641, guid: e73460de00963584e8859340304bd8a3, type: 3}
@@ -164,7 +164,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d5b424ba230333b4a9876a24e1877bc4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Projectile
-  knockbackAngle: {x: 1, y: 2}
+  knockbackAngle: {x: 1, y: 1}
   knockbackStrength: 4
   gravity: 2
   damageRadius: 0.12

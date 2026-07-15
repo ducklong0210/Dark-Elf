@@ -4,7 +4,7 @@ using TMPro; // Đảm bảo bạn đang dùng TextMeshPro
 
 public class IntroManager : MonoBehaviour
 {
-    [Header("Số luong chu hiển thị ")] public TextMeshPro[] introTexts;
+    [Header("Số luong chu hiển thị ")] public TextMeshProUGUI[] introTexts;
 
     [Header("Cấu hình tốc độ")] public float typingSpeed = 0.04f; // Tốc độ xuất hiện từng ký tự (giây)
     public float delayBetweenTexts = 0.8f; // Thời gian chờ sau khi chạy xong 1 câu để sang câu tiếp theo
@@ -18,7 +18,7 @@ public class IntroManager : MonoBehaviour
     private void Start()
     {
         //Ẩn toàn bộ text đi khi vừa vào game
-        foreach (TextMeshPro txt in introTexts)
+        foreach (TextMeshProUGUI txt in introTexts)
         {
             if (txt != null)
             {
@@ -38,7 +38,7 @@ public class IntroManager : MonoBehaviour
         // Duyệt qua lần lượt từ Text 1 đến Hết
         for (int i = 0; i < introTexts.Length; i++)
         {
-            TextMeshPro currentText = introTexts[i];
+            TextMeshProUGUI currentText = introTexts[i];
             if (currentText == null) continue;
             // hiển thị
             currentText.gameObject.SetActive(true);
@@ -74,7 +74,7 @@ public class IntroManager : MonoBehaviour
         }
 
         // hiện toàn bộ chữ ra 
-        foreach (TextMeshPro txt in introTexts)
+        foreach (TextMeshProUGUI txt in introTexts)
         {
             if (txt != null)
             {

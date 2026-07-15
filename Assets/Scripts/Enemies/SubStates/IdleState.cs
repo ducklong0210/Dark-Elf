@@ -40,6 +40,7 @@ public class IdleState : EnemyState
     {
         base.Update();
         core.Movement.SetVelocityX(0f);
+        // chuyển sang trạng thái run khi hết tgian random của idle mặc định trả về trạng thái run
         if (Time.time > startTime + idleTime)
         {
             isIdleTimeOver = true;
@@ -55,6 +56,7 @@ public class IdleState : EnemyState
         base.FixedUpdate();
     }
 
+    // dùng khi cần lật mặt sau khi hết thời gian idle để chuyển sang trạng thái khác
     public void SetFlipAfterIdle(bool flip, EnemyState nextState)
     {
         flipAfterIdle = flip;

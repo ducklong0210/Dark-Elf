@@ -175,6 +175,82 @@ MonoBehaviour:
     m_Localized: Welcome, knight, to the world of technology!
     m_Metadata:
       m_Items: []
+  - m_Id: 82229733179392
+    m_Localized: LANGUAGE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12024650743808
+    m_Localized: NEXT (SPACE)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12032972242944
+    m_Localized: This is your blood and energy.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12042333929472
+    m_Localized: This is your bag.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12049728487424
+    m_Localized: Here are your coins and diamonds.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93474678980608
+    m_Localized: Welcome to the land of Letheia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93321381363712
+    m_Localized: Waking up in darkness... your memory is completely blank.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93355321671680
+    m_Localized: "You are the Dark Elf \u2014 the last warrior remaining."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93369737494528
+    m_Localized: To rediscover yourself, overcome three treacherous levels of challenges
+      ahead.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93382291046400
+    m_Localized: 'Fragments of the past await you at the end of the road.
+
+      The
+      journey begins!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93398015492096
+    m_Localized: NEXT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93413798658048
+    m_Localized: SKIP>>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96488831664128
+    m_Localized: VICTORY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96592468721664
+    m_Localized: DEFEAT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96774929334272
+    m_Localized: Gold Received
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96894731239424
+    m_Localized: RETURN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96936003190784
+    m_Localized: HOME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96953380192256
+    m_Localized: NEXT MAP
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []
