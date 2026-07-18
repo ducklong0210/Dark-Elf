@@ -7,7 +7,7 @@ using UnityEngine.UI;
 public class AudioManager : MonoBehaviour
 {
     public static AudioManager instance;
-
+    
     //tạo biến lưu trữ audio source
     public AudioSource audioSource;
     public AudioSource vfxmusicSource;
@@ -26,12 +26,6 @@ public class AudioManager : MonoBehaviour
     public AudioClip playerJumpClip;
     public AudioClip playerRunClip;
 
-    // audio enemy
-    public AudioClip enemyAttackClip;
-    public AudioClip enemyHurtClip;
-    public AudioClip enemyDeathClip;
-    public AudioClip enemyThrowingClip;
-
     void Awake()
     {
         if (instance == null)
@@ -45,7 +39,7 @@ public class AudioManager : MonoBehaviour
             if (this.musicClip != null && this.musicClip != instance.audioSource.clip)
             {
                 // Nếu khác, đổi nhạc nền của AudioManager độc bản sang bài nhạc mới này
-                instance.ChangeBackgroundMusic(this.musicClip);
+               instance.ChangeBackgroundMusic(this.musicClip); 
             }
 
             Destroy(gameObject);
@@ -61,7 +55,6 @@ public class AudioManager : MonoBehaviour
             audioSource.clip = musicClip;
             audioSource.Play();
         }
-
         LoadSettings();
     }
 
@@ -81,8 +74,7 @@ public class AudioManager : MonoBehaviour
         playerRunning.Stop();
     }
 
-    // gọi để phát hiệu ứng âm thanh
-    // Phát âm thanh hiệu ứng (SFX) một lần duy nhất
+    // gọi để phát hiệu ứng âm thanh  một lần duy nhất
     public void PlaySFX(AudioClip clip)
     {
         if (clip == null) return;
@@ -91,7 +83,7 @@ public class AudioManager : MonoBehaviour
 
     public void ChangeBackgroundMusic(AudioClip clipNew)
     {
-        audioSource.Stop();
+        audioSource.Stop(); 
         audioSource.clip = clipNew;
         audioSource.Play();
     }
@@ -122,7 +114,7 @@ public class AudioManager : MonoBehaviour
     private void LoadSettings()
     {
         // Load Music
-        float musicVol = PlayerPrefs.GetFloat("MusicVolume", 0.25f); // Mặc định 0.75 nếu chưa có dữ liệu
+        float musicVol = PlayerPrefs.GetFloat("MusicVolume", 0.25f); // Mặc định 0.25 nếu chưa có dữ liệu
         SetMusicVolume(musicVol);
 
         // Load VFX

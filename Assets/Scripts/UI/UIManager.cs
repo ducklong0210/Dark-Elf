@@ -3,10 +3,10 @@ using UnityEngine;
 
 public class UIManager : MonoBehaviour
 {
-    public GameObject isActiveContinue;
-    public GameObject isActiveSelectScene;
-    [SerializeField] private TextMeshProUGUI coinText;
-    [SerializeField] private TextMeshProUGUI diamondText;
+    public GameObject isActiveContinue; // check hiện nút continue
+    public GameObject isActiveSelectScene; // check hiện nút select scene
+    [SerializeField] private TextMeshProUGUI coinText; // hiển thị số coin
+    [SerializeField] private TextMeshProUGUI diamondText; // hiển thị số diamond
 
     private void Start()
     {

@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::D_RangedAttackState
   projectile: {fileID: 2939798241221377, guid: 38ceea3a253f5b2448b6ba94e392d676, type: 3}
   projectileDamage: 40
-  projectileSpeed: 16
+  projectileSpeed: 20
   projectileTravelDistance: 12
   attackCoolDown: 0.4

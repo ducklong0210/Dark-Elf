@@ -62,7 +62,7 @@ public class SaveManager : MonoBehaviour
 
     private void LoadDataStart()
     {
-        // 1. Kiểm tra xem file Save có tồn tại trên đĩa cứng của thiết bị hay không
+        // Kiểm tra xem file Save có tồn tại trên đĩa cứng của thiết bị hay không
         if (File.Exists(filePathData))
         {
             // Đọc toàn bộ chuỗi ký tự JSON từ file lưu trữ
@@ -71,13 +71,13 @@ public class SaveManager : MonoBehaviour
             // Giải mã chuỗi JSON và chuyển đổi ngược lại thành đối tượng PlayerData
             currentPlayerData = JsonUtility.FromJson<PlayerData>(jsonData);
 
-            // Kiểm tra phòng ngừa: Nếu file rỗng hoặc lỗi giải mã thì tạo mới PlayerData mặc định
+            // Nếu file rỗng hoặc lỗi giải mã thì tạo mới PlayerData mặc định
             if (currentPlayerData == null)
             {
                 currentPlayerData = new PlayerData();
             }
 
-            // Đảm bảo danh sách túi đồ (ownedItemIds) luôn được khởi tạo tránh lỗi Null Reference
+            // Đảm bảo danh sách túi đồ  luôn được khởi tạo tránh lỗi
             if (currentPlayerData.ownedItemIds == null)
             {
                 currentPlayerData.ownedItemIds = new List<string>();
@@ -91,7 +91,7 @@ public class SaveManager : MonoBehaviour
         }
         else
         {
-            // 2. Nếu là lần đầu chạy game (chưa có file save), khởi tạo nhân vật hoàn toàn mới
+            // 2. Nếu là lần đầu chạy game , khởi tạo nhân vật hoàn toàn mới
             currentPlayerData = new PlayerData();
         }
     }
@@ -152,7 +152,7 @@ public class SaveManager : MonoBehaviour
 
         Debug.Log(" Viết data vào game " + data);
     }
-
+    // ghi data vào bộ nhớ ram để dùng
     public void LoadPlayerDataInMemory()
     {
         LoadDataStart();
@@ -160,11 +160,12 @@ public class SaveManager : MonoBehaviour
 
     public void LoadPlayerData()
     {
-        if (File.Exists(filePathData))
+        if (File.Exists(filePathData)) // Kiểm tra xem file save có tồn tại không
         {
+            // đọc dữ liệu từ file save
             currentPlayerData = JsonUtility.FromJson<PlayerData>(File.ReadAllText(filePathData));
 
-            // Đảm bảo không load về các scene hệ thống như Loading (0), MenuNew (1), Launch (2)
+            // Đảm bảo không load về các scene hệ thống như 
             int targetLevel = currentPlayerData.level;
             if (targetLevel < 3)
             {
