@@ -23,11 +23,10 @@ public class Player : MonoBehaviour
 
     public bool runPressed;
     public bool jumpPressed;
-    public bool jumpReleased;
+    public bool jumpReleased; // để reset khi thả nút
     public bool attackPressed;
     public bool hurtPressed;
     public bool kickPressed;
-    public bool rangedPressed;
 
     [Header("Attack")] public bool isAttacking;
 

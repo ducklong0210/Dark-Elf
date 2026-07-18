@@ -9,10 +9,10 @@ public class PlayerInputHandler : MonoBehaviour
     private bool wasJoystickActive = false; // để check khi không dùng joystick
     private bool wasKeyboardActive = false; // để check khi không dùng keyboard
     private bool isUIBtnMoving = false; // để check khi dùng joystick
-    private static float attackPressTime;
-    private static float kickPressTime;
-    private static float dashPressTime;
-    private const float inputBufferTime = 0.3f;
+    private static float attackPressTime; // thời gian nhấn attack
+    private static float kickPressTime; // thời gian nhấn kick
+    private static float dashPressTime; // thời gian nhấn dash
+    private const float inputBufferTime = 0.3f; // bộ nhớ đệm cho input
 
     private void Awake()
     {
@@ -55,7 +55,7 @@ public class PlayerInputHandler : MonoBehaviour
 
         if (player != null && !IsInputBlocked())
         {
-            // Clear expired buffered inputs
+            // Xóa các đầu vào đã hết hạn trong bộ nhớ đệm
             if (player.attackPressed && Time.time - attackPressTime > inputBufferTime)
             {
                 player.attackPressed = false;
@@ -75,7 +75,6 @@ public class PlayerInputHandler : MonoBehaviour
             player.jumpReleased = true;
             player.attackPressed = false;
             player.kickPressed = false;
-            player.rangedPressed = false;
             player.dashPressed = false;
         }
     }
@@ -89,7 +88,7 @@ public class PlayerInputHandler : MonoBehaviour
         {
             return true;
         }
-
+        // khi mà chuyển map nó sẽ block các nút 
         if (LevelManager.instance != null &&
             LevelManager.instance.fadeCanvasGroup != null &&
             LevelManager.instance.fadeCanvasGroup.gameObject.activeSelf)
@@ -111,7 +110,7 @@ public class PlayerInputHandler : MonoBehaviour
         {
             // dùng joystick 
             Vector2 joyInput = new Vector2(Joystick.Horizontal, 0f); // chỉ di chuyển ngang
-            if (joyInput.magnitude > 0.1f)
+            if (joyInput.magnitude > 0.1f) // nếu giá trị tuyệt đối lớn hơn 0.1f thì 
             {
                 // gán moveInput của player bằng joystickInput
                 player.moveInput = joyInput;
@@ -119,7 +118,7 @@ public class PlayerInputHandler : MonoBehaviour
                 wasKeyboardActive = false; // reset không dùng keyboard
                 return;
             }
-            else if (wasJoystickActive)
+            else if (wasJoystickActive) // nếu đang dùng joystick thì reset lại moveinput
             {
                 player.moveInput = Vector2.zero;
                 wasJoystickActive = false;
@@ -129,10 +128,11 @@ public class PlayerInputHandler : MonoBehaviour
 
         // 2. Kiểm tra bàn phím nếu không dùng Joystick hoặc Joystick đang ở tâm
         if (playerInput != null && playerInput.actions != null)
-        {
+        {   
             var moveAction = playerInput.actions.FindAction("Move");
             if (moveAction != null)
             {
+                // đọc giá trị moveInput từ bàn phím
                 Vector2 keyboardInput = moveAction.ReadValue<Vector2>();
                 if (keyboardInput.magnitude > 0.1f)
                 {
@@ -148,7 +148,7 @@ public class PlayerInputHandler : MonoBehaviour
         }
     }
 
-    // Hàm này setup cái player input ở inspector
+    // Hàm này setup cái player input ở inspector nhận di chuyển từ người chơi
     public void OnMove(InputValue inputValue)
     {
         if (player == null) AssignPlayer();
@@ -223,28 +223,6 @@ public class PlayerInputHandler : MonoBehaviour
         {
             player.kickPressed = true;
             kickPressTime = Time.time;
-        }
-    }
-
-// Bắn cung 
-    public void OnRanged(InputValue inputValue)
-    {
-        if (player == null) AssignPlayer();
-        if (player == null) return;
-
-        if (IsInputBlocked())
-        {
-            player.rangedPressed = false;
-            return;
-        }
-
-        if (inputValue.isPressed)
-        {
-            player.rangedPressed = true;
-        }
-        else
-        {
-            player.rangedPressed = false;
         }
     }
 

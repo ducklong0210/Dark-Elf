@@ -8,11 +8,9 @@ public class JumpPad : MonoBehaviour
     [SerializeField] private float doNay = 10f;
     private Animator anim;
 
-    private float lastTriggerTime;
+    private float lastTriggerTime; // thời gian cuối cùng kích hoạt
 
-    private float
-        triggerCooldown =
-            0.5f; // Tăng lên 0.5 giây để đảm bảo người chơi đã bay hẳn ra xa trước khi nhận lượt nảy tiếp theo
+    private float triggerCooldown = 0.5f; // Tăng lên 0.5 giây để đảm bảo người chơi đã bay hẳn ra xa trước khi nhận lượt nảy tiếp theo
 
     private Collider2D solidCollider; // collider vật lý (không phải trigger
 

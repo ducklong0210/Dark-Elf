@@ -52,7 +52,7 @@ public class UIText : MonoBehaviour
             tmp.text = content;
             return;
         }
-
+        // Tìm và gán nội dung text cho Text cũ
         Text legacy = FindComponentInChild<Text>(parent, childName);
         if (legacy != null)
         {
