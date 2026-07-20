@@ -6,7 +6,7 @@ using UnityEngine;
 public class Trap : MonoBehaviour
 {
     [Header("Trap Settings")] [SerializeField]
-    private int damagePerTick = 10;
+    private int damagePerTick = 5;
 
     [SerializeField] private float damageInterval = 0.5f;
     [SerializeField] private bool triggerHurtState = false;

@@ -12,7 +12,7 @@ public class SpawnPoint : MonoBehaviour
         if (instance == null) instance = this;
     }
 
-    [Tooltip("ID duy nhất cho điểm spawn này, ví dụ: Map2_Start")]
+    [Tooltip("ID duy nhất cho điểm spawn này ")]
     public string spawnPointID;
 
     private void OnDrawGizmos()

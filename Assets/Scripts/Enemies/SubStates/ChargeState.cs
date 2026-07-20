@@ -5,10 +5,10 @@ public class ChargeState : EnemyState
 {
     public D_ChargeState stateData;
 
-    protected bool isPlayerInMinAgroRange; // check player
+    protected bool isPlayerInMinAgroRange; // check player trong khoảng cách gần nhất
     protected bool isDetectingLedge; // mép vực
     protected bool isDetectingWall; // tường
-    protected bool isChargeTimeOver; // thời gian mà quái tới player
+    protected bool isChargeTimeOver; // thời gian mà quái lao tới player
     protected bool performCloseRangeAction; // hành động tầm gần
 
     public ChargeState(Enemy enemy, EnemyStateMachine enemyStateMachine, string animBoolName, D_ChargeState stateData) :
