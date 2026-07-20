@@ -42,7 +42,7 @@ public class MeleeAttackState : AttackState
     {
         base.TriggerAttack();
         // tạo vòng tròn xung quanh quái để check player
-        Collider2D[] detecedObjects =
+        Collider2D[] detecedObjects = 
             Physics2D.OverlapCircleAll(attackPosition.position, stateData.attackRadius, stateData.whatIsPlayer);
         // duyệt qua các object bị va chạm
         foreach (Collider2D obj in detecedObjects)

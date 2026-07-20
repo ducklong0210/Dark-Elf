@@ -2,11 +2,10 @@ using UnityEngine;
 
 public static class GenericNotImplementedError<T>
 {
-    /// <summary>
-    /// Trả về giá trị nếu không null, ngược lại log lỗi.
-    /// </summary>
+    // kiểm tra các component có bị null không, nếu có log lỗi
     public static T TryGet(T value, string name)
     {
+        // trả về giá trị nếu nó không null
         if (value != null)
         {
             return value;

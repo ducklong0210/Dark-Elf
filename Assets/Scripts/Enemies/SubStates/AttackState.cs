@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class AttackState : EnemyState
 {
-    public float attackCoolDown = 1.5f; // delay quái đánh 1 lần
+    public float attackCoolDown = 1f; // delay quái đánh 1 lần
     protected Transform attackPosition;
     public bool isAnimationFinished; // kiểm tra xem animation đã kết thúc chưa
     public bool isPlayerIsMinAgroRange; // kiểm tra xem player có nằm trong tầm đánh không
@@ -27,7 +27,7 @@ public class AttackState : EnemyState
     public override void Exit()
     {
         base.Exit();
-        lastTimeAttack = Time.time;
+        lastTimeAttack = Time.time; // ghi lại thời gian quái đánh xong đợt này
     }
 
     public override void Update()
