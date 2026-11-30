@@ -25,6 +25,11 @@ public class Inventory : MonoBehaviour
     private string lastArmorId; // id áo giáp cuối cùng
     private string lastPantsId; // id quần cuối cùng
     private bool initialDrawDone = false; // đã vẽ UI lần đầu tiên chưa
+    private int lastDisplayedCurrentHP = int.MinValue;
+    private int lastDisplayedMaxHP = int.MinValue;
+    private int lastDisplayedCurrentMP = int.MinValue;
+    private int lastDisplayedMaxMP = int.MinValue;
+    private int lastDisplayedDamage = int.MinValue;
 
     void Awake()
     {
@@ -63,17 +68,31 @@ public class Inventory : MonoBehaviour
         // 2. Gán chuỗi hiển thị lên TextMeshPro cho các chỉ số
         if (textUpdateHP != null)
         {
-            textUpdateHP.text = currentHP + " / " + data.hpMax;
+            if (currentHP != lastDisplayedCurrentHP || data.hpMax != lastDisplayedMaxHP)
+            {
+                textUpdateHP.text = currentHP + " / " + data.hpMax;
+                lastDisplayedCurrentHP = currentHP;
+                lastDisplayedMaxHP = data.hpMax;
+            }
         }
 
         if (textUpdateMP != null)
         {
-            textUpdateMP.text = currentMP + " / " + data.mpMax;
+            if (currentMP != lastDisplayedCurrentMP || data.mpMax != lastDisplayedMaxMP)
+            {
+                textUpdateMP.text = currentMP + " / " + data.mpMax;
+                lastDisplayedCurrentMP = currentMP;
+                lastDisplayedMaxMP = data.mpMax;
+            }
         }
 
         if (textUpdateDame != null)
         {
-            textUpdateDame.text = data.damage.ToString();
+            if (data.damage != lastDisplayedDamage)
+            {
+                textUpdateDame.text = data.damage.ToString();
+                lastDisplayedDamage = data.damage;
+            }
         }
 
         bool hasProducts = WeaponShopManager.instance != null && WeaponShopManager.instance.products != null &&

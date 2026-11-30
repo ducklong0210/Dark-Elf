@@ -109,6 +109,7 @@ public class MapScoreUI : MonoBehaviour
         bool star1Triggered = false;
         bool star2Triggered = false;
         bool star3Triggered = false;
+        int lastDisplayedPercent = -1;
         // tính tỉ lệ hoàn thành mục tiêu
         float targetPercent = maxScore > 0 ? (float)finalScore / maxScore : 0f;
 
@@ -129,7 +130,12 @@ public class MapScoreUI : MonoBehaviour
             // Cập nhật số % chạy tăng dần đồng bộ với thanh fill
             if (winTextRatio != null)
             {
-                winTextRatio.text = $"{Mathf.RoundToInt(currentRatio * 100f)} %";
+                int displayedPercent = Mathf.RoundToInt(currentRatio * 100f);
+                if (displayedPercent != lastDisplayedPercent)
+                {
+                    winTextRatio.text = $"{displayedPercent} %";
+                    lastDisplayedPercent = displayedPercent;
+                }
             }
 
             // Kích hoạt active(true) cho từng sao khi cây fill đi qua đúng mốc 

@@ -7,6 +7,8 @@ public class UIManager : MonoBehaviour
     public GameObject isActiveSelectScene; // check hiện nút select scene
     [SerializeField] private TextMeshProUGUI coinText; // hiển thị số coin
     [SerializeField] private TextMeshProUGUI diamondText; // hiển thị số diamond
+    private int lastDisplayedCoins = int.MinValue;
+    private int lastDisplayedDiamonds = int.MinValue;
 
     private void Start()
     {
@@ -30,19 +32,39 @@ public class UIManager : MonoBehaviour
         }
 
         if (coinText != null)
+        {
             coinText.text = SaveManager.instance.currentPlayerData.coins.ToString();
+            lastDisplayedCoins = SaveManager.instance.currentPlayerData.coins;
+        }
         if (diamondText != null)
+        {
             diamondText.text = SaveManager.instance.currentPlayerData.diamons.ToString();
+            lastDisplayedDiamonds = SaveManager.instance.currentPlayerData.diamons;
+        }
     }
 
     private void Update()
     {
-        if (SaveManager.instance.currentPlayerData != null)
+        if (SaveManager.instance != null && SaveManager.instance.currentPlayerData != null)
         {
             if (coinText != null)
-                coinText.text = SaveManager.instance.currentPlayerData.coins.ToString();
+            {
+                int coins = SaveManager.instance.currentPlayerData.coins;
+                if (coins != lastDisplayedCoins)
+                {
+                    coinText.text = coins.ToString();
+                    lastDisplayedCoins = coins;
+                }
+            }
             if (diamondText != null)
-                diamondText.text = SaveManager.instance.currentPlayerData.diamons.ToString();
+            {
+                int diamonds = SaveManager.instance.currentPlayerData.diamons;
+                if (diamonds != lastDisplayedDiamonds)
+                {
+                    diamondText.text = diamonds.ToString();
+                    lastDisplayedDiamonds = diamonds;
+                }
+            }
         }
     }
 

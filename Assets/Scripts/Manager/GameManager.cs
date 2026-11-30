@@ -27,6 +27,9 @@ public class GameManager : MonoBehaviour
     //Coin
     public TextMeshProUGUI coin;
     public TextMeshProUGUI diamon;
+    private int lastDisplayedCoins = int.MinValue;
+    private int lastDisplayedDiamonds = int.MinValue;
+    private int lastDisplayedGhostDashTenths = int.MinValue;
 
     // Over
     public GameObject over;
@@ -54,10 +57,23 @@ public class GameManager : MonoBehaviour
     {
         if (SaveManager.instance != null && SaveManager.instance.currentPlayerData != null)
         {
+            PlayerData data = SaveManager.instance.currentPlayerData;
             if (coin != null)
-                coin.text = SaveManager.instance.currentPlayerData.coins.ToString();
+            {
+                if (data.coins != lastDisplayedCoins)
+                {
+                    coin.text = data.coins.ToString();
+                    lastDisplayedCoins = data.coins;
+                }
+            }
             if (diamon != null)
-                diamon.text = SaveManager.instance.currentPlayerData.diamons.ToString();
+            {
+                if (data.diamons != lastDisplayedDiamonds)
+                {
+                    diamon.text = data.diamons.ToString();
+                    lastDisplayedDiamonds = data.diamons;
+                }
+            }
         }
 
         if (player == null)
@@ -67,7 +83,13 @@ public class GameManager : MonoBehaviour
 
         if (txtGhostDash != null && player != null)
         {
-            txtGhostDash.text = (Time.deltaTime + player.lastDashTime + player.dashCooldown).ToString("0.0");
+            int ghostDashTenths = Mathf.RoundToInt(
+                (Time.deltaTime + player.lastDashTime + player.dashCooldown) * 10f);
+            if (ghostDashTenths != lastDisplayedGhostDashTenths)
+            {
+                txtGhostDash.text = (ghostDashTenths / 10f).ToString("0.0");
+                lastDisplayedGhostDashTenths = ghostDashTenths;
+            }
         }
 
         GamePlay();
@@ -253,6 +275,7 @@ public class GameManager : MonoBehaviour
         if (coin != null)
         {
             coin.text = SaveManager.instance.currentPlayerData.coins.ToString();
+            lastDisplayedCoins = SaveManager.instance.currentPlayerData.coins;
         }
     }
 
@@ -262,6 +285,7 @@ public class GameManager : MonoBehaviour
         if (diamon != null)
         {
             diamon.text = SaveManager.instance.currentPlayerData.diamons.ToString();
+            lastDisplayedDiamonds = SaveManager.instance.currentPlayerData.diamons;
         }
     }
 }
